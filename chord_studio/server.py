@@ -66,6 +66,69 @@ class StudioHandler(BaseHTTPRequestHandler):
         except Exception:
             payload = {}
 
+        if parsed == "/api/import-project":
+            try:
+                fname = str(payload.get("filename", "project.json"))
+                content = str(payload.get("content", ""))
+                ext = Path(fname).suffix.lower()
+                base_preset = song_preset.get_default_preset()
+
+                if ext == ".json":
+                    data = json.loads(content)
+                    merged = {**base_preset, **data}
+                    if not merged.get("chord_library"):
+                        merged["chord_library"] = base_preset["chord_library"]
+                    self._send_json({"ok": True, "format": "json", "preset": merged, "mixer": data.get("mixer")})
+                    return
+
+                if ext in (".rpp", ".rps"):
+                    import re
+                    bpm_m = re.search(r"TEMPO\s+([0-9]+(?:\.[0-9]+)?)", content)
+                    parsed_bpm = float(bpm_m.group(1)) if bpm_m else float(base_preset.get("bpm", 64))
+                    markers = re.findall(r'MARKER\s+\d+\s+([0-9.]+)\s+"([^"]+)"', content)
+                    tracks = re.findall(r'NAME\s+"([^"]+)"', content)
+                    proj_title = Path(fname).stem.replace("_专业14轨编曲工程", "").replace("_REAPER多轨纯音乐工程", "") or "导入的REAPER工程"
+
+                    # Try to locate companion full JSON project in studio projects/exports
+                    studio_root = HERE.parent
+                    companion = None
+                    for search_dir in (studio_root / "exports", studio_root / "projects"):
+                        if search_dir.exists():
+                            for jf in search_dir.rglob("*.json"):
+                                if proj_title[:3] in jf.name or "完整工程数据" in jf.name:
+                                    try:
+                                        jd = json.loads(jf.read_text(encoding="utf-8"))
+                                        if isinstance(jd, dict) and "chords" in jd:
+                                            companion = jd
+                                            break
+                                    except Exception:
+                                        pass
+                        if companion:
+                            break
+
+                    merged = {**base_preset, **(companion or {})}
+                    merged["title"] = proj_title
+                    merged["bpm"] = round(parsed_bpm, 1)
+                    merged["chord_library"] = base_preset["chord_library"]
+                    self._send_json({
+                        "ok": True,
+                        "format": "rpp",
+                        "preset": merged,
+                        "mixer": (companion or {}).get("mixer"),
+                        "meta": {
+                            "markers": len(markers),
+                            "tracks": len(tracks),
+                            "bpm": round(parsed_bpm, 1),
+                            "matchedCompanionJson": companion is not None,
+                        },
+                    })
+                    return
+
+                self._send_json({"ok": False, "error": "仅支持导入 .rpp / .rps 或 .json 工程文件"}, status=400)
+            except Exception as exc:
+                self._send_json({"ok": False, "error": str(exc)}, status=400)
+            return
+
         if parsed == "/api/upload-audio":
             try:
                 fname = str(payload.get("filename", "custom.wav"))

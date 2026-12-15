@@ -798,66 +798,345 @@
   }
   .master-item input[type="range"] { flex: 1; accent-color: #6fd3c4; cursor: pointer; }
   .master-item strong { width: 42px; text-align: right; color: #7ee3d4; }
+
+  /* ===== V5 Clean Start Hub & Tabbed Studio UX ===== */
+  .hidden { display: none !important; }
+
+  /* Start Hub Screen */
+  .start-hub {
+    max-width: 1020px;
+    margin: 26px auto 40px;
+    padding: 0 20px;
+  }
+  .hub-hero {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  .hub-hero .hub-logo {
+    width: 62px;
+    height: 62px;
+    border-radius: 18px;
+    margin: 0 auto 14px;
+    background: linear-gradient(135deg, #e0635a, #ebb05f);
+    display: grid;
+    place-items: center;
+    font-size: 30px;
+    box-shadow: 0 12px 32px rgba(224, 99, 90, 0.34);
+  }
+  .hub-hero h1 {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .hub-hero p {
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 620px;
+    margin: 0 auto 12px;
+  }
+  .hub-grid {
+    display: grid;
+    grid-template-columns: 1.25fr 1fr;
+    gap: 18px;
+  }
+  @media (max-width: 820px) { .hub-grid { grid-template-columns: 1fr; } }
+  .hub-panel {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .hub-panel h2 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .hub-panel .sub { font-size: 12.5px; color: var(--muted); }
+  .hub-input {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 11px;
+    border: 1px solid var(--border);
+    background: rgba(0, 0, 0, 0.35);
+    color: var(--text);
+    font-size: 14px;
+    outline: none;
+  }
+  .hub-input:focus { border-color: var(--gold); }
+  .mode-list { display: flex; flex-direction: column; gap: 9px; }
+  .mode-card {
+    text-align: left;
+    padding: 12px 14px;
+    border-radius: 13px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    background: rgba(255, 255, 255, 0.03);
+    color: var(--text);
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .mode-card:hover { background: rgba(255, 255, 255, 0.07); border-color: rgba(235, 176, 95, 0.35); }
+  .mode-card.selected {
+    background: rgba(235, 176, 95, 0.14);
+    border-color: var(--gold);
+    box-shadow: 0 0 0 1px rgba(235, 176, 95, 0.25);
+  }
+  .mode-card strong { font-size: 14px; color: var(--text); }
+  .mode-card.selected strong { color: var(--gold); }
+  .mode-card span { font-size: 12px; color: var(--muted); }
+  .drop-zone {
+    border: 1.5px dashed var(--border-strong);
+    border-radius: 14px;
+    padding: 24px 16px;
+    text-align: center;
+    background: rgba(235, 176, 95, 0.05);
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .drop-zone:hover { background: rgba(235, 176, 95, 0.12); border-color: var(--gold); }
+  .drop-zone .dz-icon { font-size: 28px; margin-bottom: 6px; }
+  .drop-zone .dz-title { font-size: 14px; font-weight: 700; color: var(--gold); }
+  .drop-zone .dz-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  /* Beginner Guide Strip */
+  .guide-strip {
+    background: rgba(111, 211, 196, 0.08);
+    border: 1px solid rgba(111, 211, 196, 0.28);
+    border-radius: 14px;
+    padding: 11px 16px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 12.5px;
+    color: #d6f4ef;
+  }
+  .guide-steps { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+  .guide-step strong { color: var(--gold); margin-right: 4px; }
+
+  /* Compact Sticky Transport Bar */
+  .transport-bar {
+    position: sticky;
+    top: 10px;
+    z-index: 30;
+    background: rgba(22, 17, 19, 0.92);
+    border: 1px solid var(--border-strong);
+    border-radius: 15px;
+    padding: 10px 16px;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 16px;
+  }
+  .now-pill {
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--gold);
+    max-width: 340px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Main Workspace Tabs */
+  .main-tabs {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    padding-bottom: 10px;
+  }
+  .main-tab {
+    padding: 9px 18px;
+    border-radius: 11px;
+    font-size: 13.5px;
+    font-weight: 700;
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--muted);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .main-tab:hover { color: var(--text); background: rgba(255, 255, 255, 0.09); }
+  .main-tab.active {
+    background: linear-gradient(135deg, rgba(224, 99, 90, 0.24), rgba(235, 176, 95, 0.22));
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+
+  /* Dedicated Section Sub-Tabs (No Auto-Jump!) */
+  .sec-tabs-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 10px 12px;
+  }
+  .sec-tab-btn {
+    padding: 7px 14px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--muted);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .sec-tab-btn:hover { color: var(--text); background: rgba(255, 255, 255, 0.1); }
+  .sec-tab-btn.active {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: var(--gold);
+  }
+  .sec-tab-btn.all-btn { margin-left: auto; border-style: dashed; }
+
+  .sec-editor-head {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 14px 18px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .sec-editor-info h2 { font-size: 18px; color: var(--gold); margin-bottom: 3px; }
+  .sec-editor-info p { font-size: 12.5px; color: var(--muted); }
+  .sec-editor-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+  .mini-chord-bar {
+    background: rgba(0, 0, 0, 0.34);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 9px 14px;
+    margin-bottom: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 12.5px;
+    color: var(--muted);
+  }
+  .mini-chord-bar strong { color: var(--gold); font-size: 15px; margin-right: 6px; }
 </style>
 </head>
 <body>
-<div class="app">
-  <div class="topbar">
+
+<!-- ========== 1. START HUB (New Project / Import .rpp or .json) ========== -->
+<div class="start-hub" id="startHub">
+  <div class="hub-hero">
+    <div class="hub-logo">🍁</div>
+    <h1>Maple Cello Studio · 交互式原声编曲工作室</h1>
+    <p>无实体乐器也能做零电子味的真实采样编曲。先新建工程选择风格，或直接导入你已有的 .rpp / .json 工程文件开始编辑。</p>
+    <span class="pill pill-real" id="hubEngineBadge">🎛️ 正在检测真实采样音频引擎...</span>
+  </div>
+
+  <div class="hub-grid">
+    <div class="hub-panel">
+      <h2>✨ 新建工程</h2>
+      <div class="sub">给你的作品起个名字，并选择一个曲风模版进入编辑：</div>
+      <input type="text" class="hub-input" id="newProjName" value="我的原创小样" placeholder="输入歌曲名称..." />
+      <div class="mode-list" id="modeList">
+        <button type="button" class="mode-card selected" data-mode="dark_cello">
+          <strong>🎻 暗夜大提琴抒情（C小调 · 64 BPM · 推荐示范）</strong>
+          <span>完整 7 段落歌曲结构（前奏/主歌/预副歌/副歌/桥段/终段/尾声），配钢琴、大提琴与分段秋雨。</span>
+        </button>
+        <button type="button" class="mode-card" data-mode="pop_rnb_78">
+          <strong>🎸 流行抒情 R&amp;B（G大调 · 78 BPM · 黄金律动）</strong>
+          <span>经典华语流行 4-5-3-6 和弦骨架（钢琴 + 原声吉他 + 轻鼓），非常适合填流行人声。</span>
+        </button>
+        <button type="button" class="mode-card" data-mode="blank_piano">
+          <strong>🎹 极简纯钢琴草稿（C小调 · 68 BPM · 从零开始）</strong>
+          <span>仅保留干净三角钢琴与精简 4 段落和弦框架，适合一步步自己搭伴奏。</span>
+        </button>
+      </div>
+      <button type="button" class="btn btn-primary" id="btnCreateProject" style="justify-content:center;padding:12px 18px;font-size:14px;">
+        🚀 新建并进入工作室
+      </button>
+    </div>
+
+    <div class="hub-panel">
+      <h2>📂 导入已有工程</h2>
+      <div class="sub">支持导入 REAPER 工程（.rpp / .rps）或本工作室导出的完整工程数据（.json）：</div>
+      <div class="drop-zone" id="importDropZone">
+        <div class="dz-icon">📁</div>
+        <div class="dz-title">点击选择或拖入 .rpp / .rps / .json 工程文件</div>
+        <div class="dz-sub">自动读取曲速（BPM）、歌曲段落标记与和弦编排</div>
+      </div>
+      <input type="file" id="importProjectInput" accept=".rpp,.rps,.json" style="display:none" />
+
+      <div style="border-top:1px solid rgba(255,255,255,0.08);padding-top:14px;margin-top:auto;display:flex;flex-direction:column;gap:8px;">
+        <div class="sub">想先直接听听效果？一键进入默认完整示范工程：</div>
+        <button type="button" class="btn" id="btnOpenDemo" style="justify-content:center;padding:11px 16px;">
+          🎧 直接打开示范工程《不再喜欢你》
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== 2. MAIN WORKSPACE (Clean Tabbed Interface) ========== -->
+<div class="app hidden" id="workspaceShell">
+  <div class="topbar" style="margin-bottom:12px;">
     <div class="brand">
-      <div class="logo">🍁</div>
+      <button type="button" class="btn" id="btnBackHub" title="返回首页新建或导入其他工程" style="padding:8px 12px;">🏠 首页</button>
       <div>
         <h1>
-          暗夜大提琴全功能工作室 V4 · 《不再喜欢你》
+          <span id="projTitleDisplay">不再喜欢你</span>
           <span class="pill" id="keyBadge">C小调 · 64 BPM</span>
-          <span class="pill pill-real" id="engineBadge">🎛️ 9轨自由注入调音台 + 真采样大提琴/钢琴 + 原创分轨工程</span>
+          <span class="pill pill-real" id="engineBadge">真实采样引擎</span>
         </h1>
-        <p>自己点选注入任意乐器与本地音频 · 独立控制每轨音量/独奏/混响/低音厚度 · 一键导出完整分轨 WAV + 14+轨 REAPER 原创版权证明包</p>
       </div>
     </div>
     <div class="header-actions">
-      <button class="btn" id="btnReset">↺ 恢复V3推荐和弦</button>
-      <button class="btn btn-primary" id="btnExport">💾 一键导出原创分轨 & 14轨REAPER证明包</button>
+      <button type="button" class="btn" id="btnToggleGuide">📖 新手引导</button>
+      <button type="button" class="btn" id="btnReset">↺ 恢复默认</button>
+      <button type="button" class="btn btn-primary" id="btnExport">💾 导出分轨与 REAPER 工程包</button>
     </div>
   </div>
 
-  <div class="dock">
-    <div class="dock-group">
-      <button class="btn btn-primary" id="btnPlayFull">▶ 播完整曲</button>
-      <button class="btn active" id="btnIntro">🎻 试听大提琴+钢琴前奏</button>
-      <button class="btn" id="btnPlayVerse">主歌</button>
-      <button class="btn" id="btnPlayPre">预副歌</button>
-      <button class="btn" id="btnPlayChorus">副歌高潮</button>
-      <button class="btn" id="btnPlayBridge">🌉 桥段 Bridge</button>
-      <button class="btn" id="btnPlayFinal">终段副歌</button>
-      <button class="btn btn-stop" id="btnStop">■ 停止</button>
+  <!-- Collapsible 3-Step Quickstart Guide -->
+  <div class="guide-strip" id="quickGuide">
+    <div class="guide-steps">
+      <span class="guide-step"><strong>① 试听</strong>点下方「▶ 播完整曲」或任一段落的「▶ 试听本段」</span>
+      <span class="guide-step"><strong>② 单独编段落</strong>点「前奏 / 主歌 / 预副歌 / 副歌…」独立切换该段页面换和弦，绝不乱跳</span>
+      <span class="guide-step"><strong>③ 调乐器/导出</strong>切到「🎛️ 9轨调音台」配乐器与雨声，满意后点右上角一键导出</span>
     </div>
+    <button type="button" class="btn" id="btnHideGuide" style="padding:4px 10px;font-size:11.5px;">知道了 ✕</button>
+  </div>
 
+  <!-- Compact Sticky Transport Bar (ONE tidy row) -->
+  <div class="transport-bar">
     <div class="dock-group">
-      <div class="seg" id="styleSeg">
-        <button class="active" data-style="full_band">🍁 暗夜电影全乐队</button>
-        <button data-style="cello_piano">🎻 大提琴+三角钢琴</button>
-        <button data-style="guitar">🎸 古典吉他+大提琴</button>
-        <button data-style="piano_solo">🎹 纯深沉三角钢琴</button>
-      </div>
-      <select class="inst-select" id="instSelect" title="切换主旋律导唱与下方琴键的真实乐器采样">
-        <option value="warm_piano" selected>🎹 导唱/琴键：柔和原声三角钢琴（推荐·不盖低音）</option>
-        <option value="cello">🎻 导唱/琴键：深沉独奏大提琴 Cello</option>
-        <option value="piano">🎹 导唱/琴键：雅马哈 C5 亮三角钢琴</option>
-        <option value="violin">🎻 导唱/琴键：独奏小提琴 Violin</option>
-        <option value="flute">🪈 导唱/琴键：音乐厅长笛 Flute</option>
-        <option value="guitar">🎸 导唱/琴键：原声钢弦木吉他</option>
-        <option value="nylon">🎸 导唱/琴键：古典尼龙弦吉他</option>
-        <option value="harp">🎼 导唱/琴键：交响竖琴 Harp</option>
-        <option value="epiano">🎹 导唱/琴键：温暖罗德电钢 Rhodes</option>
-      </select>
-      <button class="btn active" id="btnMelodyToggle">🎤 主旋律导唱：开</button>
-      <button class="btn active" id="btnAudioOut">🔊 本机扬声器直出</button>
+      <button type="button" class="btn btn-primary" id="btnPlayFull">▶ 播完整曲</button>
+      <button type="button" class="btn btn-stop" id="btnStop">■ 停止</button>
+      <span class="now-pill" id="nowPlayingPill">就绪 · 点击任意段落或和弦试听</span>
     </div>
-
     <div class="dock-group">
       <div class="slider-box">
         <span>速度</span>
-        <input type="range" id="bpmSlider" min="54" max="84" value="64" />
+        <input type="range" id="bpmSlider" min="54" max="96" value="64" />
         <strong id="bpmVal">64 BPM</strong>
       </div>
       <div class="slider-box">
@@ -865,86 +1144,137 @@
         <input type="range" id="transSlider" min="-5" max="5" value="0" />
         <strong id="transVal">原调 C小调</strong>
       </div>
+      <button type="button" class="btn active" id="btnMelodyToggle">🎤 导唱：开</button>
     </div>
   </div>
 
-  <!-- Interactive 9-Track Producer Mixer & Custom Audio Injection Console -->
-  <div class="mixer-deck" id="mixerDeck">
-    <div class="mixer-head">
-      <div class="mixer-title">
-        🎛️ 自由注入音轨调音台
-        <small>点亮【注入】即加入该乐器，拖滑块自由调大小，点【S】单独细听这一轨，调完直接点上方播放或导出！</small>
-      </div>
-      <div class="mixer-presets" id="mixerPresets">
-        <button class="active" data-preset="cello_piano">🎻 极净：钢琴+大提琴（默认）</button>
-        <button data-preset="full_band">🍁 暗夜全乐队</button>
-        <button data-preset="rainy_night">🌧️ 雨夜钢琴+吉他</button>
-        <button data-preset="piano_only">🎹 纯钢琴独奏</button>
-      </div>
-    </div>
-
-    <div class="mixer-grid" id="mixerGrid"></div>
-
-    <div class="master-bar">
-      <div class="master-item">
-        <span>🏛️ 空间混响</span>
-        <input type="range" id="masterReverb" min="0" max="100" value="36" />
-        <strong id="masterReverbVal">36%</strong>
-      </div>
-      <div class="master-item">
-        <span>🔥 低音情绪厚重度</span>
-        <input type="range" id="masterBass" min="0" max="100" value="62" />
-        <strong id="masterBassVal">62%</strong>
-      </div>
-      <div class="master-item">
-        <span>🌙 高音柔和度（防刺耳）</span>
-        <input type="range" id="masterSoft" min="0" max="100" value="58" />
-        <strong id="masterSoftVal">58%</strong>
-      </div>
-    </div>
-    <input type="file" id="customAudioInput" accept=".wav,.mp3,.flac,.ogg,.m4a" style="display:none" />
+  <!-- 3 Focused Main Workspace Tabs -->
+  <div class="main-tabs" id="mainTabs">
+    <button type="button" class="main-tab active" data-tab="structure">🎼 歌曲结构与和弦编辑</button>
+    <button type="button" class="main-tab" data-tab="mixer">🎛️ 9轨调音台与母带</button>
+    <button type="button" class="main-tab" data-tab="piano">🎹 实时钢琴与歌词舞台</button>
   </div>
 
-  <!-- Spotlight & Interactive Piano -->
-  <div class="stage">
-    <div class="stage-top">
-      <div class="spotlight-chord">
-        <div class="chord-badge-lg">
-          <div class="name" id="spotName">Dadd9</div>
-          <div class="roman" id="spotRoman">Iadd9 · 点击下方任意和弦试听</div>
-        </div>
-        <div class="chord-explain">
-          <span class="tag" id="spotTag">清冷开场</span>
-          <div class="mood" id="spotMood">点击下方任意和弦卡片，就能听清它的音色秘密，并实时看到钢琴键怎么按。</div>
-          <div class="notes-list" id="spotNotes">组成音：D2 · A2 · D3 · E3 · F#3 · A3</div>
-        </div>
-      </div>
+  <!-- TAB 1: Song Structure & Per-Section Standalone Editor -->
+  <div class="tab-pane" id="tab-structure">
+    <div class="sec-tabs-bar" id="secTabsBar"></div>
 
-      <div class="lyric-stage">
-        <div class="lyric-sec">
-          <span id="lyricSecLabel">准备就绪 · 点击「播完整曲」或任意和弦</span>
-          <span id="beatCounter">Beat 0.0 / 104</span>
-        </div>
-        <div class="lyric-line" id="lyricDisplay">我不想再喜欢你了，只是他配不上你的好</div>
-        <div class="lyric-sub" id="lyricSub">提示：打开「主旋律导唱」听词曲完整感觉，关掉可纯听和弦伴奏自己跟着哼旋律～</div>
+    <div class="sec-editor-head" id="secEditorHead">
+      <div class="sec-editor-info">
+        <h2 id="secHeadTitle">前奏 Intro</h2>
+        <p id="secHeadDesc">点击任意和弦卡片即可单独试听，点右下角「换和弦」自由替换</p>
+      </div>
+      <div class="sec-editor-actions">
+        <button type="button" class="btn" id="btnPrevSec">← 上一段</button>
+        <button type="button" class="btn btn-primary" id="btnPlayCurrentSec">▶ 试听本段</button>
+        <button type="button" class="btn" id="btnNextSec">下一段 →</button>
       </div>
     </div>
 
-    <div class="piano-head">
-      <span>交互钢琴（直接点琴键也能弹 · C0 – C7）</span>
-      <div class="legend">
-        <span><i class="dot" style="background:#e0635a"></i>低音 Bass（下行线条）</span>
-        <span><i class="dot" style="background:#ebb05f"></i>右手和弦色彩音</span>
-        <span><i class="dot" style="background:#6fd3c4"></i>主旋律音符</span>
-      </div>
+    <div class="mini-chord-bar" id="miniChordBar">
+      <div><strong id="miniChordName">Cm9</strong><span id="miniChordDetail">点击下方任意和弦试听 · 查看组成音与情绪色彩</span></div>
+      <span id="miniChordNotes" style="font-family:Consolas,monospace;color:var(--dim);"></span>
     </div>
-    <div class="piano-wrap">
-      <div class="piano" id="piano"></div>
+
+    <div id="sectionsContainer"></div>
+  </div>
+
+  <!-- TAB 2: 9-Track Producer Mixer & Master EQ -->
+  <div class="tab-pane hidden" id="tab-mixer">
+    <div class="mixer-deck" id="mixerDeck" style="margin-bottom:0;">
+      <div class="mixer-head">
+        <div class="mixer-title">
+          🎛️ 9 轨自由注入调音台
+          <small>点【已注入】开关乐器，点【S】独奏这一轨，点【分段】可按 6 个段落单独调节音量！</small>
+        </div>
+        <div class="mixer-presets" id="mixerPresets">
+          <button type="button" class="active" data-preset="full_band">🍁 暗夜全乐队</button>
+          <button type="button" data-preset="cello_piano">🎻 极净：钢琴+大提琴</button>
+          <button type="button" data-preset="rainy_night">🌧️ 雨夜钢琴+吉他</button>
+          <button type="button" data-preset="piano_only">🎹 纯钢琴独奏</button>
+        </div>
+      </div>
+
+      <div class="mixer-grid" id="mixerGrid"></div>
+
+      <div class="master-bar">
+        <div class="master-item">
+          <span>🏛️ 空间混响</span>
+          <input type="range" id="masterReverb" min="0" max="100" value="32" />
+          <strong id="masterReverbVal">32%</strong>
+        </div>
+        <div class="master-item">
+          <span>🔥 低音情绪厚重度</span>
+          <input type="range" id="masterBass" min="0" max="100" value="55" />
+          <strong id="masterBassVal">55%</strong>
+        </div>
+        <div class="master-item">
+          <span>🌙 高音柔和度（防刺耳）</span>
+          <input type="range" id="masterSoft" min="0" max="100" value="50" />
+          <strong id="masterSoftVal">50%</strong>
+        </div>
+      </div>
+      <input type="file" id="customAudioInput" accept=".wav,.mp3,.flac,.ogg,.m4a" style="display:none" />
     </div>
   </div>
 
-  <!-- Sections Container -->
-  <div id="sectionsContainer"></div>
+  <!-- TAB 3: Interactive 85-Key Piano & Lyric Stage -->
+  <div class="tab-pane hidden" id="tab-piano">
+    <div class="stage" style="margin-bottom:0;">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid rgba(255,255,255,0.08);">
+        <div class="dock-group">
+          <select class="inst-select" id="instSelect" title="切换主旋律导唱与下方琴键的真实乐器采样">
+            <option value="warm_piano" selected>🎹 琴键/导唱：柔和原声三角钢琴（推荐）</option>
+            <option value="cello">🎻 琴键/导唱：深沉独奏大提琴 Cello</option>
+            <option value="piano">🎹 琴键/导唱：雅马哈 C5 亮三角钢琴</option>
+            <option value="violin">🎻 琴键/导唱：独奏小提琴 Violin</option>
+            <option value="flute">🪈 琴键/导唱：音乐厅长笛 Flute</option>
+            <option value="guitar">🎸 琴键/导唱：原声钢弦木吉他</option>
+            <option value="nylon">🎸 琴键/导唱：古典尼龙弦吉他</option>
+            <option value="harp">🎼 琴键/导唱：交响竖琴 Harp</option>
+            <option value="epiano">🎹 琴键/导唱：温暖罗德电钢 Rhodes</option>
+          </select>
+          <button type="button" class="btn active" id="btnAudioOut">🔊 本机扬声器直出</button>
+        </div>
+        <span style="font-size:12px;color:var(--muted);">直接点击下方任意黑白键，即可实时弹奏真实采样乐器</span>
+      </div>
+
+      <div class="stage-top">
+        <div class="spotlight-chord">
+          <div class="chord-badge-lg">
+            <div class="name" id="spotName">Cm9</div>
+            <div class="roman" id="spotRoman">i9 · 当前和弦</div>
+          </div>
+          <div class="chord-explain">
+            <span class="tag" id="spotTag">暗夜开场</span>
+            <div class="mood" id="spotMood">点选和弦或播放时，这里会实时显示它的情绪秘密与钢琴指法。</div>
+            <div class="notes-list" id="spotNotes">组成音：C2 · G2 · Eb3 · G3 · D4</div>
+          </div>
+        </div>
+
+        <div class="lyric-stage">
+          <div class="lyric-sec">
+            <span id="lyricSecLabel">准备就绪 · 点击上方「▶ 播完整曲」或下方任意琴键</span>
+            <span id="beatCounter">Beat 0.0 / 136</span>
+          </div>
+          <div class="lyric-line" id="lyricDisplay">窗外雨声还没停，总要问清才安心</div>
+          <div class="lyric-sub" id="lyricSub">提示：关掉顶部「🎤 导唱」即可纯听伴奏自己跟着哼唱～</div>
+        </div>
+      </div>
+
+      <div class="piano-head">
+        <span>交互钢琴（直接点琴键也能弹 · C0 – C7）</span>
+        <div class="legend">
+          <span><i class="dot" style="background:#e0635a"></i>低音 Bass</span>
+          <span><i class="dot" style="background:#ebb05f"></i>右手和弦音</span>
+          <span><i class="dot" style="background:#6fd3c4"></i>主旋律音符</span>
+        </div>
+      </div>
+      <div class="piano-wrap">
+        <div class="piano" id="piano"></div>
+      </div>
+    </div>
+  </div>
 </div>
 
 <!-- Chord Swapper Modal -->
@@ -1009,7 +1339,10 @@ const SECTION_LABELS = [
   { key: "outro",  label: "尾声" },
 ];
 
-const expandedSectionCards = new Set(["rain"]); // Rain card shows per-section sliders directly!
+const expandedSectionCards = new Set(); // Compact 3x3 mixer grid by default; click [分段] on any track to expand!
+let activeMainTab = "structure";
+let activeSectionPage = "前奏 Intro";
+let selectedNewMode = "dark_cello";
 
 let mixer = {
   piano:   { enabled: true,  solo: false, volume: 100, pan: -6,  octave: 0, sections: makeSections() },
@@ -1603,17 +1936,99 @@ function updateSpotlight(chord, activeBeat = null) {
   document.getElementById("spotTag").textContent = chord.tag;
   document.getElementById("spotMood").textContent = chord.mood;
   document.getElementById("spotNotes").textContent = `低音 ${noteNames[0]} ｜ 组成音：${noteNames.join(" · ")}`;
+  const miniName = document.getElementById("miniChordName");
+  const miniDet = document.getElementById("miniChordDetail");
+  const miniNotes = document.getElementById("miniChordNotes");
+  if (miniName) miniName.textContent = dispName;
+  if (miniDet) miniDet.textContent = `${chord.tag} · ${chord.mood}`;
+  if (miniNotes) miniNotes.textContent = `组成音：${noteNames.join(" · ")}`;
   if (activeBeat !== null) {
     document.getElementById("beatCounter").textContent = `Beat ${activeBeat.toFixed(1)} / ${preset ? preset.total_beats : 136}`;
   }
 }
 
+function getAvailableSections() {
+  const preferred = ["前奏 Intro", "主歌 Verse", "预副歌 Pre-Chorus", "副歌 Chorus", "桥段 Bridge", "终段副歌 Final Chorus", "尾声 Outro"];
+  const found = [];
+  preferred.forEach(s => {
+    if (preset && preset.chords.some(c => c.section === s)) found.push(s);
+  });
+  if (preset) {
+    preset.chords.forEach(c => {
+      if (c.section && !found.includes(c.section)) found.push(c.section);
+    });
+  }
+  return found;
+}
+
+function selectSectionPage(secName) {
+  activeSectionPage = secName;
+  renderSections();
+}
+
 function renderSections() {
   const container = document.getElementById("sectionsContainer");
+  const tabsBar = document.getElementById("secTabsBar");
+  const editorHead = document.getElementById("secEditorHead");
   container.innerHTML = "";
-  const sectionOrder = ["前奏 Intro", "主歌 Verse", "预副歌 Pre-Chorus", "副歌 Chorus", "桥段 Bridge", "终段副歌 Final Chorus", "尾声 Outro"];
+  const sectionOrder = getAvailableSections();
+  if (!sectionOrder.length) return;
+  if (activeSectionPage !== "__ALL__" && !sectionOrder.includes(activeSectionPage)) {
+    activeSectionPage = sectionOrder[0];
+  }
 
-  sectionOrder.forEach(secName => {
+  // Render clean section switcher tabs (click "预副歌" -> standalone Pre-Chorus page, NO jumping!)
+  if (tabsBar) {
+    tabsBar.innerHTML = "";
+    sectionOrder.forEach(secName => {
+      const shortName = secName.split(" ")[0];
+      const count = preset.chords.filter(c => c.section === secName).length;
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "sec-tab-btn" + (activeSectionPage === secName ? " active" : "");
+      b.textContent = `${shortName} (${count})`;
+      b.title = `切换到「${secName}」独立编辑页`;
+      b.addEventListener("click", () => selectSectionPage(secName));
+      tabsBar.appendChild(b);
+    });
+    const allBtn = document.createElement("button");
+    allBtn.type = "button";
+    allBtn.className = "sec-tab-btn all-btn" + (activeSectionPage === "__ALL__" ? " active" : "");
+    allBtn.textContent = "📋 全曲总览";
+    allBtn.addEventListener("click", () => selectSectionPage("__ALL__"));
+    tabsBar.appendChild(allBtn);
+  }
+
+  const targetSections = activeSectionPage === "__ALL__" ? sectionOrder : [activeSectionPage];
+
+  if (editorHead) {
+    if (activeSectionPage === "__ALL__") {
+      editorHead.classList.add("hidden");
+    } else {
+      editorHead.classList.remove("hidden");
+      const secItems = preset.chords.filter(c => c.section === activeSectionPage);
+      const secIdx = sectionOrder.indexOf(activeSectionPage);
+      document.getElementById("secHeadTitle").textContent = `${activeSectionPage}（共 ${secItems.length} 格和弦）`;
+      document.getElementById("secHeadDesc").textContent =
+        SECTION_DESCS[activeSectionPage] || "点击任意和弦卡片即可试听该和弦，点「换和弦」随时替换。";
+      const playSecBtn = document.getElementById("btnPlayCurrentSec");
+      playSecBtn.textContent = `▶ 仅试听「${activeSectionPage.split(" ")[0]}」`;
+      playSecBtn.onclick = () => {
+        if (!secItems.length) return;
+        const startB = secItems[0].beat;
+        const last = secItems[secItems.length - 1];
+        playRange(startB, last.beat + last.dur);
+      };
+      const prevBtn = document.getElementById("btnPrevSec");
+      const nextBtn = document.getElementById("btnNextSec");
+      prevBtn.disabled = secIdx <= 0;
+      nextBtn.disabled = secIdx >= sectionOrder.length - 1;
+      prevBtn.onclick = () => { if (secIdx > 0) selectSectionPage(sectionOrder[secIdx - 1]); };
+      nextBtn.onclick = () => { if (secIdx < sectionOrder.length - 1) selectSectionPage(sectionOrder[secIdx + 1]); };
+    }
+  }
+
+  targetSections.forEach(secName => {
     const items = preset.chords
       .map((ch, idx) => ({ ch, idx }))
       .filter(x => x.ch.section === secName);
@@ -1622,21 +2037,27 @@ function renderSections() {
     const secEl = document.createElement("div");
     secEl.className = "section-block";
 
-    const head = document.createElement("div");
-    head.className = "section-head";
-    head.innerHTML = `
-      <div class="section-title">
-        <span>${secName}</span>
-        <span class="desc">${SECTION_DESCS[secName] || ""}</span>
-      </div>
-      <button class="mini-play">▶ 试听本段</button>
-    `;
-    head.querySelector(".mini-play").addEventListener("click", () => {
-      const startB = items[0].ch.beat;
-      const last = items[items.length - 1].ch;
-      playRange(startB, last.beat + last.dur);
-    });
-    secEl.appendChild(head);
+    if (activeSectionPage === "__ALL__") {
+      const head = document.createElement("div");
+      head.className = "section-head";
+      head.innerHTML = `
+        <div class="section-title">
+          <span>${secName}</span>
+          <span class="desc">${SECTION_DESCS[secName] || ""}</span>
+        </div>
+        <div style="display:flex;gap:6px;">
+          <button type="button" class="mini-play btn-open-sec">✎ 单独编辑</button>
+          <button type="button" class="mini-play btn-aud-sec">▶ 试听本段</button>
+        </div>
+      `;
+      head.querySelector(".btn-open-sec").addEventListener("click", () => selectSectionPage(secName));
+      head.querySelector(".btn-aud-sec").addEventListener("click", () => {
+        const startB = items[0].ch.beat;
+        const last = items[items.length - 1].ch;
+        playRange(startB, last.beat + last.dur);
+      });
+      secEl.appendChild(head);
+    }
 
     const grid = document.createElement("div");
     grid.className = "chord-grid";
@@ -1657,7 +2078,7 @@ function renderSections() {
         <div class="card-lyric">${ch.lyric_hint}</div>
         <div class="card-foot">
           <span>Bass: ${bassNote} · ${ch.dur}拍</span>
-          <button class="swap-btn">换和弦</button>
+          <button type="button" class="swap-btn">换和弦</button>
         </div>
       `;
 
@@ -1671,6 +2092,8 @@ function renderSections() {
         updateSpotlight(ch, ch.beat);
         document.getElementById("lyricSecLabel").textContent = `${ch.section} · 单和弦试听`;
         document.getElementById("lyricDisplay").textContent = ch.lyric_hint;
+        const np = document.getElementById("nowPlayingPill");
+        if (np) np.textContent = `单和弦试听 · ${dispName} (${ch.section.split(" ")[0]})`;
         playChordVoicing(ch, Math.max(2.0, ch.dur));
       });
 
@@ -1699,6 +2122,8 @@ function stopPlayback(silent = false) {
   }
   if (!silent) {
     document.getElementById("lyricSecLabel").textContent = "已停止";
+    const np = document.getElementById("nowPlayingPill");
+    if (np) np.textContent = "已停止 · 点击任意段落或和弦试听";
     if (audioOutput === "host") postAudio("/api/stop");
   }
 }
@@ -1707,6 +2132,8 @@ async function playRange(startBeat, endBeat) {
   stopPlayback(true);
   isPlaying = true;
   const secPerBeat = 60 / bpm;
+  const npInit = document.getElementById("nowPlayingPill");
+  if (npInit) npInit.textContent = "⏳ 正在渲染真实采样音频...";
 
   const chordsInRange = preset.chords
     .map((ch, idx) => ({ ch, idx }))
@@ -1760,12 +2187,14 @@ async function playRange(startBeat, endBeat) {
       const card = document.querySelector(`.chord-card[data-idx="${idx}"]`);
       if (card) {
         card.classList.add("playing");
-        card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        // Never auto-scroll/jump the viewport during playback!
       }
       currentChordMidis = ch.notes.map(n => noteToMidi(n) + transpose);
       highlightPiano(currentChordMidis);
       updateSpotlight(ch, ch.beat);
       document.getElementById("lyricSecLabel").textContent = `正在播放 · ${ch.section}`;
+      const np = document.getElementById("nowPlayingPill");
+      if (np) np.textContent = `▶ ${ch.section.split(" ")[0]} · ${transposeChordLabel(ch.name, transpose)}`;
       if (!melodyEnabled || ch.section.includes("前奏") || ch.section.includes("尾声")) {
         document.getElementById("lyricDisplay").textContent = ch.lyric_hint;
       }
@@ -1804,7 +2233,7 @@ async function playRange(startBeat, endBeat) {
           html += k === i ? `<span class="active-char">${ch}</span>` : ch;
         }
         document.getElementById("lyricDisplay").innerHTML = html;
-        document.getElementById("beatCounter").textContent = `Beat ${m.beat.toFixed(1)} / 104`;
+        document.getElementById("beatCounter").textContent = `Beat ${m.beat.toFixed(1)} / ${preset ? preset.total_beats : 136}`;
       }, delayMs);
       playbackTimers.push(tId);
     });
@@ -1814,6 +2243,8 @@ async function playRange(startBeat, endBeat) {
   playbackTimers.push(setTimeout(() => {
     stopPlayback(true);
     document.getElementById("lyricSecLabel").textContent = "播放完毕 · 可以点击任意卡片换和弦再听一次";
+    const np = document.getElementById("nowPlayingPill");
+    if (np) np.textContent = "播放完毕 · 可切换段落继续编辑";
   }, endMs));
 }
 
@@ -1878,6 +2309,132 @@ function showToast(title, msg, codeText = "") {
   t._hideTimer = setTimeout(() => t.classList.remove("show"), 7500);
 }
 
+// ---------- Start Hub, Workspace Tabs & Project Import/Create ----------
+function switchMainTab(tabName) {
+  activeMainTab = tabName;
+  document.querySelectorAll("#mainTabs .main-tab").forEach(btn => {
+    btn.classList.toggle("active", btn.dataset.tab === tabName);
+  });
+  ["structure", "mixer", "piano"].forEach(k => {
+    const pane = document.getElementById(`tab-${k}`);
+    if (pane) pane.classList.toggle("hidden", k !== tabName);
+  });
+}
+
+function enterWorkspace(loadedPreset, loadedMixer = null) {
+  stopPlayback(true);
+  preset = JSON.parse(JSON.stringify(loadedPreset));
+  bpm = Math.round(preset.bpm || 64);
+  transpose = preset.transpose || 0;
+  document.getElementById("projTitleDisplay").textContent = preset.title || "未命名工程";
+  document.getElementById("bpmSlider").value = Math.min(96, Math.max(54, bpm));
+  document.getElementById("transSlider").value = transpose;
+
+  if (loadedMixer && typeof loadedMixer === "object") {
+    Object.keys(loadedMixer).forEach(k => {
+      if (mixer[k] && typeof loadedMixer[k] === "object") {
+        mixer[k] = { ...mixer[k], ...loadedMixer[k] };
+      }
+    });
+  }
+
+  const avail = getAvailableSections();
+  activeSectionPage = avail[0] || "__ALL__";
+  updateKeyHeader();
+  renderSections();
+  renderMixer();
+  if (preset.chords && preset.chords.length) {
+    updateSpotlight(preset.chords[0], 0);
+    highlightPiano(preset.chords[0].notes.map(n => noteToMidi(n) + transpose));
+  }
+  document.getElementById("startHub").classList.add("hidden");
+  document.getElementById("workspaceShell").classList.remove("hidden");
+  switchMainTab("structure");
+  window.scrollTo({ top: 0, behavior: "instant" });
+}
+
+function createModePreset(mode, titleName) {
+  const base = JSON.parse(JSON.stringify(originalPreset));
+  base.title = (titleName || "").trim() || "我的原创小样";
+  if (mode === "pop_rnb_78") {
+    base.bpm = 78;
+    base.transpose = 7; // Shift up to G Minor / Bb Major bright pop feel or user can transpose freely
+    applyMixerPreset("rainy_night");
+    mixer.guitar.tone = "steel";
+    mixer.guitar.volume = 86;
+    mixer.drums.enabled = true;
+    mixer.drums.mode = "ballad";
+    mixer.drums.volume = 80;
+    mixer.bass.enabled = true;
+    mixer.bass.volume = 96;
+    mixer.cello.enabled = false;
+    mixer.rain.enabled = false;
+    return base;
+  }
+  if (mode === "blank_piano") {
+    base.bpm = 68;
+    base.transpose = 0;
+    const libMap = {};
+    (base.chord_library || []).forEach(c => { libMap[c.name] = c; });
+    const mk = (id, sec, beat, dur, name, hint) => {
+      const c = libMap[name] || base.chord_library[0];
+      return { id, section: sec, beat, dur, name: c.name, roman: c.roman, tag: c.tag, mood: c.mood, notes: [...c.notes], vel: 74, lyric_hint: hint, alts: [c.name] };
+    };
+    base.chords = [
+      mk("b_in1", "前奏 Intro", 0, 4, "Cm9", "前奏第 1 小节（点「换和弦」自由修改）"),
+      mk("b_in2", "前奏 Intro", 4, 4, "Abmaj7", "前奏第 2 小节"),
+      mk("b_v1",  "主歌 Verse", 8, 4, "Cm9", "主歌第 1 句"),
+      mk("b_v2",  "主歌 Verse", 12, 4, "Gm7/Bb", "主歌第 2 句"),
+      mk("b_v3",  "主歌 Verse", 16, 4, "Abmaj7", "主歌第 3 句"),
+      mk("b_v4",  "主歌 Verse", 20, 4, "G7sus4", "主歌第 4 句"),
+      mk("b_c1",  "副歌 Chorus", 24, 4, "Abmaj7", "副歌第 1 句"),
+      mk("b_c2",  "副歌 Chorus", 28, 4, "Ebmaj9", "副歌第 2 句"),
+      mk("b_c3",  "副歌 Chorus", 32, 4, "Fm9", "副歌第 3 句"),
+      mk("b_c4",  "副歌 Chorus", 36, 4, "G7(b13)", "副歌第 4 句"),
+      mk("b_o1",  "尾声 Outro", 40, 4, "Cm(maj9)", "尾声收束"),
+    ];
+    base.melody = [];
+    base.cello_solo = [];
+    base.total_beats = 44;
+    applyMixerPreset("piano_only");
+    return base;
+  }
+  // Default: dark_cello full preset
+  applyMixerPreset("full_band");
+  mixer.rain.enabled = true;
+  return base;
+}
+
+async function handleImportProjectFile(file) {
+  if (!file) return;
+  showToast("⏳ 正在解析工程文件...", `正在读取 ${file.name} ...`);
+  try {
+    const content = await file.text();
+    const res = await fetch("/api/import-project", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ filename: file.name, content }),
+    });
+    const data = await res.json();
+    if (!data.ok) {
+      showToast("导入失败", data.error || "请检查文件是否为 .rpp / .rps 或 .json 工程");
+      return;
+    }
+    enterWorkspace(data.preset, data.mixer || null);
+    if (data.format === "rpp") {
+      const m = data.meta || {};
+      showToast(
+        "✅ 已导入 REAPER 工程！",
+        `已解析「${data.preset.title}」：BPM ${m.bpm} · 识别 ${m.tracks || 0} 条轨道、${m.markers || 0} 个段落标记${m.matchedCompanionJson ? "（并自动关联完整和弦数据）" : ""}。`
+      );
+    } else {
+      showToast("✅ 已导入完整工程！", `已恢复「${data.preset.title}」的全部和弦、曲速与调音台配置。`);
+    }
+  } catch (err) {
+    showToast("导入失败", String(err));
+  }
+}
+
 // ---------- Wire Controls ----------
 async function init() {
   buildPiano();
@@ -1886,11 +2443,79 @@ async function init() {
   originalPreset = JSON.parse(JSON.stringify(preset));
   bpm = preset.bpm;
   transpose = preset.transpose || 0;
-  updateKeyHeader();
-  renderSections();
-  renderMixer();
-  updateSpotlight(preset.chords[0], 0);
-  highlightPiano(preset.chords[0].notes.map(noteToMidi));
+
+  // Fetch audio engine status for both Hub & Workspace badges
+  try {
+    const er = await fetch("/api/engine");
+    const einfo = await er.json();
+    const txt = einfo.ready ? `✅ ${einfo.engine}` : "⚠️ 音频引擎未就绪（请运行 setup_assets.py）";
+    const hb = document.getElementById("hubEngineBadge");
+    const eb = document.getElementById("engineBadge");
+    if (hb) hb.textContent = txt;
+    if (eb) eb.textContent = einfo.ready ? "真实采样引擎就绪" : "请先安装音色";
+  } catch (_) {}
+
+  // Quickstart guide visibility memory
+  const guideEl = document.getElementById("quickGuide");
+  if (localStorage.getItem("maple_hide_guide") === "1" && guideEl) {
+    guideEl.classList.add("hidden");
+  }
+  document.getElementById("btnHideGuide").addEventListener("click", () => {
+    guideEl.classList.add("hidden");
+    localStorage.setItem("maple_hide_guide", "1");
+  });
+  document.getElementById("btnToggleGuide").addEventListener("click", () => {
+    const isHid = guideEl.classList.toggle("hidden");
+    localStorage.setItem("maple_hide_guide", isHid ? "1" : "0");
+  });
+
+  // Start Hub events
+  document.querySelectorAll("#modeList .mode-card").forEach(card => {
+    card.addEventListener("click", () => {
+      document.querySelectorAll("#modeList .mode-card").forEach(c => c.classList.remove("selected"));
+      card.classList.add("selected");
+      selectedNewMode = card.dataset.mode;
+    });
+  });
+
+  document.getElementById("btnCreateProject").addEventListener("click", () => {
+    const name = document.getElementById("newProjName").value;
+    const np = createModePreset(selectedNewMode, name);
+    enterWorkspace(np);
+    showToast("🎉 新工程已创建", `已进入「${np.title}」，点击上方段落标签即可单独编辑每一段和弦！`);
+  });
+
+  document.getElementById("btnOpenDemo").addEventListener("click", () => {
+    enterWorkspace(originalPreset);
+  });
+
+  const dz = document.getElementById("importDropZone");
+  const impInput = document.getElementById("importProjectInput");
+  dz.addEventListener("click", () => impInput.click());
+  dz.addEventListener("dragover", (e) => { e.preventDefault(); dz.style.borderColor = "#ebb05f"; });
+  dz.addEventListener("dragleave", () => { dz.style.borderColor = ""; });
+  dz.addEventListener("drop", (e) => {
+    e.preventDefault();
+    dz.style.borderColor = "";
+    const f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0];
+    if (f) handleImportProjectFile(f);
+  });
+  impInput.addEventListener("change", (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (f) handleImportProjectFile(f);
+    e.target.value = "";
+  });
+
+  document.getElementById("btnBackHub").addEventListener("click", () => {
+    stopPlayback();
+    document.getElementById("workspaceShell").classList.add("hidden");
+    document.getElementById("startHub").classList.remove("hidden");
+  });
+
+  // Main Workspace Tabs
+  document.querySelectorAll("#mainTabs .main-tab").forEach(btn => {
+    btn.addEventListener("click", () => switchMainTab(btn.dataset.tab));
+  });
 
   document.querySelectorAll("#mixerPresets button").forEach(btn => {
     btn.addEventListener("click", () => {
@@ -1943,23 +2568,7 @@ async function init() {
   });
 
   document.getElementById("btnPlayFull").addEventListener("click", () => playRange(0, preset.total_beats));
-  document.getElementById("btnIntro").onclick = () => playRange(0, 16);
-  document.getElementById("btnPlayVerse").addEventListener("click", () => playRange(16, 48));
-  document.getElementById("btnPlayPre").addEventListener("click", () => playRange(48, 64));
-  document.getElementById("btnPlayChorus").addEventListener("click", () => playRange(64, 96));
-  document.getElementById("btnPlayBridge").addEventListener("click", () => playRange(96, 112));
-  document.getElementById("btnPlayFinal").addEventListener("click", () => playRange(112, 136));
   document.getElementById("btnStop").addEventListener("click", () => stopPlayback());
-
-  document.querySelectorAll("#styleSeg button").forEach(btn => {
-    btn.addEventListener("click", () => {
-      document.querySelectorAll("#styleSeg button").forEach(b => b.classList.remove("active"));
-      btn.classList.add("active");
-      playStyle = btn.dataset.style;
-      const mapPreset = { full_band: "full_band", cello_piano: "cello_piano", guitar: "rainy_night", piano_solo: "piano_only" };
-      if (mapPreset[playStyle]) applyMixerPreset(mapPreset[playStyle]);
-    });
-  });
 
   document.getElementById("instSelect").addEventListener("change", (e) => {
     leadInstrument = e.target.value;
@@ -1974,7 +2583,7 @@ async function init() {
     melodyEnabled = !melodyEnabled;
     mixer.melody.enabled = melodyEnabled;
     e.target.classList.toggle("active", melodyEnabled);
-    e.target.textContent = melodyEnabled ? "🎤 主旋律导唱：开" : "🎹 纯和弦伴奏模式";
+    e.target.textContent = melodyEnabled ? "🎤 导唱：开" : "🎹 导唱：关";
     renderMixer();
   });
 
@@ -2001,11 +2610,13 @@ async function init() {
     preset = JSON.parse(JSON.stringify(originalPreset));
     bpm = preset.bpm;
     transpose = 0;
+    document.getElementById("projTitleDisplay").textContent = preset.title || "不再喜欢你";
     document.getElementById("bpmSlider").value = bpm;
     document.getElementById("transSlider").value = 0;
+    activeSectionPage = getAvailableSections()[0] || "__ALL__";
     updateKeyHeader();
     renderSections();
-    showToast("已恢复 V3 暗夜大提琴推荐和弦", "回到 C小调 64 BPM 电影感原创大提琴与三角钢琴进行。");
+    showToast("已恢复默认推荐工程", "回到 C小调 64 BPM 暗夜大提琴与三角钢琴标准进行。");
   });
 
   document.getElementById("btnCloseModal").addEventListener("click", () => {
@@ -2018,7 +2629,7 @@ async function init() {
   document.getElementById("btnExport").addEventListener("click", async () => {
     const btn = document.getElementById("btnExport");
     btn.disabled = true;
-    btn.textContent = "⏳ 正在生成 .mid / .wav / .rpp / .ustx ...";
+    btn.textContent = "⏳ 正在导出工程包...";
     try {
       const payload = { ...preset, bpm, transpose, style: playStyle, leadInstrument, mixer };
       const r = await fetch("/api/export", {
@@ -2029,8 +2640,8 @@ async function init() {
       const data = await r.json();
       if (data.ok) {
         showToast(
-          "✅ 已导出全套原创分轨与 REAPER 14 轨版权证明包！",
-          `已生成 ${data.key} ${data.bpm}BPM 的 7 条独立分轨 WAV + 7 条独立 MIDI + 14 轨 REAPER 工程 + 创作手稿与提交指南：`,
+          "✅ 已导出全套原创分轨与 REAPER 工程包！",
+          `已生成 ${data.key} ${data.bpm}BPM 的独立分轨 WAV + 多轨 MIDI + REAPER (.rpp) + 创作手稿：`,
           `${data.project_dir}\n${data.files.rpp}\n${data.files.guide}`
         );
       } else {
@@ -2040,7 +2651,7 @@ async function init() {
       showToast("导出失败", String(err));
     } finally {
       btn.disabled = false;
-      btn.textContent = "💾 一键导出原创分轨 & 14轨REAPER证明包";
+      btn.textContent = "💾 导出分轨与 REAPER 工程包";
     }
   });
 }
