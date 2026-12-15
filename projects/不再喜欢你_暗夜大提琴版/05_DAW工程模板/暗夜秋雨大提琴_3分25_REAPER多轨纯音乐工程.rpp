@@ -1,0 +1,117 @@
+<REAPER_PROJECT 0.1 "7.86/win64" 1775865600
+  TEMPO 64.00 4 4
+  MARKER 1 0.000 "Intro 前奏 · 钢琴与大提琴酝酿" 0 0 1 R
+  MARKER 2 15.000 "Theme I 第一主题" 0 0 1 R
+  MARKER 3 45.000 "Build I 弦乐推升" 0 0 1 R
+  MARKER 4 60.000 "Climax I 副歌主旋律绽放" 0 0 1 R
+  MARKER 5 90.000 "Interlude 15秒纯大提琴间奏" 0 0 1 R
+  MARKER 6 105.000 "Theme II 第二主题" 0 0 1 R
+  MARKER 7 135.000 "Climax II 饱满高潮" 0 0 1 R
+  MARKER 8 165.000 "Bridge 桥段转折" 0 0 1 R
+  MARKER 9 180.000 "Final 终章回望" 0 0 1 R
+  MARKER 10 195.000 "Outro 尾声散场" 0 0 1 R
+  <TRACK
+    NAME "STEM_01_钢琴主奏_YamahaC5_Piano"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "01_钢琴主奏_YamahaC5_Piano.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\01_钢琴主奏_YamahaC5_Piano.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_02_独奏大提琴_Solo_Cello"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "02_独奏大提琴_Solo_Cello.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\02_独奏大提琴_Solo_Cello.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_03_温暖弦乐_Warm_Strings"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "03_温暖弦乐_Warm_Strings.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\03_温暖弦乐_Warm_Strings.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_04_古典尼龙吉他_Nylon_Guitar"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "04_古典尼龙吉他_Nylon_Guitar.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\04_古典尼龙吉他_Nylon_Guitar.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_05_电贝司_Electric_Bass"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "05_电贝司_Electric_Bass.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\05_电贝司_Electric_Bass.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_06_原声抒情轻鼓_Soft_Drums"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "06_原声抒情轻鼓_Soft_Drums.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\06_原声抒情轻鼓_Soft_Drums.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_07_钢琴叹息独奏对答_Piano_Motif"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "07_钢琴叹息独奏对答_Piano_Motif.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\07_钢琴叹息独奏对答_Piano_Motif.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_08_六段秋雨氛围_Autumn_Rain"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 205.700
+      NAME "08_六段秋雨氛围_Autumn_Rain.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V6_纯音乐毕业版_暗夜秋雨大提琴_3分25秒\\02_独立分轨干声Stems_WAV\\08_六段秋雨氛围_Autumn_Rain.wav"
+      >
+    >
+  >
+>
