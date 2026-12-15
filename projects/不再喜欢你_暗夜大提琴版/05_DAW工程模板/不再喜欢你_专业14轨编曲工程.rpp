@@ -1,0 +1,207 @@
+<REAPER_PROJECT 0.1 "7.86/win64" 1765465200
+  RIPPLE 0
+  TEMPO 64.00 4 4
+  SAMPLERATE 44100 0 0
+  MARKER 1 0.000 "Intro 前奏 · 钢琴与大提琴酝酿" 0 0 1 R
+  MARKER 2 15.000 "Verse 主歌 · 暗夜克制独白" 0 0 1 R
+  MARKER 3 45.000 "Pre-Chorus 预副歌 · 情绪推起" 0 0 1 R
+  MARKER 4 60.000 "Chorus 副歌 · 深沉情感倾泻" 0 0 1 R
+  MARKER 5 90.000 "Bridge 桥段 · 亮明底线与情绪大转折" 0 0 1 R
+  MARKER 6 105.000 "Final Chorus 终段副歌 · 彻底释怀" 0 0 1 R
+  MARKER 7 120.000 "Outro 尾声 · 大提琴安静落幕" 0 0 1 R
+  <TRACK
+    NAME "STEM_01_钢琴主奏_YamahaC5_Piano"
+    VOLPAN 1.000000 -0.060000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "01_钢琴主奏_YamahaC5_Piano.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\01_钢琴主奏_YamahaC5_Piano.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_02_独奏大提琴酝酿情绪_Solo_Cello"
+    VOLPAN 0.800000 -0.100000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "02_独奏大提琴酝酿情绪_Solo_Cello.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\02_独奏大提琴酝酿情绪_Solo_Cello.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_03_温暖弦乐与中提琴_Warm_Strings"
+    VOLPAN 0.620000 0.120000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "03_温暖弦乐与中提琴_Warm_Strings.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\03_温暖弦乐与中提琴_Warm_Strings.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_04_原声吉他_Acoustic_Guitar"
+    VOLPAN 0.670000 0.180000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "04_原声吉他_Acoustic_Guitar.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\04_原声吉他_Acoustic_Guitar.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_05_电贝司_Electric_Bass"
+    VOLPAN 1.050000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "05_电贝司_Electric_Bass.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\05_电贝司_Electric_Bass.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_06_原声抒情鼓组_Acoustic_Drums"
+    VOLPAN 0.720000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "06_原声抒情鼓组_Acoustic_Drums.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\06_原声抒情鼓组_Acoustic_Drums.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_07_主旋律导唱_Vocal_Guide"
+    VOLPAN 1.100000 0.040000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "07_主旋律导唱_Vocal_Guide.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\07_主旋律导唱_Vocal_Guide.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "STEM_08_秋雨空间氛围_Autumn_Rain"
+    VOLPAN 1.000000 0.000000 -1 -1 1
+    MUTESOLO 0 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "08_秋雨空间氛围_Autumn_Rain.wav"
+      <SOURCE WAVE
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\03_独立分轨干声Stems_WAV\\08_秋雨空间氛围_Autumn_Rain.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_01_钢琴主奏_YamahaC5_Piano(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "01_钢琴主奏_YamahaC5_Piano.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\01_钢琴主奏_YamahaC5_Piano.mid"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_02_独奏大提琴酝酿情绪_Solo_Cello(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "02_独奏大提琴酝酿情绪_Solo_Cello.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\02_独奏大提琴酝酿情绪_Solo_Cello.mid"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_03_温暖弦乐与中提琴_Warm_Strings(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "03_温暖弦乐与中提琴_Warm_Strings.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\03_温暖弦乐与中提琴_Warm_Strings.mid"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_04_原声吉他_Acoustic_Guitar(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "04_原声吉他_Acoustic_Guitar.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\04_原声吉他_Acoustic_Guitar.mid"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_05_电贝司_Electric_Bass(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "05_电贝司_Electric_Bass.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\05_电贝司_Electric_Bass.mid"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_06_原声抒情鼓组_Acoustic_Drums(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "06_原声抒情鼓组_Acoustic_Drums.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\06_原声抒情鼓组_Acoustic_Drums.mid"
+      >
+    >
+  >
+  <TRACK
+    NAME "MIDI_07_主旋律导唱_Vocal_Guide(双击可编辑音符与表情曲线)"
+    VOLPAN 0.850000 0.000000 -1 -1 1
+    MUTESOLO 1 0 0
+    <ITEM
+      POSITION 0
+      LENGTH 130.700
+      NAME "07_主旋律导唱_Vocal_Guide.mid"
+      <SOURCE MIDI
+        FILE "D:\\ComfyUI\\output\\music_studio\\projects\\不再喜欢你_和弦原创\\V3_暗夜大提琴版_原创工程\\02_多轨MIDI原始工程\\07_主旋律导唱_Vocal_Guide.mid"
+      >
+    >
+  >
+>

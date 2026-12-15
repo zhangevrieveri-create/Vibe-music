@@ -1,0 +1,5 @@
+numpy>=1.26.0
+scipy>=1.11.0
+PyYAML>=6.0
+soundfile>=0.12.1
+torchaudio>=2.1.0

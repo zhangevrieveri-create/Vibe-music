@@ -1,0 +1,2051 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>秋枫和弦工作室 · Maple Chord Studio</title>
+<style>
+  :root {
+    --bg: #0d0a0b;
+    --bg-elev: rgba(25, 20, 22, 0.84);
+    --bg-card: rgba(31, 24, 26, 0.78);
+    --bg-card-hover: rgba(45, 34, 36, 0.92);
+    --border: rgba(235, 176, 95, 0.16);
+    --border-strong: rgba(235, 176, 95, 0.45);
+    --gold: #ebb05f;
+    --gold-soft: rgba(235, 176, 95, 0.16);
+    --maple: #e0635a;
+    --maple-soft: rgba(224, 99, 90, 0.18);
+    --teal: #6fd3c4;
+    --teal-soft: rgba(111, 211, 196, 0.16);
+    --text: #f5eee8;
+    --muted: #a99b93;
+    --dim: #746761;
+    --radius: 16px;
+    --shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei UI", "PingFang SC", sans-serif;
+    background:
+      radial-gradient(900px 520px at 14% -5%, rgba(224, 99, 90, 0.16), transparent 60%),
+      radial-gradient(760px 480px at 88% 8%, rgba(235, 176, 95, 0.14), transparent 62%),
+      radial-gradient(640px 420px at 50% 100%, rgba(111, 211, 196, 0.08), transparent 65%),
+      var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.5;
+    padding-bottom: 56px;
+  }
+
+  .app {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 22px 24px 40px;
+  }
+
+  /* Header */
+  .topbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .logo {
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #e0635a, #ebb05f);
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    box-shadow: 0 8px 24px rgba(224, 99, 90, 0.32);
+  }
+  .brand h1 {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand .pill {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--gold-soft);
+    color: var(--gold);
+    border: 1px solid rgba(235, 176, 95, 0.3);
+  }
+  .brand p {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+
+  button {
+    font-family: inherit;
+    cursor: pointer;
+    border: none;
+    transition: all 0.16s ease;
+  }
+
+  .btn {
+    padding: 10px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--text);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+  }
+  .btn:hover { background: rgba(255, 255, 255, 0.12); transform: translateY(-1px); }
+  .btn.active {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: var(--border-strong);
+  }
+  .btn-primary {
+    background: linear-gradient(135deg, #d95b52, #e5a34e);
+    color: #160d0b;
+    border: none;
+    box-shadow: 0 8px 24px rgba(224, 99, 90, 0.28);
+  }
+  .btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+  .btn-stop {
+    background: rgba(224, 99, 90, 0.18);
+    color: #ff9c94;
+    border: 1px solid rgba(224, 99, 90, 0.36);
+  }
+
+  /* Control Dock */
+  .dock {
+    background: var(--bg-elev);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    backdrop-filter: blur(14px);
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .dock-group {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .seg {
+    display: inline-flex;
+    background: rgba(0, 0, 0, 0.34);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 11px;
+    padding: 3px;
+    gap: 3px;
+  }
+  .seg button {
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    background: transparent;
+    color: var(--muted);
+  }
+  .seg button.active {
+    background: var(--gold-soft);
+    color: var(--gold);
+  }
+
+  .slider-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 6px 12px;
+    border-radius: 11px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .slider-box strong { color: var(--gold); min-width: 48px; text-align: right; }
+  .slider-box input[type="range"] {
+    width: 88px;
+    accent-color: var(--gold);
+    cursor: pointer;
+  }
+
+  /* Spotlight Stage + Piano */
+  .stage {
+    background: linear-gradient(160deg, rgba(35, 24, 26, 0.88), rgba(18, 14, 16, 0.92));
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 20px 22px 18px;
+    box-shadow: var(--shadow);
+    margin-bottom: 22px;
+  }
+  .stage-top {
+    display: grid;
+    grid-template-columns: 1.15fr 1.35fr;
+    gap: 20px;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+  @media (max-width: 900px) {
+    .stage-top { grid-template-columns: 1fr; }
+  }
+
+  .spotlight-chord {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+  }
+  .chord-badge-lg {
+    min-width: 146px;
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: radial-gradient(circle at 20% 20%, rgba(235, 176, 95, 0.22), rgba(224, 99, 90, 0.12));
+    border: 1px solid var(--border-strong);
+    text-align: center;
+  }
+  .chord-badge-lg .name {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--gold);
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+  }
+  .chord-badge-lg .roman {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+  }
+  .chord-explain .tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 999px;
+    background: var(--maple-soft);
+    color: #ff9c94;
+    margin-bottom: 6px;
+  }
+  .chord-explain .mood {
+    font-size: 14px;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+  .chord-explain .notes-list {
+    font-size: 12px;
+    color: var(--muted);
+    font-family: Consolas, monospace;
+  }
+
+  .lyric-stage {
+    background: rgba(0, 0, 0, 0.32);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 16px;
+    padding: 16px 20px;
+    min-height: 102px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .lyric-sec {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: var(--gold);
+    margin-bottom: 6px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .lyric-line {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #fff6ee;
+  }
+  .lyric-line .active-char {
+    color: var(--gold);
+    text-shadow: 0 0 18px rgba(235, 176, 95, 0.6);
+  }
+  .lyric-sub {
+    font-size: 12px;
+    color: var(--dim);
+    margin-top: 6px;
+  }
+
+  /* Legend */
+  .piano-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 12px;
+    color: var(--muted);
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .legend {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+  .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    margin-right: 5px;
+  }
+
+  /* Visual Piano */
+  .piano-wrap {
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .piano {
+    position: relative;
+    height: 112px;
+    min-width: 780px;
+    display: flex;
+    user-select: none;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+  }
+  .key-white {
+    flex: 1;
+    height: 100%;
+    background: linear-gradient(180deg, #f3ede7 0%, #dfd6ce 100%);
+    border-right: 1px solid #b8aca2;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 6px;
+    font-size: 10px;
+    color: #796e67;
+    cursor: pointer;
+    transition: background 0.08s ease;
+  }
+  .key-white:hover { background: #fff9f2; }
+  .key-white.lit-chord {
+    background: linear-gradient(180deg, #ffe2ae 0%, #ebb05f 100%);
+    color: #2c1808;
+    font-weight: 700;
+  }
+  .key-white.lit-bass {
+    background: linear-gradient(180deg, #ffb4ae 0%, #e0635a 100%);
+    color: #290b08;
+    font-weight: 700;
+  }
+  .key-white.lit-melody {
+    background: linear-gradient(180deg, #bff6ed 0%, #5bcab9 100%);
+    color: #092622;
+    font-weight: 700;
+  }
+
+  .key-black {
+    position: absolute;
+    top: 0;
+    width: 1.25%;
+    height: 62%;
+    background: linear-gradient(180deg, #2b2526 0%, #131011 100%);
+    border: 1px solid #090708;
+    border-radius: 0 0 6px 6px;
+    z-index: 3;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    transition: background 0.08s ease;
+  }
+  .key-black:hover { background: #3b3234; }
+  .key-black.lit-chord { background: linear-gradient(180deg, #f3be72, #c9862e); }
+  .key-black.lit-bass { background: linear-gradient(180deg, #f07e76, #b83a31); }
+  .key-black.lit-melody { background: linear-gradient(180deg, #86e8d9, #339c8d); }
+
+  /* Sections & Chord Cards */
+  .section-block {
+    margin-bottom: 22px;
+  }
+  .section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    padding: 0 4px;
+  }
+  .section-title {
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .section-title .desc {
+    font-size: 12px;
+    font-weight: 400;
+    color: var(--muted);
+  }
+  .mini-play {
+    padding: 5px 11px;
+    border-radius: 9px;
+    font-size: 12px;
+    font-weight: 600;
+    background: rgba(235, 176, 95, 0.12);
+    color: var(--gold);
+    border: 1px solid rgba(235, 176, 95, 0.25);
+  }
+  .mini-play:hover { background: rgba(235, 176, 95, 0.22); }
+
+  .chord-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+    gap: 10px;
+  }
+  .chord-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 12px 13px;
+    cursor: pointer;
+    position: relative;
+    transition: all 0.16s ease;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .chord-card:hover {
+    background: var(--bg-card-hover);
+    border-color: rgba(235, 176, 95, 0.35);
+    transform: translateY(-2px);
+  }
+  .chord-card.playing {
+    background: linear-gradient(145deg, rgba(224, 99, 90, 0.22), rgba(235, 176, 95, 0.18));
+    border-color: var(--gold);
+    box-shadow: 0 0 24px rgba(235, 176, 95, 0.24);
+  }
+  .chord-card.special {
+    border-color: rgba(224, 99, 90, 0.32);
+  }
+
+  .card-row1 {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .card-name {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text);
+  }
+  .chord-card.playing .card-name { color: var(--gold); }
+  .card-roman {
+    font-size: 11px;
+    color: var(--muted);
+    font-family: Consolas, monospace;
+  }
+  .card-tag {
+    display: inline-block;
+    align-self: flex-start;
+    font-size: 10px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.07);
+    color: #d6c8be;
+  }
+  .card-tag.hot {
+    background: var(--maple-soft);
+    color: #ff9f97;
+  }
+  .card-lyric {
+    font-size: 12px;
+    color: #d7cdc6;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .card-foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2px;
+    font-size: 11px;
+    color: var(--dim);
+  }
+  .swap-btn {
+    padding: 3px 8px;
+    border-radius: 7px;
+    font-size: 11px;
+    background: rgba(255, 255, 255, 0.06);
+    color: var(--muted);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+  }
+  .swap-btn:hover {
+    background: var(--gold-soft);
+    color: var(--gold);
+    border-color: var(--border-strong);
+  }
+
+  /* Modal for Swapping Chords */
+  .modal-mask {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(6px);
+    display: none;
+    place-items: center;
+    z-index: 50;
+    padding: 20px;
+  }
+  .modal-mask.open { display: grid; }
+  .modal {
+    width: min(740px, 100%);
+    max-height: 84vh;
+    overflow-y: auto;
+    background: #1a1416;
+    border: 1px solid var(--border-strong);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.65);
+  }
+  .modal-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+  }
+  .modal-head h3 { font-size: 17px; color: var(--gold); }
+  .lib-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+    gap: 10px;
+  }
+  .lib-item {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .lib-item.recommended { border-color: rgba(235, 176, 95, 0.45); background: rgba(235, 176, 95, 0.07); }
+  .lib-item-top { display: flex; justify-content: space-between; align-items: center; }
+  .lib-item-top strong { font-size: 16px; color: var(--text); }
+  .lib-item p { font-size: 11px; color: var(--muted); }
+  .lib-actions { display: flex; gap: 6px; margin-top: 4px; }
+  .lib-actions button {
+    flex: 1;
+    padding: 5px 8px;
+    border-radius: 8px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .btn-try { background: rgba(255, 255, 255, 0.08); color: var(--text); }
+  .btn-use { background: var(--gold); color: #191009; }
+
+  /* Toast */
+  .toast {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    max-width: 440px;
+    background: #1d1719;
+    border: 1px solid var(--border-strong);
+    border-radius: 14px;
+    padding: 14px 16px;
+    box-shadow: var(--shadow);
+    z-index: 60;
+    display: none;
+    font-size: 13px;
+  }
+  .toast.show { display: block; }
+  .toast h4 { color: var(--gold); margin-bottom: 5px; font-size: 14px; }
+  .toast code {
+    display: block;
+    font-size: 11px;
+    color: var(--teal);
+    background: rgba(0, 0, 0, 0.35);
+    padding: 6px 8px;
+    border-radius: 8px;
+    margin-top: 6px;
+    word-break: break-all;
+  }
+  .inst-select {
+    background: #1d1719;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 7px 10px;
+    font-size: 12.5px;
+    cursor: pointer;
+    outline: none;
+  }
+  .inst-select:hover, .inst-select:focus { border-color: var(--gold); }
+  .pill-real {
+    background: rgba(111, 211, 196, 0.14);
+    border-color: rgba(111, 211, 196, 0.45);
+    color: #7ee3d4;
+  }
+  /* ---------- Interactive Producer Mixer Console ---------- */
+  .mixer-deck {
+    background: linear-gradient(180deg, rgba(31, 24, 28, 0.96), rgba(20, 16, 19, 0.96));
+    border: 1px solid var(--border-strong);
+    border-radius: 18px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+    box-shadow: var(--shadow);
+  }
+  .mixer-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .mixer-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--gold);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .mixer-title small {
+    font-weight: 400;
+    color: var(--muted);
+    font-size: 12px;
+  }
+  .mixer-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .mixer-presets button {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-size: 12px;
+    cursor: pointer;
+    transition: all .15s;
+  }
+  .mixer-presets button:hover, .mixer-presets button.active {
+    background: rgba(235, 176, 95, 0.20);
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+  .mixer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  .ch-card {
+    background: rgba(14, 11, 13, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    border-radius: 12px;
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: border-color .15s, opacity .15s;
+  }
+  .ch-card.off { opacity: 0.48; }
+  .ch-card.soloed { border-color: #ebb05f; box-shadow: 0 0 0 1px rgba(235, 176, 95, 0.35); }
+  .ch-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  .ch-name {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--text);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .ch-btns { display: flex; gap: 4px; }
+  .ch-btn {
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--muted);
+    border-radius: 6px;
+    padding: 2px 7px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .ch-btn.on { background: rgba(111, 211, 196, 0.22); border-color: #6fd3c4; color: #7ee3d4; }
+  .ch-btn.solo.active { background: rgba(235, 176, 95, 0.28); border-color: var(--gold); color: var(--gold); }
+  .ch-slider-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .ch-slider-row input[type="range"] { flex: 1; accent-color: #ebb05f; cursor: pointer; }
+  .ch-slider-row strong { width: 38px; text-align: right; color: var(--gold); font-size: 11.5px; }
+  .ch-extra {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    font-size: 11.5px;
+  }
+  .ch-extra select, .ch-extra input[type="number"] {
+    background: #1d1719;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: 11.5px;
+    flex: 1;
+    min-width: 0;
+  }
+  .ch-upload-btn {
+    background: rgba(235, 176, 95, 0.16);
+    border: 1px dashed var(--gold);
+    color: var(--gold);
+    border-radius: 8px;
+    padding: 5px 8px;
+    font-size: 11.5px;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+  }
+  .ch-upload-btn:hover { background: rgba(235, 176, 95, 0.26); }
+  .sec-panel {
+    margin-top: 4px;
+    padding-top: 7px;
+    border-top: 1px dashed rgba(255, 255, 255, 0.09);
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .sec-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .sec-pill {
+    width: 42px;
+    text-align: center;
+    padding: 1px 4px;
+    border-radius: 5px;
+    border: 1px solid var(--border);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--muted);
+    font-size: 10.5px;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+  .sec-pill.on {
+    background: rgba(111, 211, 196, 0.20);
+    border-color: #6fd3c4;
+    color: #7ee3d4;
+  }
+  .sec-row input[type="range"] { flex: 1; height: 4px; accent-color: #6fd3c4; cursor: pointer; }
+  .sec-row span.sec-val { width: 32px; text-align: right; color: var(--text); font-size: 10.5px; }
+  .ch-btn.sec-toggle.active { background: rgba(111, 211, 196, 0.18); border-color: #6fd3c4; color: #7ee3d4; }
+  .master-bar {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+  }
+  .master-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .master-item input[type="range"] { flex: 1; accent-color: #6fd3c4; cursor: pointer; }
+  .master-item strong { width: 42px; text-align: right; color: #7ee3d4; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="brand">
+      <div class="logo">🍁</div>
+      <div>
+        <h1>
+          暗夜大提琴全功能工作室 V4 · 《不再喜欢你》
+          <span class="pill" id="keyBadge">C小调 · 64 BPM</span>
+          <span class="pill pill-real" id="engineBadge">🎛️ 9轨自由注入调音台 + 真采样大提琴/钢琴 + 原创分轨工程</span>
+        </h1>
+        <p>自己点选注入任意乐器与本地音频 · 独立控制每轨音量/独奏/混响/低音厚度 · 一键导出完整分轨 WAV + 14+轨 REAPER 原创版权证明包</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="btn" id="btnReset">↺ 恢复V3推荐和弦</button>
+      <button class="btn btn-primary" id="btnExport">💾 一键导出原创分轨 & 14轨REAPER证明包</button>
+    </div>
+  </div>
+
+  <div class="dock">
+    <div class="dock-group">
+      <button class="btn btn-primary" id="btnPlayFull">▶ 播完整曲</button>
+      <button class="btn active" id="btnIntro">🎻 试听大提琴+钢琴前奏</button>
+      <button class="btn" id="btnPlayVerse">主歌</button>
+      <button class="btn" id="btnPlayPre">预副歌</button>
+      <button class="btn" id="btnPlayChorus">副歌高潮</button>
+      <button class="btn" id="btnPlayBridge">🌉 桥段 Bridge</button>
+      <button class="btn" id="btnPlayFinal">终段副歌</button>
+      <button class="btn btn-stop" id="btnStop">■ 停止</button>
+    </div>
+
+    <div class="dock-group">
+      <div class="seg" id="styleSeg">
+        <button class="active" data-style="full_band">🍁 暗夜电影全乐队</button>
+        <button data-style="cello_piano">🎻 大提琴+三角钢琴</button>
+        <button data-style="guitar">🎸 古典吉他+大提琴</button>
+        <button data-style="piano_solo">🎹 纯深沉三角钢琴</button>
+      </div>
+      <select class="inst-select" id="instSelect" title="切换主旋律导唱与下方琴键的真实乐器采样">
+        <option value="warm_piano" selected>🎹 导唱/琴键：柔和原声三角钢琴（推荐·不盖低音）</option>
+        <option value="cello">🎻 导唱/琴键：深沉独奏大提琴 Cello</option>
+        <option value="piano">🎹 导唱/琴键：雅马哈 C5 亮三角钢琴</option>
+        <option value="violin">🎻 导唱/琴键：独奏小提琴 Violin</option>
+        <option value="flute">🪈 导唱/琴键：音乐厅长笛 Flute</option>
+        <option value="guitar">🎸 导唱/琴键：原声钢弦木吉他</option>
+        <option value="nylon">🎸 导唱/琴键：古典尼龙弦吉他</option>
+        <option value="harp">🎼 导唱/琴键：交响竖琴 Harp</option>
+        <option value="epiano">🎹 导唱/琴键：温暖罗德电钢 Rhodes</option>
+      </select>
+      <button class="btn active" id="btnMelodyToggle">🎤 主旋律导唱：开</button>
+      <button class="btn active" id="btnAudioOut">🔊 本机扬声器直出</button>
+    </div>
+
+    <div class="dock-group">
+      <div class="slider-box">
+        <span>速度</span>
+        <input type="range" id="bpmSlider" min="54" max="84" value="64" />
+        <strong id="bpmVal">64 BPM</strong>
+      </div>
+      <div class="slider-box">
+        <span>移调</span>
+        <input type="range" id="transSlider" min="-5" max="5" value="0" />
+        <strong id="transVal">原调 C小调</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive 9-Track Producer Mixer & Custom Audio Injection Console -->
+  <div class="mixer-deck" id="mixerDeck">
+    <div class="mixer-head">
+      <div class="mixer-title">
+        🎛️ 自由注入音轨调音台
+        <small>点亮【注入】即加入该乐器，拖滑块自由调大小，点【S】单独细听这一轨，调完直接点上方播放或导出！</small>
+      </div>
+      <div class="mixer-presets" id="mixerPresets">
+        <button class="active" data-preset="cello_piano">🎻 极净：钢琴+大提琴（默认）</button>
+        <button data-preset="full_band">🍁 暗夜全乐队</button>
+        <button data-preset="rainy_night">🌧️ 雨夜钢琴+吉他</button>
+        <button data-preset="piano_only">🎹 纯钢琴独奏</button>
+      </div>
+    </div>
+
+    <div class="mixer-grid" id="mixerGrid"></div>
+
+    <div class="master-bar">
+      <div class="master-item">
+        <span>🏛️ 空间混响</span>
+        <input type="range" id="masterReverb" min="0" max="100" value="36" />
+        <strong id="masterReverbVal">36%</strong>
+      </div>
+      <div class="master-item">
+        <span>🔥 低音情绪厚重度</span>
+        <input type="range" id="masterBass" min="0" max="100" value="62" />
+        <strong id="masterBassVal">62%</strong>
+      </div>
+      <div class="master-item">
+        <span>🌙 高音柔和度（防刺耳）</span>
+        <input type="range" id="masterSoft" min="0" max="100" value="58" />
+        <strong id="masterSoftVal">58%</strong>
+      </div>
+    </div>
+    <input type="file" id="customAudioInput" accept=".wav,.mp3,.flac,.ogg,.m4a" style="display:none" />
+  </div>
+
+  <!-- Spotlight & Interactive Piano -->
+  <div class="stage">
+    <div class="stage-top">
+      <div class="spotlight-chord">
+        <div class="chord-badge-lg">
+          <div class="name" id="spotName">Dadd9</div>
+          <div class="roman" id="spotRoman">Iadd9 · 点击下方任意和弦试听</div>
+        </div>
+        <div class="chord-explain">
+          <span class="tag" id="spotTag">清冷开场</span>
+          <div class="mood" id="spotMood">点击下方任意和弦卡片，就能听清它的音色秘密，并实时看到钢琴键怎么按。</div>
+          <div class="notes-list" id="spotNotes">组成音：D2 · A2 · D3 · E3 · F#3 · A3</div>
+        </div>
+      </div>
+
+      <div class="lyric-stage">
+        <div class="lyric-sec">
+          <span id="lyricSecLabel">准备就绪 · 点击「播完整曲」或任意和弦</span>
+          <span id="beatCounter">Beat 0.0 / 104</span>
+        </div>
+        <div class="lyric-line" id="lyricDisplay">我不想再喜欢你了，只是他配不上你的好</div>
+        <div class="lyric-sub" id="lyricSub">提示：打开「主旋律导唱」听词曲完整感觉，关掉可纯听和弦伴奏自己跟着哼旋律～</div>
+      </div>
+    </div>
+
+    <div class="piano-head">
+      <span>交互钢琴（直接点琴键也能弹 · C0 – C7）</span>
+      <div class="legend">
+        <span><i class="dot" style="background:#e0635a"></i>低音 Bass（下行线条）</span>
+        <span><i class="dot" style="background:#ebb05f"></i>右手和弦色彩音</span>
+        <span><i class="dot" style="background:#6fd3c4"></i>主旋律音符</span>
+      </div>
+    </div>
+    <div class="piano-wrap">
+      <div class="piano" id="piano"></div>
+    </div>
+  </div>
+
+  <!-- Sections Container -->
+  <div id="sectionsContainer"></div>
+</div>
+
+<!-- Chord Swapper Modal -->
+<div class="modal-mask" id="modalMask">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 id="modalTitle">替换和弦</h3>
+      <button class="btn" id="btnCloseModal">✕ 关闭</button>
+    </div>
+    <div class="lib-grid" id="libGrid"></div>
+  </div>
+</div>
+
+<!-- Toast -->
+<div class="toast" id="toast"></div>
+
+<script>
+const NOTE_NAMES = { C:0, D:2, E:4, F:5, G:7, A:9, B:11 };
+const SHARP_LIST = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"];
+const KEY_NAMES = ["C小调","C#小调","D小调","Eb小调","E小调","F小调","F#小调","G小调","Ab小调","A小调","Bb小调","B小调"];
+const SECTION_DESCS = {
+  "前奏 Intro": "独奏大提琴缓缓酝酿暗夜情绪（Cm9 → Abmaj7#11 → Fm9 → Dm7b5 → G7b9），深沉钢琴留白呼应",
+  "主歌 Verse": "彻底摆脱卡农土味！C小调现代都市叙事（Cm9 → Gm7/Bb → Abmaj7 → Ebadd9/G），尼龙吉他与大提琴轻叹",
+  "预副歌 Pre-Chorus": "大提琴拉升 + 温暖弦乐渐强 + Abm6 催泪开关与 G7(b13) 暗涌推向副歌",
+  "副歌 Chorus": "深沉克制的电影级情绪倾泻（不刺耳不嘶吼），穿插 Abm6 与 C7(b9) 心碎转折",
+  "桥段 Bridge": "周杰伦/林俊杰抒情标配桥段！亮明底线、拉出 Bb4 黄金高音转折，再推向最终释放",
+  "终段副歌 Final Chorus": "桥段蓄力后的终极释怀，温柔落向尾声",
+  "尾声 Outro": "鼓与贝司安静退场，大提琴悠长尾音落在 Cm(maj9) 上彻底释怀"
+};
+
+let preset = null;
+let originalPreset = null;
+let playStyle = "full_band";
+let leadInstrument = "warm_piano";
+let melodyEnabled = true;
+let audioOutput = "host"; // "host" = direct Windows speaker via server, "browser" = Web Audio API
+let bpm = 64;
+let transpose = 0;
+let isPlaying = false;
+let playbackTimers = [];
+let activeModalChordIndex = -1;
+
+function makeSections(overrides = {}) {
+  const base = {
+    intro:  { on: true, vol: 100 },
+    verse:  { on: true, vol: 100 },
+    pre:    { on: true, vol: 100 },
+    chorus: { on: true, vol: 100 },
+    bridge: { on: true, vol: 100 },
+    outro:  { on: true, vol: 100 },
+  };
+  Object.keys(overrides).forEach(k => { base[k] = { ...base[k], ...overrides[k] }; });
+  return base;
+}
+
+const SECTION_LABELS = [
+  { key: "intro",  label: "前奏" },
+  { key: "verse",  label: "主歌" },
+  { key: "pre",    label: "预副歌" },
+  { key: "chorus", label: "副歌" },
+  { key: "bridge", label: "桥段" },
+  { key: "outro",  label: "尾声" },
+];
+
+const expandedSectionCards = new Set(["rain"]); // Rain card shows per-section sliders directly!
+
+let mixer = {
+  piano:   { enabled: true,  solo: false, volume: 100, pan: -6,  octave: 0, sections: makeSections() },
+  cello:   { enabled: true,  solo: false, volume: 80,  pan: -10, scope: "all", style: "pad_long", fadeIn: 65, sections: makeSections() },
+  strings: { enabled: true,  solo: false, volume: 62,  pan: 12,  sections: makeSections() },
+  guitar:  { enabled: true,  solo: false, volume: 67,  pan: 18,  tone: "nylon", sections: makeSections() },
+  bass:    { enabled: true,  solo: false, volume: 105, pan: 0,   sections: makeSections() },
+  drums:   { enabled: true,  solo: false, volume: 72,  pan: 0,   mode: "soft", sections: makeSections() },
+  melody:  { enabled: true,  solo: false, volume: 110, pan: 4,   instrument: "warm_piano", sections: makeSections() },
+  rain:    {
+    enabled: true, solo: false, volume: 35,
+    sections: makeSections({
+      intro:  { on: true,  vol: 20 },
+      verse:  { on: true,  vol: 10 },
+      pre:    { on: true,  vol: 25 },
+      chorus: { on: false, vol: 0 },
+      bridge: { on: true,  vol: 40 },
+      outro:  { on: true,  vol: 60 },
+    }),
+  },
+  custom:  { enabled: false, solo: false, volume: 90,  startBeat: 0, loop: false, filename: "", sections: makeSections() },
+  master:  { reverb: 32, bassWarmth: 55, trebleSoftness: 50 },
+};
+
+const MIXER_TRACKS_META = [
+  { key: "piano",   title: "🎹 雅马哈 C5 钢琴",   maxVol: 150, extra: "piano_oct" },
+  { key: "cello",   title: "🎻 独奏大提琴（酝酿）", maxVol: 150, extra: "cello_scope" },
+  { key: "strings", title: "🎻 温暖弦乐与中提琴", maxVol: 150, extra: null },
+  { key: "guitar",  title: "🎸 原声吉他",         maxVol: 150, extra: "guitar_tone" },
+  { key: "bass",    title: "🎸 电贝司（低频）",   maxVol: 150, extra: null },
+  { key: "drums",   title: "🥁 原声抒情套鼓",     maxVol: 150, extra: "drums_mode" },
+  { key: "melody",  title: "🎤 主旋律导唱",       maxVol: 150, extra: "melody_inst" },
+  { key: "rain",    title: "🌧️ 深夜秋雨氛围",     maxVol: 100, extra: null },
+  { key: "custom",  title: "🎙️ 注入本地音频",     maxVol: 150, extra: "custom_audio" },
+];
+
+function applyMixerPreset(presetName) {
+  Object.keys(mixer).forEach(k => { if (mixer[k] && typeof mixer[k].solo === "boolean") mixer[k].solo = false; });
+  if (presetName === "full_band") {
+    mixer.piano.enabled = true;   mixer.piano.volume = 100;
+    mixer.cello.enabled = true;   mixer.cello.volume = 115;
+    mixer.strings.enabled = true; mixer.strings.volume = 78;
+    mixer.guitar.enabled = true;  mixer.guitar.volume = 88;
+    mixer.bass.enabled = true;    mixer.bass.volume = 105;
+    mixer.drums.enabled = true;   mixer.drums.volume = 72;
+    mixer.rain.enabled = false;
+  } else if (presetName === "cello_piano") {
+    mixer.piano.enabled = true;   mixer.piano.volume = 100;
+    mixer.cello.enabled = true;   mixer.cello.volume = 128;
+    mixer.strings.enabled = true; mixer.strings.volume = 68;
+    mixer.guitar.enabled = false;
+    mixer.bass.enabled = false;
+    mixer.drums.enabled = false;
+    mixer.rain.enabled = false;
+  } else if (presetName === "rainy_night") {
+    mixer.piano.enabled = true;   mixer.piano.volume = 96;
+    mixer.cello.enabled = true;   mixer.cello.volume = 112;
+    mixer.strings.enabled = false;
+    mixer.guitar.enabled = true;  mixer.guitar.volume = 96; mixer.guitar.tone = "nylon";
+    mixer.bass.enabled = false;
+    mixer.drums.enabled = false;
+    mixer.rain.enabled = true;    mixer.rain.volume = 34;
+  } else if (presetName === "piano_only") {
+    mixer.piano.enabled = true;   mixer.piano.volume = 112;
+    mixer.cello.enabled = false;
+    mixer.strings.enabled = false;
+    mixer.guitar.enabled = false;
+    mixer.bass.enabled = false;
+    mixer.drums.enabled = false;
+    mixer.rain.enabled = false;
+  }
+  playStyle = presetName === "piano_only" ? "piano_solo" : (presetName === "cello_piano" ? "cello_piano" : "full_band");
+  renderMixer();
+}
+
+function renderMixer() {
+  const grid = document.getElementById("mixerGrid");
+  if (!grid) return;
+  grid.innerHTML = "";
+  MIXER_TRACKS_META.forEach(meta => {
+    const t = mixer[meta.key];
+    const card = document.createElement("div");
+    card.className = "ch-card" + (!t.enabled ? " off" : "") + (t.solo ? " soloed" : "");
+
+    let extraHtml = "";
+    if (meta.extra === "piano_oct") {
+      extraHtml = `<div class="ch-extra"><span>音区</span><select data-field="octave">
+        <option value="-1" ${t.octave === -1 ? "selected" : ""}>极沉低八度 (-1)</option>
+        <option value="0"  ${t.octave === 0  ? "selected" : ""}>标准深沉原调 (0)</option>
+        <option value="1"  ${t.octave === 1  ? "selected" : ""}>明亮高八度 (+1)</option>
+      </select></div>`;
+    } else if (meta.extra === "cello_scope") {
+      extraHtml = `
+      <div class="ch-extra"><span>写法</span><select data-field="style">
+        <option value="pad_long" ${t.style === "pad_long" ? "selected" : ""}>极简和谐长音（零打架·推荐）</option>
+        <option value="melody"   ${t.style === "melody"   ? "selected" : ""}>独奏旋律线条（原版）</option>
+      </select></div>
+      <div class="ch-slider-row" title="往右拉把起弓从0慢慢推出，彻底消除突兀键入感">
+        <span>柔滑淡入</span>
+        <input type="range" min="0" max="100" value="${t.fadeIn}" data-action="fadeIn" />
+        <strong data-role="fadeVal">${t.fadeIn}%</strong>
+      </div>
+      <div class="ch-extra"><span>出场</span><select data-field="scope">
+        <option value="all" ${t.scope === "all" ? "selected" : ""}>全程大提琴酝酿</option>
+        <option value="intro_chorus" ${t.scope === "intro_chorus" ? "selected" : ""}>仅前奏 + 副歌</option>
+        <option value="chorus_only" ${t.scope === "chorus_only" ? "selected" : ""}>仅副歌高潮切入</option>
+      </select></div>`;
+    } else if (meta.extra === "guitar_tone") {
+      extraHtml = `<div class="ch-extra"><span>音色</span><select data-field="tone">
+        <option value="nylon" ${t.tone === "nylon" ? "selected" : ""}>古典尼龙吉他（温润）</option>
+        <option value="steel" ${t.tone === "steel" ? "selected" : ""}>原声钢弦吉他（清脆）</option>
+      </select></div>`;
+    } else if (meta.extra === "drums_mode") {
+      extraHtml = `<div class="ch-extra"><span>鼓型</span><select data-field="mode">
+        <option value="ballad" ${t.mode === "ballad" ? "selected" : ""}>完整抒情鼓推进</option>
+        <option value="soft" ${t.mode === "soft" ? "selected" : ""}>仅极轻边击轻拍</option>
+      </select></div>`;
+    } else if (meta.extra === "melody_inst") {
+      extraHtml = `<div class="ch-extra"><span>音色</span><select data-field="instrument">
+        <option value="warm_piano" ${t.instrument === "warm_piano" ? "selected" : ""}>柔和原声三角钢琴</option>
+        <option value="cello" ${t.instrument === "cello" ? "selected" : ""}>深沉独奏大提琴</option>
+        <option value="piano" ${t.instrument === "piano" ? "selected" : ""}>雅马哈亮三角钢琴</option>
+        <option value="nylon" ${t.instrument === "nylon" ? "selected" : ""}>古典尼龙弦吉他</option>
+        <option value="guitar" ${t.instrument === "guitar" ? "selected" : ""}>原声钢弦木吉他</option>
+        <option value="flute" ${t.instrument === "flute" ? "selected" : ""}>音乐厅长笛</option>
+        <option value="violin" ${t.instrument === "violin" ? "selected" : ""}>独奏小提琴</option>
+        <option value="harp" ${t.instrument === "harp" ? "selected" : ""}>交响竖琴</option>
+        <option value="epiano" ${t.instrument === "epiano" ? "selected" : ""}>温暖罗德电钢</option>
+      </select></div>`;
+    } else if (meta.extra === "custom_audio") {
+      const lbl = t.filename ? `已注入：${t.filename}` : "＋ 选择本地音频 (WAV/MP3/FLAC)";
+      extraHtml = `
+        <button type="button" class="ch-upload-btn" data-action="upload">${lbl}</button>
+        <div class="ch-extra">
+          <select data-field="startBeat" title="从哪一段切入播放">
+            <option value="0"  ${Number(t.startBeat) === 0  ? "selected" : ""}>从第0拍(前奏)切入</option>
+            <option value="16" ${Number(t.startBeat) === 16 ? "selected" : ""}>从第16拍(主歌)切入</option>
+            <option value="48" ${Number(t.startBeat) === 48 ? "selected" : ""}>从第48拍(预副歌)切入</option>
+            <option value="64" ${Number(t.startBeat) === 64 ? "selected" : ""}>从第64拍(副歌)切入</option>
+          </select>
+          <label style="display:flex;align-items:center;gap:3px;cursor:pointer;color:var(--muted);">
+            <input type="checkbox" data-field="loop" ${t.loop ? "checked" : ""} />循环
+          </label>
+        </div>`;
+    }
+
+    const isSecOpen = expandedSectionCards.has(meta.key);
+    let secHtml = "";
+    if (isSecOpen && t.sections) {
+      const rows = SECTION_LABELS.map(sl => {
+        const sc = t.sections[sl.key] || { on: true, vol: 100 };
+        return `<div class="sec-row">
+          <button type="button" class="sec-pill ${sc.on ? "on" : ""}" data-sec-toggle="${sl.key}" title="点一下开关【${sl.label}】段落">${sl.label}</button>
+          <input type="range" min="0" max="150" value="${sc.vol}" data-sec-vol="${sl.key}" />
+          <span class="sec-val" data-sec-val="${sl.key}">${sc.on ? sc.vol + "%" : "关"}</span>
+        </div>`;
+      }).join("");
+      secHtml = `<div class="sec-panel">${rows}</div>`;
+    }
+
+    card.innerHTML = `
+      <div class="ch-top">
+        <span class="ch-name" title="${meta.title}">${meta.title}</span>
+        <div class="ch-btns">
+          <button type="button" class="ch-btn sec-toggle ${isSecOpen ? "active" : ""}" data-action="secPanel" title="展开/收起：按前奏/主歌/预副歌/副歌/尾声分段开关和调音量">分段</button>
+          <button type="button" class="ch-btn ${t.enabled ? "on" : ""}" data-action="toggle">${t.enabled ? "已注入" : "已关"}</button>
+          <button type="button" class="ch-btn solo ${t.solo ? "active" : ""}" data-action="solo" title="单独只听这一轨">S</button>
+        </div>
+      </div>
+      <div class="ch-slider-row">
+        <span>总音量</span>
+        <input type="range" min="0" max="${meta.maxVol}" value="${t.volume}" data-action="vol" />
+        <strong>${t.volume}%</strong>
+      </div>
+      ${extraHtml}
+      ${secHtml}
+    `;
+
+    card.querySelector('[data-action="secPanel"]').addEventListener("click", () => {
+      if (expandedSectionCards.has(meta.key)) expandedSectionCards.delete(meta.key);
+      else expandedSectionCards.add(meta.key);
+      renderMixer();
+    });
+
+    card.querySelectorAll("[data-sec-toggle]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const sk = btn.dataset.secToggle;
+        const sc = t.sections[sk];
+        sc.on = !sc.on;
+        if (sc.on && sc.vol === 0) sc.vol = 60;
+        renderMixer();
+      });
+    });
+
+    card.querySelectorAll("[data-sec-vol]").forEach(sl => {
+      sl.addEventListener("input", (e) => {
+        const sk = sl.dataset.secVol;
+        const val = parseInt(e.target.value, 10);
+        t.sections[sk].vol = val;
+        t.sections[sk].on = val > 0;
+        const pill = card.querySelector(`[data-sec-toggle="${sk}"]`);
+        const lbl = card.querySelector(`[data-sec-val="${sk}"]`);
+        if (pill) pill.classList.toggle("on", val > 0);
+        if (lbl) lbl.textContent = val > 0 ? `${val}%` : "关";
+      });
+    });
+
+    card.querySelector('[data-action="toggle"]').addEventListener("click", () => {
+      t.enabled = !t.enabled;
+      if (meta.key === "melody") {
+        melodyEnabled = t.enabled;
+        const mBtn = document.getElementById("btnMelodyToggle");
+        if (mBtn) {
+          mBtn.classList.toggle("active", melodyEnabled);
+          mBtn.textContent = melodyEnabled ? "🎤 主旋律导唱：开" : "🎹 纯和弦伴奏模式";
+        }
+      }
+      renderMixer();
+    });
+
+    card.querySelector('[data-action="solo"]').addEventListener("click", () => {
+      t.solo = !t.solo;
+      if (t.solo) t.enabled = true;
+      renderMixer();
+    });
+
+    const volSlider = card.querySelector('[data-action="vol"]');
+    const volLabel = card.querySelector(".ch-slider-row strong");
+    volSlider.addEventListener("input", (e) => {
+      t.volume = parseInt(e.target.value, 10);
+      volLabel.textContent = `${t.volume}%`;
+      if (t.volume > 0 && !t.enabled) {
+        t.enabled = true;
+        card.classList.remove("off");
+        const tb = card.querySelector('[data-action="toggle"]');
+        tb.classList.add("on");
+        tb.textContent = "已注入";
+      }
+    });
+
+    const fadeSlider = card.querySelector('[data-action="fadeIn"]');
+    if (fadeSlider) {
+      const fadeLabel = card.querySelector('[data-role="fadeVal"]');
+      fadeSlider.addEventListener("input", (e) => {
+        t.fadeIn = parseInt(e.target.value, 10);
+        if (fadeLabel) fadeLabel.textContent = `${t.fadeIn}%`;
+      });
+    }
+
+    card.querySelectorAll("[data-field]").forEach(el => {
+      el.addEventListener("change", (e) => {
+        const f = el.dataset.field;
+        if (el.type === "checkbox") {
+          t[f] = el.checked;
+        } else if (f === "octave" || f === "startBeat") {
+          t[f] = Number(el.value);
+        } else {
+          t[f] = el.value;
+          if (meta.key === "melody" && f === "instrument") {
+            leadInstrument = el.value;
+            const topSel = document.getElementById("instSelect");
+            if (topSel) topSel.value = leadInstrument;
+            if (audioOutput === "host") postAudio("/api/play-note", { midi: 60, dur: 1.4, vel: 0.84, instrument: leadInstrument, mixer });
+          }
+        }
+      });
+    });
+
+    const upBtn = card.querySelector('[data-action="upload"]');
+    if (upBtn) {
+      upBtn.addEventListener("click", () => document.getElementById("customAudioInput").click());
+    }
+    grid.appendChild(card);
+  });
+
+  // Sync master sliders
+  document.getElementById("masterReverb").value = mixer.master.reverb;
+  document.getElementById("masterReverbVal").textContent = `${mixer.master.reverb}%`;
+  document.getElementById("masterBass").value = mixer.master.bassWarmth;
+  document.getElementById("masterBassVal").textContent = `${mixer.master.bassWarmth}%`;
+  document.getElementById("masterSoft").value = mixer.master.trebleSoftness;
+  document.getElementById("masterSoftVal").textContent = `${mixer.master.trebleSoftness}%`;
+}
+
+// ---------- Music Math ----------
+function noteToMidi(s) {
+  const m = /^([A-Ga-g])([#b]?)(-?\d+)$/.exec(String(s).trim());
+  if (!m) return 60;
+  let val = NOTE_NAMES[m[1].toUpperCase()];
+  if (m[2] === "#") val += 1;
+  if (m[2] === "b") val -= 1;
+  return (parseInt(m[3], 10) + 1) * 12 + val;
+}
+function midiToNote(m) {
+  const oct = Math.floor(m / 12) - 1;
+  return SHARP_LIST[((m % 12) + 12) % 12] + oct;
+}
+function midiToFreq(m) {
+  return 440 * Math.pow(2, (m - 69) / 12);
+}
+function transposeChordLabel(name, semi) {
+  if (semi === 0) return name;
+  return name.replace(/([A-G])([#b]?)/g, (_, l, acc) => {
+    let idx = NOTE_NAMES[l] + (acc === "#" ? 1 : acc === "b" ? -1 : 0);
+    idx = ((idx + semi) % 12 + 12) % 12;
+    return SHARP_LIST[idx];
+  });
+}
+
+// ---------- Rich Web Audio Acoustic Piano & Strings Synth ----------
+let audioCtx = null;
+let masterGain = null;
+let reverbNode = null;
+
+function ensureAudio() {
+  if (!audioCtx) {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    audioCtx = new AC();
+    masterGain = audioCtx.createGain();
+    masterGain.gain.value = 0.82;
+
+    // Lush stereo hall reverb impulse
+    const sr = audioCtx.sampleRate;
+    const len = Math.floor(sr * 2.2);
+    const imp = audioCtx.createBuffer(2, len, sr);
+    for (let ch = 0; ch < 2; ch++) {
+      const data = imp.getChannelData(ch);
+      for (let i = 0; i < len; i++) {
+        const env = Math.pow(1 - i / len, 2.7);
+        data[i] = (Math.random() * 2 - 1) * env * 0.36;
+      }
+    }
+    reverbNode = audioCtx.createConvolver();
+    reverbNode.buffer = imp;
+
+    const wet = audioCtx.createGain();
+    wet.gain.value = 0.28;
+    const dry = audioCtx.createGain();
+    dry.gain.value = 0.88;
+
+    masterGain.connect(dry);
+    masterGain.connect(reverbNode);
+    reverbNode.connect(wet);
+    dry.connect(audioCtx.destination);
+    wet.connect(audioCtx.destination);
+  }
+  if (audioCtx.state === "suspended") audioCtx.resume();
+}
+
+function playPianoNote(midi, when, durSec, vel = 0.65) {
+  ensureAudio();
+  const freq = midiToFreq(midi);
+  const t0 = Math.max(audioCtx.currentTime, when);
+  const stopAt = t0 + durSec + 1.45;
+
+  const filter = audioCtx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.frequency.setValueAtTime(Math.min(5400, freq * 7.5), t0);
+  filter.frequency.exponentialRampToValueAtTime(Math.max(420, freq * 2.1), t0 + durSec + 0.9);
+
+  const env = audioCtx.createGain();
+  const peak = vel * 0.22;
+  env.gain.setValueAtTime(0.0001, t0);
+  env.gain.linearRampToValueAtTime(peak, t0 + (midi >= 69 ? 0.0025 : 0.014));
+  env.gain.exponentialRampToValueAtTime(Math.max(0.0008, peak * 0.28), t0 + Math.max(0.35, durSec * 0.85));
+  env.gain.exponentialRampToValueAtTime(0.0001, stopAt);
+
+  // Warm 3-partial acoustic piano body
+  const partials = [
+    { mult: 1.0,    amp: 1.0,  type: "triangle" },
+    { mult: 2.0006, amp: 0.38, type: "sine" },
+    { mult: 3.0018, amp: 0.12, type: "sine" },
+  ];
+  partials.forEach(p => {
+    const osc = audioCtx.createOscillator();
+    const g = audioCtx.createGain();
+    osc.type = p.type;
+    osc.frequency.setValueAtTime(freq * p.mult, t0);
+    g.gain.value = p.amp;
+    osc.connect(g);
+    g.connect(filter);
+    osc.start(t0);
+    osc.stop(stopAt + 0.05);
+  });
+
+  filter.connect(env);
+  env.connect(masterGain);
+}
+
+function playStringPad(midis, when, durSec, vel = 0.45) {
+  ensureAudio();
+  const t0 = Math.max(audioCtx.currentTime, when);
+  const stopAt = t0 + durSec + 0.8;
+  const filter = audioCtx.createBiquadFilter();
+  filter.type = "lowpass";
+  filter.frequency.value = 1150;
+  filter.Q.value = 0.7;
+
+  const env = audioCtx.createGain();
+  const peak = vel * 0.07;
+  env.gain.setValueAtTime(0.0001, t0);
+  env.gain.linearRampToValueAtTime(peak, t0 + Math.min(0.45, durSec * 0.4));
+  env.gain.setValueAtTime(peak * 0.85, t0 + durSec);
+  env.gain.exponentialRampToValueAtTime(0.0001, stopAt);
+
+  midis.slice(0, 4).forEach((m, i) => {
+    const f = midiToFreq(m + (i === 0 ? 0 : 12));
+    [-5, 5].forEach(detune => {
+      const osc = audioCtx.createOscillator();
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(f, t0);
+      osc.detune.value = detune;
+      osc.connect(filter);
+      osc.start(t0);
+      osc.stop(stopAt + 0.05);
+    });
+  });
+
+  filter.connect(env);
+  env.connect(masterGain);
+}
+
+function playMelodyNote(midi, when, durSec, vel = 0.8) {
+  ensureAudio();
+  const freq = midiToFreq(midi);
+  const t0 = Math.max(audioCtx.currentTime, when);
+  const stopAt = t0 + durSec + 0.25;
+
+  const osc1 = audioCtx.createOscillator();
+  const osc2 = audioCtx.createOscillator();
+  osc1.type = "sine";
+  osc2.type = "triangle";
+  osc1.frequency.setValueAtTime(freq, t0);
+  osc2.frequency.setValueAtTime(freq * 2, t0);
+
+  // Subtle natural vocal vibrato
+  const lfo = audioCtx.createOscillator();
+  const lfoGain = audioCtx.createGain();
+  lfo.frequency.value = 5.1;
+  lfoGain.gain.setValueAtTime(0, t0);
+  lfoGain.gain.linearRampToValueAtTime(freq * 0.0045, t0 + Math.min(0.35, durSec));
+  lfo.connect(lfoGain);
+  lfoGain.connect(osc1.frequency);
+
+  const g2 = audioCtx.createGain();
+  g2.gain.value = 0.16;
+
+  const env = audioCtx.createGain();
+  const peak = vel * 0.21;
+  env.gain.setValueAtTime(0.0001, t0);
+  env.gain.linearRampToValueAtTime(peak, t0 + 0.045);
+  env.gain.setValueAtTime(peak * 0.9, t0 + Math.max(0.06, durSec - 0.04));
+  env.gain.exponentialRampToValueAtTime(0.0001, stopAt);
+
+  osc1.connect(env);
+  osc2.connect(g2);
+  g2.connect(env);
+  env.connect(masterGain);
+
+  osc1.start(t0); osc2.start(t0); lfo.start(t0);
+  osc1.stop(stopAt + 0.05); osc2.stop(stopAt + 0.05); lfo.stop(stopAt + 0.05);
+}
+
+function postAudio(path, body = {}) {
+  return fetch(path, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(body),
+  }).catch(() => {});
+}
+
+function playChordVoicing(chord, durBeats = 3.0) {
+  const midis = chord.notes.map(n => noteToMidi(n) + transpose);
+  const vel = (chord.vel || 72) / 127;
+  if (audioOutput === "host") {
+    postAudio("/api/play-chord", { midis, bpm, durBeats, vel, style: playStyle, leadInstrument, mixer });
+    return;
+  }
+  ensureAudio();
+  const secPerBeat = 60 / bpm;
+  const durSec = durBeats * secPerBeat;
+  const now = audioCtx.currentTime + 0.01;
+
+  if (playStyle === "block") {
+    midis.forEach((m, i) => playPianoNote(m, now + i * 0.018, durSec, vel * (i === 0 ? 1.05 : 0.85)));
+  } else if (playStyle === "strings") {
+    midis.forEach((m, i) => playPianoNote(m, now + i * 0.025, durSec, vel * 0.88));
+    playStringPad(midis, now, durSec, vel * 0.95);
+  } else {
+    // Maple-style weeping piano arpeggio
+    const pattern = midis.length >= 5
+      ? [0, 1, 2, 3, 4, 3, 2, 1]
+      : [0, 1, 2, 3, 2, 1, 2, 3];
+    const steps = Math.max(4, Math.round(durBeats * 2));
+    const stepSec = secPerBeat * 0.5;
+    for (let s = 0; s < steps; s++) {
+      const m = midis[pattern[s % pattern.length]];
+      const v = vel * (s === 0 ? 1.08 : (s % 2 === 0 ? 0.82 : 0.68));
+      playPianoNote(m, now + s * stepSec, Math.max(0.7, durSec - s * stepSec * 0.6), v);
+    }
+    if (midis.length > 0) {
+      playPianoNote(midis[0], now, durSec, vel * 0.95);
+    }
+  }
+}
+
+// ---------- Visual Piano Keyboard ----------
+const keyElements = new Map();
+function buildPiano() {
+  const piano = document.getElementById("piano");
+  piano.innerHTML = "";
+  const whiteNotes = [];
+  for (let m = 12; m <= 96; m++) {
+    const name = SHARP_LIST[m % 12];
+    if (!name.includes("#")) whiteNotes.push(m);
+  }
+  const whiteCount = whiteNotes.length;
+
+  whiteNotes.forEach((m, idx) => {
+    const el = document.createElement("div");
+    el.className = "key-white";
+    const lbl = midiToNote(m);
+    if (lbl.startsWith("C")) el.textContent = lbl;
+    el.dataset.midi = m;
+    el.addEventListener("mousedown", () => {
+      if (audioOutput === "host") {
+        postAudio("/api/play-note", { midi: m, dur: 1.6, vel: 0.88, instrument: leadInstrument });
+      } else {
+        playPianoNote(m, 0, 1.3, 0.78);
+      }
+      el.classList.add("lit-melody");
+      setTimeout(() => el.classList.remove("lit-melody"), 320);
+    });
+    piano.appendChild(el);
+    keyElements.set(m, el);
+
+    // Black key to the right?
+    const sharpMidi = m + 1;
+    if (sharpMidi <= 96 && SHARP_LIST[sharpMidi % 12].includes("#")) {
+      const blk = document.createElement("div");
+      blk.className = "key-black";
+      const leftPct = ((idx + 1) / whiteCount) * 100 - 0.625;
+      blk.style.left = leftPct + "%";
+      blk.dataset.midi = sharpMidi;
+      blk.addEventListener("mousedown", (e) => {
+        e.stopPropagation();
+        if (audioOutput === "host") {
+          postAudio("/api/play-note", { midi: sharpMidi, dur: 1.6, vel: 0.88, instrument: leadInstrument });
+        } else {
+          playPianoNote(sharpMidi, 0, 1.3, 0.78);
+        }
+        blk.classList.add("lit-melody");
+        setTimeout(() => blk.classList.remove("lit-melody"), 320);
+      });
+      piano.appendChild(blk);
+      keyElements.set(sharpMidi, blk);
+    }
+  });
+}
+
+function highlightPiano(chordMidis, melodyMidi = null) {
+  keyElements.forEach(el => el.classList.remove("lit-chord", "lit-bass", "lit-melody"));
+  chordMidis.forEach((m, idx) => {
+    const el = keyElements.get(m);
+    if (el) el.classList.add(idx === 0 ? "lit-bass" : "lit-chord");
+  });
+  if (melodyMidi !== null) {
+    const melEl = keyElements.get(melodyMidi);
+    if (melEl) {
+      melEl.classList.remove("lit-chord", "lit-bass");
+      melEl.classList.add("lit-melody");
+    }
+  }
+}
+
+// ---------- UI Rendering ----------
+function updateKeyHeader() {
+  const keyIdx = ((preset.base_key_index + transpose) % 12 + 12) % 12;
+  const keyName = KEY_NAMES[keyIdx];
+  document.getElementById("keyBadge").textContent = `${keyName} · ${bpm} BPM`;
+  document.getElementById("bpmVal").textContent = `${bpm} BPM`;
+  document.getElementById("transVal").textContent = transpose === 0 ? `原调 ${keyName}` : `${transpose > 0 ? "+" : ""}${transpose} (${keyName})`;
+}
+
+function updateSpotlight(chord, activeBeat = null) {
+  const dispName = transposeChordLabel(chord.name, transpose);
+  const midis = chord.notes.map(n => noteToMidi(n) + transpose);
+  const noteNames = midis.map(midiToNote);
+  document.getElementById("spotName").textContent = dispName;
+  document.getElementById("spotRoman").textContent = `${chord.roman} · ${chord.section}`;
+  document.getElementById("spotTag").textContent = chord.tag;
+  document.getElementById("spotMood").textContent = chord.mood;
+  document.getElementById("spotNotes").textContent = `低音 ${noteNames[0]} ｜ 组成音：${noteNames.join(" · ")}`;
+  if (activeBeat !== null) {
+    document.getElementById("beatCounter").textContent = `Beat ${activeBeat.toFixed(1)} / ${preset ? preset.total_beats : 136}`;
+  }
+}
+
+function renderSections() {
+  const container = document.getElementById("sectionsContainer");
+  container.innerHTML = "";
+  const sectionOrder = ["前奏 Intro", "主歌 Verse", "预副歌 Pre-Chorus", "副歌 Chorus", "桥段 Bridge", "终段副歌 Final Chorus", "尾声 Outro"];
+
+  sectionOrder.forEach(secName => {
+    const items = preset.chords
+      .map((ch, idx) => ({ ch, idx }))
+      .filter(x => x.ch.section === secName);
+    if (!items.length) return;
+
+    const secEl = document.createElement("div");
+    secEl.className = "section-block";
+
+    const head = document.createElement("div");
+    head.className = "section-head";
+    head.innerHTML = `
+      <div class="section-title">
+        <span>${secName}</span>
+        <span class="desc">${SECTION_DESCS[secName] || ""}</span>
+      </div>
+      <button class="mini-play">▶ 试听本段</button>
+    `;
+    head.querySelector(".mini-play").addEventListener("click", () => {
+      const startB = items[0].ch.beat;
+      const last = items[items.length - 1].ch;
+      playRange(startB, last.beat + last.dur);
+    });
+    secEl.appendChild(head);
+
+    const grid = document.createElement("div");
+    grid.className = "chord-grid";
+
+    items.forEach(({ ch, idx }) => {
+      const isHot = ["眼泪开关", "副属刺痛", "底线亮剑", "离调心碎", "宿命前奏", "下坠推进", "窒息张力"].includes(ch.tag);
+      const dispName = transposeChordLabel(ch.name, transpose);
+      const bassNote = midiToNote(noteToMidi(ch.notes[0]) + transpose);
+      const card = document.createElement("div");
+      card.className = "chord-card" + (isHot ? " special" : "");
+      card.dataset.idx = idx;
+      card.innerHTML = `
+        <div class="card-row1">
+          <span class="card-name">${dispName}</span>
+          <span class="card-roman">${ch.roman}</span>
+        </div>
+        <span class="card-tag ${isHot ? "hot" : ""}">${ch.tag}</span>
+        <div class="card-lyric">${ch.lyric_hint}</div>
+        <div class="card-foot">
+          <span>Bass: ${bassNote} · ${ch.dur}拍</span>
+          <button class="swap-btn">换和弦</button>
+        </div>
+      `;
+
+      card.addEventListener("click", (e) => {
+        if (e.target.classList.contains("swap-btn")) return;
+        stopPlayback();
+        document.querySelectorAll(".chord-card.playing").forEach(c => c.classList.remove("playing"));
+        card.classList.add("playing");
+        const midis = ch.notes.map(n => noteToMidi(n) + transpose);
+        highlightPiano(midis);
+        updateSpotlight(ch, ch.beat);
+        document.getElementById("lyricSecLabel").textContent = `${ch.section} · 单和弦试听`;
+        document.getElementById("lyricDisplay").textContent = ch.lyric_hint;
+        playChordVoicing(ch, Math.max(2.0, ch.dur));
+      });
+
+      card.querySelector(".swap-btn").addEventListener("click", (e) => {
+        e.stopPropagation();
+        openSwapModal(idx);
+      });
+
+      grid.appendChild(card);
+    });
+
+    secEl.appendChild(grid);
+    container.appendChild(secEl);
+  });
+}
+
+// ---------- Playback Engine ----------
+function stopPlayback(silent = false) {
+  isPlaying = false;
+  playbackTimers.forEach(id => clearTimeout(id));
+  playbackTimers = [];
+  document.querySelectorAll(".chord-card.playing").forEach(c => c.classList.remove("playing"));
+  if (audioCtx) {
+    audioCtx.close();
+    audioCtx = null;
+  }
+  if (!silent) {
+    document.getElementById("lyricSecLabel").textContent = "已停止";
+    if (audioOutput === "host") postAudio("/api/stop");
+  }
+}
+
+async function playRange(startBeat, endBeat) {
+  stopPlayback(true);
+  isPlaying = true;
+  const secPerBeat = 60 / bpm;
+
+  const chordsInRange = preset.chords
+    .map((ch, idx) => ({ ch, idx }))
+    .filter(({ ch }) => ch.beat >= startBeat - 0.01 && ch.beat < endBeat - 0.01);
+  const pianoLead = (preset.piano_lead || []).filter(n => n.beat >= startBeat && n.beat < endBeat)
+    .map(n => ({...n, midi: noteToMidi(n.note) + transpose}));
+  const celloSolo = (preset.cello_solo || []).filter(n => n.beat >= startBeat && n.beat < endBeat)
+    .map(n => ({...n, midi: noteToMidi(n.note) + transpose}));
+  const melInRange = preset.melody.filter(m => m.beat >= startBeat - 0.01 && m.beat < endBeat - 0.01);
+
+  if (audioOutput === "host") {
+    document.getElementById("lyricSecLabel").textContent = "正在渲染真采样大提琴与三角钢琴全乐队音频...";
+    await postAudio("/api/play-range", {
+      chords: chordsInRange.map(({ ch }) => ({
+        beat: ch.beat,
+        dur: ch.dur,
+        vel: ch.vel || 72,
+        midis: ch.notes.map(n => noteToMidi(n) + transpose),
+      })),
+      pianoLead,
+      celloSolo,
+      melody: melInRange.map(m => ({
+        beat: m.beat,
+        dur: m.dur,
+        vel: m.vel || 82,
+        midi: noteToMidi(m.note) + transpose,
+      })),
+      startBeat,
+      endBeat,
+      bpm,
+      style: playStyle,
+      melodyEnabled,
+      leadInstrument,
+      mixer,
+    });
+    if (!isPlaying) return;
+  } else {
+    ensureAudio();
+    if (audioCtx && audioCtx.state === "suspended") {
+      await audioCtx.resume();
+    }
+  }
+
+  let currentChordMidis = [];
+
+  chordsInRange.forEach(({ ch, idx }) => {
+    const delayMs = (ch.beat - startBeat) * secPerBeat * 1000;
+    const tId = setTimeout(() => {
+      if (!isPlaying) return;
+      document.querySelectorAll(".chord-card.playing").forEach(c => c.classList.remove("playing"));
+      const card = document.querySelector(`.chord-card[data-idx="${idx}"]`);
+      if (card) {
+        card.classList.add("playing");
+        card.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+      currentChordMidis = ch.notes.map(n => noteToMidi(n) + transpose);
+      highlightPiano(currentChordMidis);
+      updateSpotlight(ch, ch.beat);
+      document.getElementById("lyricSecLabel").textContent = `正在播放 · ${ch.section}`;
+      if (!melodyEnabled || ch.section.includes("前奏") || ch.section.includes("尾声")) {
+        document.getElementById("lyricDisplay").textContent = ch.lyric_hint;
+      }
+      if (audioOutput === "browser") {
+        playChordVoicing(ch, ch.dur);
+      }
+    }, delayMs);
+    playbackTimers.push(tId);
+  });
+
+  for (const n of pianoLead) {
+    playbackTimers.push(setTimeout(() => {
+      if (audioOutput === 'browser') playPianoNote(n.midi, 0, n.dur * secPerBeat, n.vel / 127);
+      highlightPiano(currentChordMidis, n.midi);
+      document.getElementById('lyricDisplay').textContent = `钢琴 · ${midiToNote(n.midi)}`;
+      document.getElementById('beatCounter').textContent = `Beat ${n.beat} / ${preset.total_beats}`;
+    }, (n.beat - startBeat) * secPerBeat * 1000));
+  }
+
+  if (melodyEnabled) {
+    melInRange.forEach((m, i) => {
+      const delayMs = (m.beat - startBeat) * secPerBeat * 1000;
+      const tId = setTimeout(() => {
+        if (!isPlaying) return;
+        const midi = noteToMidi(m.note) + transpose;
+        if (audioOutput === "browser") {
+          playMelodyNote(midi, 0, m.dur * secPerBeat, (m.vel || 90) / 127);
+        }
+        highlightPiano(currentChordMidis, midi);
+
+        const winStart = Math.max(0, i - 3);
+        const winEnd = Math.min(melInRange.length, i + 7);
+        let html = "";
+        for (let k = winStart; k < winEnd; k++) {
+          const ch = melInRange[k].lyric || "";
+          html += k === i ? `<span class="active-char">${ch}</span>` : ch;
+        }
+        document.getElementById("lyricDisplay").innerHTML = html;
+        document.getElementById("beatCounter").textContent = `Beat ${m.beat.toFixed(1)} / 104`;
+      }, delayMs);
+      playbackTimers.push(tId);
+    });
+  }
+
+  const endMs = (endBeat - startBeat) * secPerBeat * 1000 + 1600;
+  playbackTimers.push(setTimeout(() => {
+    stopPlayback(true);
+    document.getElementById("lyricSecLabel").textContent = "播放完毕 · 可以点击任意卡片换和弦再听一次";
+  }, endMs));
+}
+
+// ---------- Chord Swapper Modal ----------
+function openSwapModal(chordIdx) {
+  activeModalChordIndex = chordIdx;
+  const target = preset.chords[chordIdx];
+  document.getElementById("modalTitle").textContent =
+    `替换第 ${chordIdx + 1} 格和弦（当前：${transposeChordLabel(target.name, transpose)} · ${target.lyric_hint}）`;
+
+  const grid = document.getElementById("libGrid");
+  grid.innerHTML = "";
+  const recSet = new Set(target.alts || []);
+  const sortedLib = [...preset.chord_library].sort((a, b) => (recSet.has(b.name) ? 1 : 0) - (recSet.has(a.name) ? 1 : 0));
+
+  sortedLib.forEach(item => {
+    const isRec = recSet.has(item.name);
+    const disp = transposeChordLabel(item.name, transpose);
+    const el = document.createElement("div");
+    el.className = "lib-item" + (isRec ? " recommended" : "");
+    el.innerHTML = `
+      <div class="lib-item-top">
+        <strong>${disp}</strong>
+        <span class="card-tag ${isRec ? "hot" : ""}">${isRec ? "推荐 · " : ""}${item.tag}</span>
+      </div>
+      <p>${item.mood}</p>
+      <div class="lib-actions">
+        <button class="btn-try">🔊 试听</button>
+        <button class="btn-use">✓ 换这个</button>
+      </div>
+    `;
+    el.querySelector(".btn-try").addEventListener("click", () => {
+      playChordVoicing({ ...item, vel: 76 }, 2.5);
+      highlightPiano(item.notes.map(n => noteToMidi(n) + transpose));
+    });
+    el.querySelector(".btn-use").addEventListener("click", () => {
+      preset.chords[chordIdx] = {
+        ...target,
+        name: item.name,
+        roman: item.roman,
+        tag: item.tag,
+        mood: item.mood,
+        notes: [...item.notes],
+      };
+      document.getElementById("modalMask").classList.remove("open");
+      renderSections();
+      playChordVoicing(preset.chords[chordIdx], Math.max(2.0, target.dur));
+      updateSpotlight(preset.chords[chordIdx], target.beat);
+      highlightPiano(item.notes.map(n => noteToMidi(n) + transpose));
+    });
+    grid.appendChild(el);
+  });
+
+  document.getElementById("modalMask").classList.add("open");
+}
+
+function showToast(title, msg, codeText = "") {
+  const t = document.getElementById("toast");
+  t.innerHTML = `<h4>${title}</h4><div>${msg}</div>${codeText ? `<code>${codeText}</code>` : ""}`;
+  t.classList.add("show");
+  clearTimeout(t._hideTimer);
+  t._hideTimer = setTimeout(() => t.classList.remove("show"), 7500);
+}
+
+// ---------- Wire Controls ----------
+async function init() {
+  buildPiano();
+  const res = await fetch("/api/preset");
+  preset = await res.json();
+  originalPreset = JSON.parse(JSON.stringify(preset));
+  bpm = preset.bpm;
+  transpose = preset.transpose || 0;
+  updateKeyHeader();
+  renderSections();
+  renderMixer();
+  updateSpotlight(preset.chords[0], 0);
+  highlightPiano(preset.chords[0].notes.map(noteToMidi));
+
+  document.querySelectorAll("#mixerPresets button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#mixerPresets button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      applyMixerPreset(btn.dataset.preset);
+    });
+  });
+
+  document.getElementById("masterReverb").addEventListener("input", (e) => {
+    mixer.master.reverb = parseInt(e.target.value, 10);
+    document.getElementById("masterReverbVal").textContent = `${mixer.master.reverb}%`;
+  });
+  document.getElementById("masterBass").addEventListener("input", (e) => {
+    mixer.master.bassWarmth = parseInt(e.target.value, 10);
+    document.getElementById("masterBassVal").textContent = `${mixer.master.bassWarmth}%`;
+  });
+  document.getElementById("masterSoft").addEventListener("input", (e) => {
+    mixer.master.trebleSoftness = parseInt(e.target.value, 10);
+    document.getElementById("masterSoftVal").textContent = `${mixer.master.trebleSoftness}%`;
+  });
+
+  document.getElementById("customAudioInput").addEventListener("change", async (e) => {
+    const file = e.target.files && e.target.files[0];
+    if (!file) return;
+    showToast("⏳ 正在导入音频...", `正在把 ${file.name} 转换为 44.1kHz 立体声注入音轨...`);
+    const reader = new FileReader();
+    reader.onload = async () => {
+      try {
+        const res = await fetch("/api/upload-audio", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ filename: file.name, dataBase64: reader.result }),
+        });
+        const data = await res.json();
+        if (data.ok) {
+          mixer.custom.filename = data.filename;
+          mixer.custom.enabled = true;
+          renderMixer();
+          showToast("✅ 音频注入成功！", `已注入 ${data.filename}（${data.duration}秒），现在可以自由调音量、切入拍数，并和全曲一起播放或导出进 REAPER！`);
+        } else {
+          showToast("注入失败", data.error || "音频格式暂不支持");
+        }
+      } catch (err) {
+        showToast("注入失败", String(err));
+      }
+    };
+    reader.readAsDataURL(file);
+    e.target.value = "";
+  });
+
+  document.getElementById("btnPlayFull").addEventListener("click", () => playRange(0, preset.total_beats));
+  document.getElementById("btnIntro").onclick = () => playRange(0, 16);
+  document.getElementById("btnPlayVerse").addEventListener("click", () => playRange(16, 48));
+  document.getElementById("btnPlayPre").addEventListener("click", () => playRange(48, 64));
+  document.getElementById("btnPlayChorus").addEventListener("click", () => playRange(64, 96));
+  document.getElementById("btnPlayBridge").addEventListener("click", () => playRange(96, 112));
+  document.getElementById("btnPlayFinal").addEventListener("click", () => playRange(112, 136));
+  document.getElementById("btnStop").addEventListener("click", () => stopPlayback());
+
+  document.querySelectorAll("#styleSeg button").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("#styleSeg button").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      playStyle = btn.dataset.style;
+      const mapPreset = { full_band: "full_band", cello_piano: "cello_piano", guitar: "rainy_night", piano_solo: "piano_only" };
+      if (mapPreset[playStyle]) applyMixerPreset(mapPreset[playStyle]);
+    });
+  });
+
+  document.getElementById("instSelect").addEventListener("change", (e) => {
+    leadInstrument = e.target.value;
+    mixer.melody.instrument = leadInstrument;
+    renderMixer();
+    if (audioOutput === "host") {
+      postAudio("/api/play-note", { midi: 60, dur: 1.4, vel: 0.84, instrument: leadInstrument, mixer });
+    }
+  });
+
+  document.getElementById("btnMelodyToggle").addEventListener("click", (e) => {
+    melodyEnabled = !melodyEnabled;
+    mixer.melody.enabled = melodyEnabled;
+    e.target.classList.toggle("active", melodyEnabled);
+    e.target.textContent = melodyEnabled ? "🎤 主旋律导唱：开" : "🎹 纯和弦伴奏模式";
+    renderMixer();
+  });
+
+  document.getElementById("btnAudioOut").addEventListener("click", (e) => {
+    stopPlayback();
+    audioOutput = audioOutput === "host" ? "browser" : "host";
+    e.target.classList.toggle("active", audioOutput === "host");
+    e.target.textContent = audioOutput === "host" ? "🔊 本机扬声器直出" : "🌐 浏览器音频";
+  });
+
+  document.getElementById("bpmSlider").addEventListener("input", (e) => {
+    bpm = parseInt(e.target.value, 10);
+    updateKeyHeader();
+  });
+
+  document.getElementById("transSlider").addEventListener("input", (e) => {
+    transpose = parseInt(e.target.value, 10);
+    updateKeyHeader();
+    renderSections();
+  });
+
+  document.getElementById("btnReset").addEventListener("click", () => {
+    stopPlayback();
+    preset = JSON.parse(JSON.stringify(originalPreset));
+    bpm = preset.bpm;
+    transpose = 0;
+    document.getElementById("bpmSlider").value = bpm;
+    document.getElementById("transSlider").value = 0;
+    updateKeyHeader();
+    renderSections();
+    showToast("已恢复 V3 暗夜大提琴推荐和弦", "回到 C小调 64 BPM 电影感原创大提琴与三角钢琴进行。");
+  });
+
+  document.getElementById("btnCloseModal").addEventListener("click", () => {
+    document.getElementById("modalMask").classList.remove("open");
+  });
+  document.getElementById("modalMask").addEventListener("click", (e) => {
+    if (e.target.id === "modalMask") e.target.classList.remove("open");
+  });
+
+  document.getElementById("btnExport").addEventListener("click", async () => {
+    const btn = document.getElementById("btnExport");
+    btn.disabled = true;
+    btn.textContent = "⏳ 正在生成 .mid / .wav / .rpp / .ustx ...";
+    try {
+      const payload = { ...preset, bpm, transpose, style: playStyle, leadInstrument, mixer };
+      const r = await fetch("/api/export", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(payload),
+      });
+      const data = await r.json();
+      if (data.ok) {
+        showToast(
+          "✅ 已导出全套原创分轨与 REAPER 14 轨版权证明包！",
+          `已生成 ${data.key} ${data.bpm}BPM 的 7 条独立分轨 WAV + 7 条独立 MIDI + 14 轨 REAPER 工程 + 创作手稿与提交指南：`,
+          `${data.project_dir}\n${data.files.rpp}\n${data.files.guide}`
+        );
+      } else {
+        showToast("导出失败", data.error || "未知错误");
+      }
+    } catch (err) {
+      showToast("导出失败", String(err));
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "💾 一键导出原创分轨 & 14轨REAPER证明包";
+    }
+  });
+}
+
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+# Python & caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.log
+
+# Large audio / SoundFont / AI model weights (keep repo lightweight & GitHub-friendly)
+*.sf2
+*.sf3
+*.wav
+*.flac
+*.mp3
+*.ogg
+*.m4a
+*.pth
+*.index
+*.safetensors
+*.ckpt
+*.zip
+*.tar.xz
+*.exe
+*.dll
+*.vst3
+
+# Runtime previews & temporary workspaces
+_live_preview_*.wav
+_tmp*/
+_work/
+injected_audio/
+soundfonts/
+apps/

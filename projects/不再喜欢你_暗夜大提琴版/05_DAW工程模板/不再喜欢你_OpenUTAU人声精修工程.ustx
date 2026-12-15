@@ -1,0 +1,8305 @@
+name: 不再喜欢你_V3暗夜大提琴版_OpenUTAU
+comment: C小调 64 BPM · 流程3人声精修工程
+output_dir: Vocal
+cache_dir: UCache
+ustx_version: '0.6'
+resolution: 480
+bpm: 64.0
+beat_per_bar: 4
+beat_unit: 4
+expressions:
+  dyn:
+    name: dynamics (curve)
+    abbr: dyn
+    type: Curve
+    min: -240
+    max: 120
+    default_value: 0
+    is_flag: false
+    flag: ''
+  pitd:
+    name: pitch deviation (curve)
+    abbr: pitd
+    type: Curve
+    min: -1200
+    max: 1200
+    default_value: 0
+    is_flag: false
+    flag: ''
+  vel:
+    name: velocity
+    abbr: vel
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ''
+  vol:
+    name: volume
+    abbr: vol
+    type: Numerical
+    min: 0
+    max: 200
+    default_value: 100
+    is_flag: false
+    flag: ''
+exp_selectors:
+- dyn
+- pitd
+- vel
+- vol
+exp_primary: 0
+exp_secondary: 1
+key: 0
+time_signatures:
+- bar_position: 0
+  beat_per_bar: 4
+  beat_unit: 4
+tempos:
+- position: 0
+  bpm: 64.0
+tracks:
+- singer: Alemon_CN&EN&JP_v3.5
+  phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
+  renderer_settings:
+    renderer: DIFFSINGER
+  track_name: 01_中文男声主唱_Alemon
+  track_color: Blue
+  mute: false
+  solo: false
+  volume: 1.0
+  pan: 0.0
+  voice_color_names:
+  - ''
+- singer: ''
+  phonemizer: OpenUtau.Core.DefaultPhonemizer
+  renderer_settings: {}
+  track_name: 02_V3暗夜大提琴纯伴奏母带
+  track_color: Gold
+  mute: false
+  solo: false
+  volume: -1.5
+  pan: 0.0
+  voice_color_names:
+  - ''
+- singer: Qixuan_v2.7.0_DiffSinger_OpenUtau
+  phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
+  renderer_settings:
+    renderer: DIFFSINGER
+  track_name: 03_中文女声参考_绮萱Qixuan
+  track_color: Pink
+  mute: true
+  solo: false
+  volume: 0.0
+  pan: 0.0
+  voice_color_names:
+  - ''
+voice_parts:
+- name: 不再喜欢你_男声主唱
+  comment: ''
+  track_no: 0
+  position: 0
+  duration: 67200
+  notes:
+  - position: 7920
+    duration: 240
+    tone: 55
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8160
+    duration: 360
+    tone: 62
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8520
+    duration: 120
+    tone: 63
+    lyric: 直
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8640
+    duration: 240
+    tone: 62
+    lyric: 接
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8880
+    duration: 240
+    tone: 60
+    lyric: 划
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 9120
+    duration: 120
+    tone: 58
+    lyric: 句
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 9240
+    duration: 528
+    tone: 55
+    lyric: 号
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 9960
+    duration: 120
+    tone: 53
+    lyric: 总
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10080
+    duration: 360
+    tone: 55
+    lyric: 要
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10440
+    duration: 120
+    tone: 58
+    lyric: 对
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10560
+    duration: 240
+    tone: 62
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10800
+    duration: 240
+    tone: 60
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 11040
+    duration: 240
+    tone: 58
+    lyric: 负
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 11280
+    duration: 432
+    tone: 55
+    lyric: 责
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 11760
+    duration: 240
+    tone: 55
+    lyric: 最
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12000
+    duration: 360
+    tone: 60
+    lyric: 坏
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12360
+    duration: 120
+    tone: 63
+    lyric: 结
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12480
+    duration: 360
+    tone: 62
+    lyric: 果
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12840
+    duration: 120
+    tone: 60
+    lyric: 都
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12960
+    duration: 240
+    tone: 55
+    lyric: 想
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 13200
+    duration: 480
+    tone: 58
+    lyric: 过
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 13680
+    duration: 240
+    tone: 58
+    lyric: 坦
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 13920
+    duration: 360
+    tone: 65
+    lyric: 诚
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14280
+    duration: 120
+    tone: 63
+    lyric: 才
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14400
+    duration: 240
+    tone: 62
+    lyric: 无
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14640
+    duration: 240
+    tone: 58
+    lyric: 坚
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14880
+    duration: 120
+    tone: 55
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 15000
+    duration: 600
+    tone: 58
+    lyric: 摧
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 15600
+    duration: 240
+    tone: 55
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 15840
+    duration: 240
+    tone: 60
+    lyric: 把
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16080
+    duration: 360
+    tone: 67
+    lyric: 真
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16440
+    duration: 120
+    tone: 65
+    lyric: 心
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16560
+    duration: 240
+    tone: 63
+    lyric: 捧
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16800
+    duration: 120
+    tone: 62
+    lyric: 给
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16920
+    duration: 552
+    tone: 60
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 17520
+    duration: 240
+    tone: 58
+    lyric: 换
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 17760
+    duration: 360
+    tone: 63
+    lyric: 来
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18120
+    duration: 120
+    tone: 62
+    lyric: 廉
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18240
+    duration: 240
+    tone: 60
+    lyric: 价
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18480
+    duration: 240
+    tone: 58
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18720
+    duration: 240
+    tone: 55
+    lyric: 试
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18960
+    duration: 480
+    tone: 60
+    lyric: 探
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 19440
+    duration: 240
+    tone: 56
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 19680
+    duration: 240
+    tone: 60
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 19920
+    duration: 360
+    tone: 65
+    lyric: 底
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20280
+    duration: 120
+    tone: 63
+    lyric: 线
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20400
+    duration: 240
+    tone: 62
+    lyric: 在
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20640
+    duration: 120
+    tone: 60
+    lyric: 那
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20760
+    duration: 528
+    tone: 56
+    lyric: 里
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 21360
+    duration: 240
+    tone: 60
+    lyric: 先
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 21600
+    duration: 360
+    tone: 62
+    lyric: 跟
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 21960
+    duration: 120
+    tone: 60
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 22080
+    duration: 360
+    tone: 59
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 22440
+    duration: 120
+    tone: 56
+    lyric: 和
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 22560
+    duration: 600
+    tone: 55
+    lyric: 解
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23040
+    duration: 240
+    tone: 60
+    lyric: 以
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23280
+    duration: 240
+    tone: 63
+    lyric: 为
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23520
+    duration: 360
+    tone: 67
+    lyric: 遇
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23880
+    duration: 120
+    tone: 65
+    lyric: 到
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24000
+    duration: 240
+    tone: 62
+    lyric: 了
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24240
+    duration: 240
+    tone: 59
+    lyric: 对
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24480
+    duration: 120
+    tone: 60
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24600
+    duration: 360
+    tone: 62
+    lyric: 人
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24960
+    duration: 240
+    tone: 62
+    lyric: 却
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25200
+    duration: 240
+    tone: 63
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25440
+    duration: 360
+    tone: 67
+    lyric: 编
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25800
+    duration: 120
+    tone: 65
+    lyric: 织
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25920
+    duration: 240
+    tone: 65
+    lyric: 好
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26160
+    duration: 240
+    tone: 62
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26400
+    duration: 120
+    tone: 60
+    lyric: 陷
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26520
+    duration: 360
+    tone: 62
+    lyric: 阱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26880
+    duration: 240
+    tone: 67
+    lyric: 等
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27120
+    duration: 240
+    tone: 65
+    lyric: 思
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27360
+    duration: 240
+    tone: 63
+    lyric: 绪
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27600
+    duration: 240
+    tone: 60
+    lyric: 都
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27840
+    duration: 360
+    tone: 62
+    lyric: 理
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 28200
+    duration: 528
+    tone: 67
+    lyric: 清
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 28800
+    duration: 240
+    tone: 65
+    lyric: 庆
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29040
+    duration: 240
+    tone: 63
+    lyric: 幸
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29280
+    duration: 240
+    tone: 59
+    lyric: 及
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29520
+    duration: 240
+    tone: 63
+    lyric: 时
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29760
+    duration: 360
+    tone: 63
+    lyric: 止
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 30120
+    duration: 528
+    tone: 62
+    lyric: 损
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 30720
+    duration: 240
+    tone: 60
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 30960
+    duration: 240
+    tone: 63
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 31200
+    duration: 480
+    tone: 67
+    lyric: 想
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 31680
+    duration: 240
+    tone: 65
+    lyric: 再
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 31920
+    duration: 240
+    tone: 63
+    lyric: 喜
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 32160
+    duration: 240
+    tone: 62
+    lyric: 欢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 32400
+    duration: 240
+    tone: 60
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 32640
+    duration: 480
+    tone: 62
+    lyric: 了
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33240
+    duration: 120
+    tone: 58
+    lyric: 跟
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33360
+    duration: 240
+    tone: 60
+    lyric: 心
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33600
+    duration: 360
+    tone: 67
+    lyric: 动
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33960
+    duration: 120
+    tone: 65
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34080
+    duration: 240
+    tone: 63
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34320
+    duration: 240
+    tone: 62
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34560
+    duration: 240
+    tone: 60
+    lyric: 告
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34800
+    duration: 480
+    tone: 63
+    lyric: 别
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 35280
+    duration: 240
+    tone: 67
+    lyric: 这
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 35520
+    duration: 240
+    tone: 65
+    lyric: 跌
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 35760
+    duration: 240
+    tone: 62
+    lyric: 宕
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36000
+    duration: 240
+    tone: 60
+    lyric: 心
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36240
+    duration: 240
+    tone: 62
+    lyric: 情
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36480
+    duration: 240
+    tone: 63
+    lyric: 至
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36720
+    duration: 240
+    tone: 65
+    lyric: 少
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36960
+    duration: 480
+    tone: 67
+    lyric: 没
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 37440
+    duration: 240
+    tone: 65
+    lyric: 留
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 37680
+    duration: 240
+    tone: 62
+    lyric: 任
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 37920
+    duration: 240
+    tone: 59
+    lyric: 何
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38160
+    duration: 240
+    tone: 62
+    lyric: 遗
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38400
+    duration: 240
+    tone: 60
+    lyric: 憾
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38640
+    duration: 240
+    tone: 63
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38880
+    duration: 360
+    tone: 67
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39240
+    duration: 120
+    tone: 65
+    lyric: 辛
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39360
+    duration: 360
+    tone: 63
+    lyric: 苦
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39720
+    duration: 120
+    tone: 59
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39840
+    duration: 480
+    tone: 63
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 40320
+    duration: 240
+    tone: 62
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 40560
+    duration: 240
+    tone: 65
+    lyric: 真
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 40800
+    duration: 360
+    tone: 67
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41160
+    duration: 120
+    tone: 65
+    lyric: 已
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41280
+    duration: 240
+    tone: 64
+    lyric: 经
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41520
+    duration: 240
+    tone: 61
+    lyric: 很
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41760
+    duration: 480
+    tone: 60
+    lyric: 棒
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42240
+    duration: 240
+    tone: 67
+    lyric: 只
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42480
+    duration: 240
+    tone: 65
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42720
+    duration: 240
+    tone: 63
+    lyric: 他
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42960
+    duration: 240
+    tone: 60
+    lyric: 配
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43200
+    duration: 240
+    tone: 63
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43440
+    duration: 240
+    tone: 62
+    lyric: 上
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43680
+    duration: 240
+    tone: 59
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43920
+    duration: 240
+    tone: 62
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 44160
+    duration: 1344
+    tone: 60
+    lyric: 好
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 46320
+    duration: 240
+    tone: 63
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 46560
+    duration: 360
+    tone: 67
+    lyric: 可
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 46920
+    duration: 120
+    tone: 65
+    lyric: 别
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 47040
+    duration: 240
+    tone: 63
+    lyric: 小
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 47280
+    duration: 240
+    tone: 60
+    lyric: 瞧
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 47520
+    duration: 360
+    tone: 67
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 48240
+    duration: 240
+    tone: 65
+    lyric: 反
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 48480
+    duration: 360
+    tone: 67
+    lyric: 正
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 48840
+    duration: 360
+    tone: 70
+    lyric: 还
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 49200
+    duration: 240
+    tone: 67
+    lyric: 有
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 49440
+    duration: 480
+    tone: 65
+    lyric: 时
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50160
+    duration: 240
+    tone: 68
+    lyric: 间
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50400
+    duration: 240
+    tone: 67
+    lyric: 敢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50640
+    duration: 240
+    tone: 65
+    lyric: 试
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50880
+    duration: 240
+    tone: 63
+    lyric: 探
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 51120
+    duration: 240
+    tone: 60
+    lyric: 底
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 51360
+    duration: 432
+    tone: 67
+    lyric: 线
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 51840
+    duration: 240
+    tone: 65
+    lyric: 就
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 52080
+    duration: 360
+    tone: 68
+    lyric: 承
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 52440
+    duration: 360
+    tone: 67
+    lyric: 担
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 52800
+    duration: 240
+    tone: 65
+    lyric: 后
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 53040
+    duration: 720
+    tone: 67
+    lyric: 果
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 53760
+    duration: 240
+    tone: 60
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 54000
+    duration: 240
+    tone: 63
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 54240
+    duration: 480
+    tone: 67
+    lyric: 想
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 54720
+    duration: 360
+    tone: 63
+    lyric: 再
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55080
+    duration: 120
+    tone: 59
+    lyric: 喜
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55200
+    duration: 240
+    tone: 63
+    lyric: 欢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55440
+    duration: 240
+    tone: 62
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55680
+    duration: 240
+    tone: 62
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55920
+    duration: 240
+    tone: 65
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56160
+    duration: 360
+    tone: 67
+    lyric: 辛
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56520
+    duration: 120
+    tone: 65
+    lyric: 苦
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56640
+    duration: 240
+    tone: 64
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56880
+    duration: 240
+    tone: 61
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 57120
+    duration: 480
+    tone: 60
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 57600
+    duration: 240
+    tone: 67
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 57840
+    duration: 240
+    tone: 65
+    lyric: 真
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58080
+    duration: 360
+    tone: 63
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58440
+    duration: 120
+    tone: 60
+    lyric: 已
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58560
+    duration: 240
+    tone: 63
+    lyric: 经
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58800
+    duration: 240
+    tone: 62
+    lyric: 很
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 59040
+    duration: 480
+    tone: 59
+    lyric: 棒
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 59520
+    duration: 240
+    tone: 67
+    lyric: 只
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 59760
+    duration: 240
+    tone: 65
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60000
+    duration: 240
+    tone: 63
+    lyric: 他
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60240
+    duration: 240
+    tone: 60
+    lyric: 配
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60480
+    duration: 240
+    tone: 63
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60720
+    duration: 240
+    tone: 62
+    lyric: 上
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60960
+    duration: 240
+    tone: 60
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 61200
+    duration: 240
+    tone: 62
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 61440
+    duration: 1440
+    tone: 60
+    lyric: 好
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  curves: []
+- name: 不再喜欢你_女声参考
+  comment: ''
+  track_no: 2
+  position: 0
+  duration: 67200
+  notes:
+  - position: 7920
+    duration: 240
+    tone: 67
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8160
+    duration: 360
+    tone: 74
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8520
+    duration: 120
+    tone: 75
+    lyric: 直
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8640
+    duration: 240
+    tone: 74
+    lyric: 接
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 8880
+    duration: 240
+    tone: 72
+    lyric: 划
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 9120
+    duration: 120
+    tone: 70
+    lyric: 句
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 9240
+    duration: 528
+    tone: 67
+    lyric: 号
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 9960
+    duration: 120
+    tone: 65
+    lyric: 总
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10080
+    duration: 360
+    tone: 67
+    lyric: 要
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10440
+    duration: 120
+    tone: 70
+    lyric: 对
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10560
+    duration: 240
+    tone: 74
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 10800
+    duration: 240
+    tone: 72
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 11040
+    duration: 240
+    tone: 70
+    lyric: 负
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 11280
+    duration: 432
+    tone: 67
+    lyric: 责
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 11760
+    duration: 240
+    tone: 67
+    lyric: 最
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12000
+    duration: 360
+    tone: 72
+    lyric: 坏
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12360
+    duration: 120
+    tone: 75
+    lyric: 结
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12480
+    duration: 360
+    tone: 74
+    lyric: 果
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12840
+    duration: 120
+    tone: 72
+    lyric: 都
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 12960
+    duration: 240
+    tone: 67
+    lyric: 想
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 13200
+    duration: 480
+    tone: 70
+    lyric: 过
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 13680
+    duration: 240
+    tone: 70
+    lyric: 坦
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 13920
+    duration: 360
+    tone: 77
+    lyric: 诚
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14280
+    duration: 120
+    tone: 75
+    lyric: 才
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14400
+    duration: 240
+    tone: 74
+    lyric: 无
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14640
+    duration: 240
+    tone: 70
+    lyric: 坚
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 14880
+    duration: 120
+    tone: 67
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 15000
+    duration: 600
+    tone: 70
+    lyric: 摧
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 15600
+    duration: 240
+    tone: 67
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 15840
+    duration: 240
+    tone: 72
+    lyric: 把
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16080
+    duration: 360
+    tone: 79
+    lyric: 真
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16440
+    duration: 120
+    tone: 77
+    lyric: 心
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16560
+    duration: 240
+    tone: 75
+    lyric: 捧
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16800
+    duration: 120
+    tone: 74
+    lyric: 给
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 16920
+    duration: 552
+    tone: 72
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 17520
+    duration: 240
+    tone: 70
+    lyric: 换
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 17760
+    duration: 360
+    tone: 75
+    lyric: 来
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18120
+    duration: 120
+    tone: 74
+    lyric: 廉
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18240
+    duration: 240
+    tone: 72
+    lyric: 价
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18480
+    duration: 240
+    tone: 70
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18720
+    duration: 240
+    tone: 67
+    lyric: 试
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 18960
+    duration: 480
+    tone: 72
+    lyric: 探
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 19440
+    duration: 240
+    tone: 68
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 19680
+    duration: 240
+    tone: 72
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 19920
+    duration: 360
+    tone: 77
+    lyric: 底
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20280
+    duration: 120
+    tone: 75
+    lyric: 线
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20400
+    duration: 240
+    tone: 74
+    lyric: 在
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20640
+    duration: 120
+    tone: 72
+    lyric: 那
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 20760
+    duration: 528
+    tone: 68
+    lyric: 里
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 21360
+    duration: 240
+    tone: 72
+    lyric: 先
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 21600
+    duration: 360
+    tone: 74
+    lyric: 跟
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 21960
+    duration: 120
+    tone: 72
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 22080
+    duration: 360
+    tone: 71
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 22440
+    duration: 120
+    tone: 68
+    lyric: 和
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 22560
+    duration: 600
+    tone: 67
+    lyric: 解
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23040
+    duration: 240
+    tone: 72
+    lyric: 以
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23280
+    duration: 240
+    tone: 75
+    lyric: 为
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23520
+    duration: 360
+    tone: 79
+    lyric: 遇
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 23880
+    duration: 120
+    tone: 77
+    lyric: 到
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24000
+    duration: 240
+    tone: 74
+    lyric: 了
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24240
+    duration: 240
+    tone: 71
+    lyric: 对
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24480
+    duration: 120
+    tone: 72
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24600
+    duration: 360
+    tone: 74
+    lyric: 人
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 24960
+    duration: 240
+    tone: 74
+    lyric: 却
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25200
+    duration: 240
+    tone: 75
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25440
+    duration: 360
+    tone: 79
+    lyric: 编
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25800
+    duration: 120
+    tone: 77
+    lyric: 织
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 25920
+    duration: 240
+    tone: 77
+    lyric: 好
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26160
+    duration: 240
+    tone: 74
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26400
+    duration: 120
+    tone: 72
+    lyric: 陷
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26520
+    duration: 360
+    tone: 74
+    lyric: 阱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 26880
+    duration: 240
+    tone: 79
+    lyric: 等
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27120
+    duration: 240
+    tone: 77
+    lyric: 思
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27360
+    duration: 240
+    tone: 75
+    lyric: 绪
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27600
+    duration: 240
+    tone: 72
+    lyric: 都
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 27840
+    duration: 360
+    tone: 74
+    lyric: 理
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 28200
+    duration: 528
+    tone: 79
+    lyric: 清
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 28800
+    duration: 240
+    tone: 77
+    lyric: 庆
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29040
+    duration: 240
+    tone: 75
+    lyric: 幸
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29280
+    duration: 240
+    tone: 71
+    lyric: 及
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29520
+    duration: 240
+    tone: 75
+    lyric: 时
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 29760
+    duration: 360
+    tone: 75
+    lyric: 止
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 30120
+    duration: 528
+    tone: 74
+    lyric: 损
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 30720
+    duration: 240
+    tone: 72
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 30960
+    duration: 240
+    tone: 75
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 31200
+    duration: 480
+    tone: 79
+    lyric: 想
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 31680
+    duration: 240
+    tone: 77
+    lyric: 再
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 31920
+    duration: 240
+    tone: 75
+    lyric: 喜
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 32160
+    duration: 240
+    tone: 74
+    lyric: 欢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 32400
+    duration: 240
+    tone: 72
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 32640
+    duration: 480
+    tone: 74
+    lyric: 了
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33240
+    duration: 120
+    tone: 70
+    lyric: 跟
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33360
+    duration: 240
+    tone: 72
+    lyric: 心
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33600
+    duration: 360
+    tone: 79
+    lyric: 动
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 33960
+    duration: 120
+    tone: 77
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34080
+    duration: 240
+    tone: 75
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34320
+    duration: 240
+    tone: 74
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34560
+    duration: 240
+    tone: 72
+    lyric: 告
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 34800
+    duration: 480
+    tone: 75
+    lyric: 别
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 35280
+    duration: 240
+    tone: 79
+    lyric: 这
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 35520
+    duration: 240
+    tone: 77
+    lyric: 跌
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 35760
+    duration: 240
+    tone: 74
+    lyric: 宕
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36000
+    duration: 240
+    tone: 72
+    lyric: 心
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36240
+    duration: 240
+    tone: 74
+    lyric: 情
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36480
+    duration: 240
+    tone: 75
+    lyric: 至
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36720
+    duration: 240
+    tone: 77
+    lyric: 少
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 36960
+    duration: 480
+    tone: 79
+    lyric: 没
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 37440
+    duration: 240
+    tone: 77
+    lyric: 留
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 37680
+    duration: 240
+    tone: 74
+    lyric: 任
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 37920
+    duration: 240
+    tone: 71
+    lyric: 何
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38160
+    duration: 240
+    tone: 74
+    lyric: 遗
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38400
+    duration: 240
+    tone: 72
+    lyric: 憾
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38640
+    duration: 240
+    tone: 75
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 38880
+    duration: 360
+    tone: 79
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39240
+    duration: 120
+    tone: 77
+    lyric: 辛
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39360
+    duration: 360
+    tone: 75
+    lyric: 苦
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39720
+    duration: 120
+    tone: 71
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 39840
+    duration: 480
+    tone: 75
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 40320
+    duration: 240
+    tone: 74
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 40560
+    duration: 240
+    tone: 77
+    lyric: 真
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 40800
+    duration: 360
+    tone: 79
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41160
+    duration: 120
+    tone: 77
+    lyric: 已
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41280
+    duration: 240
+    tone: 76
+    lyric: 经
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41520
+    duration: 240
+    tone: 73
+    lyric: 很
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 41760
+    duration: 480
+    tone: 72
+    lyric: 棒
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42240
+    duration: 240
+    tone: 79
+    lyric: 只
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42480
+    duration: 240
+    tone: 77
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42720
+    duration: 240
+    tone: 75
+    lyric: 他
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 42960
+    duration: 240
+    tone: 72
+    lyric: 配
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43200
+    duration: 240
+    tone: 75
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43440
+    duration: 240
+    tone: 74
+    lyric: 上
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43680
+    duration: 240
+    tone: 71
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 43920
+    duration: 240
+    tone: 74
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 44160
+    duration: 1344
+    tone: 72
+    lyric: 好
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 46320
+    duration: 240
+    tone: 75
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 46560
+    duration: 360
+    tone: 79
+    lyric: 可
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 46920
+    duration: 120
+    tone: 77
+    lyric: 别
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 47040
+    duration: 240
+    tone: 75
+    lyric: 小
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 47280
+    duration: 240
+    tone: 72
+    lyric: 瞧
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 47520
+    duration: 360
+    tone: 79
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 48240
+    duration: 240
+    tone: 77
+    lyric: 反
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 48480
+    duration: 360
+    tone: 79
+    lyric: 正
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 48840
+    duration: 360
+    tone: 82
+    lyric: 还
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 49200
+    duration: 240
+    tone: 79
+    lyric: 有
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 49440
+    duration: 480
+    tone: 77
+    lyric: 时
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50160
+    duration: 240
+    tone: 80
+    lyric: 间
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50400
+    duration: 240
+    tone: 79
+    lyric: 敢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50640
+    duration: 240
+    tone: 77
+    lyric: 试
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 50880
+    duration: 240
+    tone: 75
+    lyric: 探
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 51120
+    duration: 240
+    tone: 72
+    lyric: 底
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 51360
+    duration: 432
+    tone: 79
+    lyric: 线
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 51840
+    duration: 240
+    tone: 77
+    lyric: 就
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 52080
+    duration: 360
+    tone: 80
+    lyric: 承
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 52440
+    duration: 360
+    tone: 79
+    lyric: 担
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 52800
+    duration: 240
+    tone: 77
+    lyric: 后
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 53040
+    duration: 720
+    tone: 79
+    lyric: 果
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 53760
+    duration: 240
+    tone: 72
+    lyric: 我
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 54000
+    duration: 240
+    tone: 75
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 54240
+    duration: 480
+    tone: 79
+    lyric: 想
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 54720
+    duration: 360
+    tone: 75
+    lyric: 再
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55080
+    duration: 120
+    tone: 71
+    lyric: 喜
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55200
+    duration: 240
+    tone: 75
+    lyric: 欢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55440
+    duration: 240
+    tone: 74
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55680
+    duration: 240
+    tone: 74
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 55920
+    duration: 240
+    tone: 77
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56160
+    duration: 360
+    tone: 79
+    lyric: 辛
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56520
+    duration: 120
+    tone: 77
+    lyric: 苦
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56640
+    duration: 240
+    tone: 76
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 56880
+    duration: 240
+    tone: 73
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 57120
+    duration: 480
+    tone: 72
+    lyric: 己
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 57600
+    duration: 240
+    tone: 79
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 57840
+    duration: 240
+    tone: 77
+    lyric: 真
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58080
+    duration: 360
+    tone: 75
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58440
+    duration: 120
+    tone: 72
+    lyric: 已
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58560
+    duration: 240
+    tone: 75
+    lyric: 经
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 58800
+    duration: 240
+    tone: 74
+    lyric: 很
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 59040
+    duration: 480
+    tone: 71
+    lyric: 棒
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 59520
+    duration: 240
+    tone: 79
+    lyric: 只
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 59760
+    duration: 240
+    tone: 77
+    lyric: 是
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60000
+    duration: 240
+    tone: 75
+    lyric: 他
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60240
+    duration: 240
+    tone: 72
+    lyric: 配
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60480
+    duration: 240
+    tone: 75
+    lyric: 不
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60720
+    duration: 240
+    tone: 74
+    lyric: 上
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 60960
+    duration: 240
+    tone: 72
+    lyric: 你
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 61200
+    duration: 240
+    tone: 74
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  - position: 61440
+    duration: 1440
+    tone: 72
+    lyric: 好
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 35
+      period: 185
+      depth: 18
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+  curves: []
+wave_parts:
+- name: 不再喜欢你_C小调_64BPM_纯伴奏母带.wav
+  comment: ''
+  track_no: 1
+  position: 0
+  relative_path: ..\04_母带成品音频_Master\不再喜欢你_C小调_64BPM_纯伴奏母带.wav
+  file_duration_ms: 130700.0
+  skip_ms: 0
+  trim_ms: 0
