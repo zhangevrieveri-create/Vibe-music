@@ -1,7 +1,7 @@
 {
   "title": "不再喜欢你",
   "version": "V3_暗夜大提琴版",
-  "created_at": "2026-12-15 13:04:53",
+  "created_at": "2026-12-15 16:08:45",
   "key": "C小调",
   "bpm": 64.0,
   "time_signature": "4/4",
@@ -104,7 +104,7 @@
       "vel": 68,
       "name": "Cm9",
       "roman": "i9",
-      "lyric_hint": "不是直接划句号"
+      "lyric_hint": "窗外雨声还没停"
     },
     {
       "beat": 20.0,
@@ -120,7 +120,7 @@
       "vel": 68,
       "name": "Gm7/Bb",
       "roman": "v7/3",
-      "lyric_hint": "总要对自己负责"
+      "lyric_hint": "总要问清才安心"
     },
     {
       "beat": 24.0,
@@ -136,7 +136,7 @@
       "vel": 70,
       "name": "Abmaj7",
       "roman": "bVImaj7",
-      "lyric_hint": "最坏结果都想过"
+      "lyric_hint": "最坏结局早想过"
     },
     {
       "beat": 28.0,
@@ -152,7 +152,7 @@
       "vel": 70,
       "name": "Eb(add9)/G",
       "roman": "bIIIadd9/3",
-      "lyric_hint": "坦诚才无坚不摧"
+      "lyric_hint": "唯有坦诚才坚定"
     },
     {
       "beat": 32.0,
@@ -168,7 +168,7 @@
       "vel": 72,
       "name": "Fm9",
       "roman": "iv9",
-      "lyric_hint": "我把真心捧给你"
+      "lyric_hint": "把真心捧给你看"
     },
     {
       "beat": 36.0,
@@ -184,7 +184,7 @@
       "vel": 70,
       "name": "Cm7/Eb",
       "roman": "i7/3",
-      "lyric_hint": "换来廉价的试探"
+      "lyric_hint": "却只换来轻试探"
     },
     {
       "beat": 40.0,
@@ -200,7 +200,7 @@
       "vel": 72,
       "name": "Dm7(b5)",
       "roman": "iiø7",
-      "lyric_hint": "我的底线在那里"
+      "lyric_hint": "我的底线在这里"
     },
     {
       "beat": 44.0,
@@ -216,7 +216,7 @@
       "vel": 72,
       "name": "G7sus4",
       "roman": "V7sus4",
-      "lyric_hint": "先跟自己"
+      "lyric_hint": "先与自己"
     },
     {
       "beat": 46.0,
@@ -248,7 +248,7 @@
       "vel": 76,
       "name": "Abmaj7",
       "roman": "bVImaj7",
-      "lyric_hint": "以为遇到"
+      "lyric_hint": "以为走近"
     },
     {
       "beat": 50.0,
@@ -264,7 +264,7 @@
       "vel": 78,
       "name": "G7/B",
       "roman": "V7/3",
-      "lyric_hint": "了对的人"
+      "lyric_hint": "这归宿"
     },
     {
       "beat": 52.0,
@@ -280,7 +280,7 @@
       "vel": 76,
       "name": "Cm9",
       "roman": "i9",
-      "lyric_hint": "却是编织"
+      "lyric_hint": "才看清满"
     },
     {
       "beat": 54.0,
@@ -296,7 +296,7 @@
       "vel": 78,
       "name": "Bb/D",
       "roman": "bVII/3",
-      "lyric_hint": "好的陷阱"
+      "lyric_hint": "眼迷雾"
     },
     {
       "beat": 56.0,
@@ -312,7 +312,7 @@
       "vel": 78,
       "name": "Fm9",
       "roman": "iv9",
-      "lyric_hint": "等思绪都"
+      "lyric_hint": "思绪慢慢"
     },
     {
       "beat": 58.0,
@@ -328,7 +328,7 @@
       "vel": 80,
       "name": "Eb(add9)/G",
       "roman": "bIIIadd9/3",
-      "lyric_hint": "理清"
+      "lyric_hint": "全理清"
     },
     {
       "beat": 60.0,
@@ -344,7 +344,7 @@
       "vel": 82,
       "name": "Abm6",
       "roman": "bvi6",
-      "lyric_hint": "庆幸及时"
+      "lyric_hint": "庆幸趁早"
     },
     {
       "beat": 62.0,
@@ -360,7 +360,7 @@
       "vel": 84,
       "name": "G7(b13)",
       "roman": "V7b13",
-      "lyric_hint": "止损"
+      "lyric_hint": "停脚步"
     },
     {
       "beat": 64.0,
@@ -392,7 +392,7 @@
       "vel": 84,
       "name": "Bb/Ab",
       "roman": "bVII/b7",
-      "lyric_hint": "喜欢你"
+      "lyric_hint": "喜欢你了"
     },
     {
       "beat": 68.0,
@@ -408,7 +408,7 @@
       "vel": 82,
       "name": "Gm7",
       "roman": "v7",
-      "lyric_hint": "了 跟心"
+      "lyric_hint": "轻放开温"
     },
     {
       "beat": 70.0,
@@ -424,7 +424,7 @@
       "vel": 82,
       "name": "Cm9",
       "roman": "i9",
-      "lyric_hint": "动的自己"
+      "lyric_hint": "热的手"
     },
     {
       "beat": 72.0,
@@ -440,7 +440,7 @@
       "vel": 82,
       "name": "Fm9",
       "roman": "iv9",
-      "lyric_hint": "告别这"
+      "lyric_hint": "告别这跌"
     },
     {
       "beat": 74.0,
@@ -456,7 +456,7 @@
       "vel": 82,
       "name": "Bb13",
       "roman": "bVII13",
-      "lyric_hint": "跌宕心情"
+      "lyric_hint": "宕心事"
     },
     {
       "beat": 76.0,
@@ -488,7 +488,7 @@
       "vel": 82,
       "name": "G7/D",
       "roman": "V7/5",
-      "lyric_hint": "任何遗憾"
+      "lyric_hint": "下遗憾"
     },
     {
       "beat": 80.0,
@@ -552,7 +552,7 @@
       "vel": 84,
       "name": "C7(b9)",
       "roman": "V7/iv",
-      "lyric_hint": "经很棒了"
+      "lyric_hint": "经很棒"
     },
     {
       "beat": 88.0,
@@ -616,7 +616,7 @@
       "vel": 78,
       "name": "Abmaj7",
       "roman": "bVImaj7",
-      "lyric_hint": "你可别小瞧我了"
+      "lyric_hint": "别小瞧安静的我"
     },
     {
       "beat": 100.0,
@@ -632,7 +632,7 @@
       "vel": 80,
       "name": "Eb(add9)/G",
       "roman": "bIIIadd9/3",
-      "lyric_hint": "反正还有时间"
+      "lyric_hint": "反正还留有时间"
     },
     {
       "beat": 104.0,
@@ -648,7 +648,7 @@
       "vel": 82,
       "name": "Fm9",
       "roman": "iv9",
-      "lyric_hint": "敢试探我的底线"
+      "lyric_hint": "若敢再试探底线"
     },
     {
       "beat": 108.0,
@@ -664,7 +664,7 @@
       "vel": 84,
       "name": "Dm7(b5)",
       "roman": "iiø7",
-      "lyric_hint": "就承担"
+      "lyric_hint": "就承担这"
     },
     {
       "beat": 110.0,
@@ -680,7 +680,7 @@
       "vel": 86,
       "name": "G7(b13)",
       "roman": "V7b13",
-      "lyric_hint": "后果"
+      "lyric_hint": "份后果"
     },
     {
       "beat": 112.0,
@@ -776,7 +776,7 @@
       "vel": 80,
       "name": "G7(b13)",
       "roman": "V7b13",
-      "lyric_hint": "经很棒了"
+      "lyric_hint": "经很棒"
     },
     {
       "beat": 124.0,
@@ -1262,178 +1262,185 @@
   "piano_lead": [],
   "melody": [
     {
-      "beat": 16.5,
+      "beat": 16.0,
       "dur": 0.5,
       "note": "G3",
-      "lyric": "不",
+      "lyric": "窗",
       "vel": 72
     },
     {
-      "beat": 17.0,
-      "dur": 0.75,
-      "note": "D4",
-      "lyric": "是",
-      "vel": 78
+      "beat": 16.5,
+      "dur": 0.5,
+      "note": "C4",
+      "lyric": "外",
+      "vel": 76
     },
     {
-      "beat": 17.75,
-      "dur": 0.25,
+      "beat": 17.0,
+      "dur": 0.5,
+      "note": "D4",
+      "lyric": "雨",
+      "vel": 80
+    },
+    {
+      "beat": 17.5,
+      "dur": 0.5,
       "note": "Eb4",
-      "lyric": "直",
-      "vel": 76
+      "lyric": "声",
+      "vel": 80
     },
     {
       "beat": 18.0,
       "dur": 0.5,
       "note": "D4",
-      "lyric": "接",
-      "vel": 76
+      "lyric": "还",
+      "vel": 78
     },
     {
       "beat": 18.5,
       "dur": 0.5,
       "note": "C4",
-      "lyric": "划",
+      "lyric": "没",
       "vel": 74
     },
     {
       "beat": 19.0,
-      "dur": 0.25,
-      "note": "Bb3",
-      "lyric": "句",
-      "vel": 72
-    },
-    {
-      "beat": 19.25,
-      "dur": 1.1,
+      "dur": 0.65,
       "note": "G3",
-      "lyric": "号",
+      "lyric": "停",
       "vel": 74
     },
     {
-      "beat": 20.75,
-      "dur": 0.25,
+      "beat": 20.0,
+      "dur": 0.5,
       "note": "F3",
       "lyric": "总",
-      "vel": 70
+      "vel": 72
     },
     {
-      "beat": 21.0,
-      "dur": 0.75,
+      "beat": 20.5,
+      "dur": 0.5,
       "note": "G3",
       "lyric": "要",
       "vel": 74
     },
     {
-      "beat": 21.75,
-      "dur": 0.25,
+      "beat": 21.0,
+      "dur": 0.5,
       "note": "Bb3",
-      "lyric": "对",
-      "vel": 76
+      "lyric": "问",
+      "vel": 78
+    },
+    {
+      "beat": 21.5,
+      "dur": 0.5,
+      "note": "D4",
+      "lyric": "清",
+      "vel": 80
     },
     {
       "beat": 22.0,
       "dur": 0.5,
-      "note": "D4",
-      "lyric": "自",
-      "vel": 80
+      "note": "C4",
+      "lyric": "才",
+      "vel": 78
     },
     {
       "beat": 22.5,
       "dur": 0.5,
-      "note": "C4",
-      "lyric": "己",
-      "vel": 76
-    },
-    {
-      "beat": 23.0,
-      "dur": 0.5,
       "note": "Bb3",
-      "lyric": "负",
+      "lyric": "安",
       "vel": 74
     },
     {
-      "beat": 23.5,
-      "dur": 0.9,
+      "beat": 23.0,
+      "dur": 0.65,
       "note": "G3",
-      "lyric": "责",
-      "vel": 72
+      "lyric": "心",
+      "vel": 74
     },
     {
-      "beat": 24.5,
+      "beat": 24.0,
       "dur": 0.5,
       "note": "G3",
       "lyric": "最",
       "vel": 74
     },
     {
-      "beat": 25.0,
-      "dur": 0.75,
+      "beat": 24.5,
+      "dur": 0.5,
       "note": "C4",
       "lyric": "坏",
       "vel": 80
     },
     {
-      "beat": 25.75,
-      "dur": 0.25,
+      "beat": 25.0,
+      "dur": 0.5,
       "note": "Eb4",
       "lyric": "结",
       "vel": 82
     },
     {
-      "beat": 26.0,
-      "dur": 0.75,
+      "beat": 25.5,
+      "dur": 0.5,
       "note": "D4",
-      "lyric": "果",
+      "lyric": "局",
       "vel": 80
     },
     {
-      "beat": 26.75,
-      "dur": 0.25,
+      "beat": 26.0,
+      "dur": 0.5,
       "note": "C4",
-      "lyric": "都",
+      "lyric": "早",
       "vel": 76
     },
     {
-      "beat": 27.0,
+      "beat": 26.5,
       "dur": 0.5,
       "note": "G3",
       "lyric": "想",
       "vel": 74
     },
     {
-      "beat": 27.5,
-      "dur": 1.0,
+      "beat": 27.0,
+      "dur": 0.65,
       "note": "Bb3",
       "lyric": "过",
       "vel": 76
     },
     {
-      "beat": 28.5,
+      "beat": 28.0,
       "dur": 0.5,
       "note": "Bb3",
-      "lyric": "坦",
+      "lyric": "唯",
       "vel": 76
     },
     {
+      "beat": 28.5,
+      "dur": 0.5,
+      "note": "Eb4",
+      "lyric": "有",
+      "vel": 82
+    },
+    {
       "beat": 29.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "F4",
-      "lyric": "诚",
+      "lyric": "坦",
       "vel": 84
     },
     {
-      "beat": 29.75,
-      "dur": 0.25,
+      "beat": 29.5,
+      "dur": 0.5,
       "note": "Eb4",
-      "lyric": "才",
+      "lyric": "诚",
       "vel": 82
     },
     {
       "beat": 30.0,
       "dur": 0.5,
       "note": "D4",
-      "lyric": "无",
+      "lyric": "才",
       "vel": 80
     },
     {
@@ -1445,206 +1452,199 @@
     },
     {
       "beat": 31.0,
-      "dur": 0.25,
+      "dur": 0.65,
       "note": "G3",
-      "lyric": "不",
-      "vel": 74
+      "lyric": "定",
+      "vel": 76
     },
     {
-      "beat": 31.25,
-      "dur": 1.25,
-      "note": "Bb3",
-      "lyric": "摧",
-      "vel": 78
+      "beat": 32.0,
+      "dur": 0.5,
+      "note": "G3",
+      "lyric": "把",
+      "vel": 76
     },
     {
       "beat": 32.5,
       "dur": 0.5,
-      "note": "G3",
-      "lyric": "我",
-      "vel": 76
+      "note": "C4",
+      "lyric": "真",
+      "vel": 80
     },
     {
       "beat": 33.0,
       "dur": 0.5,
-      "note": "C4",
-      "lyric": "把",
-      "vel": 78
-    },
-    {
-      "beat": 33.5,
-      "dur": 0.75,
-      "note": "G4",
-      "lyric": "真",
-      "vel": 86
-    },
-    {
-      "beat": 34.25,
-      "dur": 0.25,
-      "note": "F4",
+      "note": "Eb4",
       "lyric": "心",
       "vel": 84
     },
     {
-      "beat": 34.5,
+      "beat": 33.5,
       "dur": 0.5,
-      "note": "Eb4",
+      "note": "F4",
       "lyric": "捧",
-      "vel": 82
+      "vel": 84
     },
     {
-      "beat": 35.0,
-      "dur": 0.25,
-      "note": "D4",
+      "beat": 34.0,
+      "dur": 0.5,
+      "note": "Eb4",
       "lyric": "给",
+      "vel": 80
+    },
+    {
+      "beat": 34.5,
+      "dur": 0.5,
+      "note": "D4",
+      "lyric": "你",
       "vel": 78
     },
     {
-      "beat": 35.25,
-      "dur": 1.15,
+      "beat": 35.0,
+      "dur": 0.65,
       "note": "C4",
-      "lyric": "你",
-      "vel": 80
+      "lyric": "看",
+      "vel": 78
+    },
+    {
+      "beat": 36.0,
+      "dur": 0.5,
+      "note": "Bb3",
+      "lyric": "却",
+      "vel": 76
     },
     {
       "beat": 36.5,
       "dur": 0.5,
-      "note": "Bb3",
-      "lyric": "换",
-      "vel": 76
-    },
-    {
-      "beat": 37.0,
-      "dur": 0.75,
       "note": "Eb4",
-      "lyric": "来",
+      "lyric": "只",
       "vel": 82
     },
     {
-      "beat": 37.75,
-      "dur": 0.25,
+      "beat": 37.0,
+      "dur": 0.5,
       "note": "D4",
-      "lyric": "廉",
+      "lyric": "换",
       "vel": 80
+    },
+    {
+      "beat": 37.5,
+      "dur": 0.5,
+      "note": "C4",
+      "lyric": "来",
+      "vel": 78
     },
     {
       "beat": 38.0,
       "dur": 0.5,
-      "note": "C4",
-      "lyric": "价",
-      "vel": 78
-    },
-    {
-      "beat": 38.5,
-      "dur": 0.5,
       "note": "Bb3",
-      "lyric": "的",
+      "lyric": "轻",
       "vel": 76
     },
     {
-      "beat": 39.0,
+      "beat": 38.5,
       "dur": 0.5,
       "note": "G3",
       "lyric": "试",
       "vel": 74
     },
     {
-      "beat": 39.5,
-      "dur": 1.0,
+      "beat": 39.0,
+      "dur": 0.65,
       "note": "C4",
       "lyric": "探",
       "vel": 78
     },
     {
-      "beat": 40.5,
+      "beat": 40.0,
       "dur": 0.5,
       "note": "Ab3",
       "lyric": "我",
       "vel": 76
     },
     {
-      "beat": 41.0,
+      "beat": 40.5,
       "dur": 0.5,
       "note": "C4",
       "lyric": "的",
       "vel": 78
     },
     {
-      "beat": 41.5,
-      "dur": 0.75,
+      "beat": 41.0,
+      "dur": 0.5,
       "note": "F4",
       "lyric": "底",
       "vel": 84
     },
     {
-      "beat": 42.25,
-      "dur": 0.25,
+      "beat": 41.5,
+      "dur": 0.5,
       "note": "Eb4",
       "lyric": "线",
       "vel": 82
     },
     {
-      "beat": 42.5,
+      "beat": 42.0,
       "dur": 0.5,
       "note": "D4",
       "lyric": "在",
       "vel": 80
     },
     {
-      "beat": 43.0,
-      "dur": 0.25,
+      "beat": 42.5,
+      "dur": 0.5,
       "note": "C4",
-      "lyric": "那",
+      "lyric": "这",
       "vel": 78
     },
     {
-      "beat": 43.25,
-      "dur": 1.1,
+      "beat": 43.0,
+      "dur": 0.65,
       "note": "Ab3",
       "lyric": "里",
       "vel": 78
     },
     {
-      "beat": 44.5,
+      "beat": 44.0,
       "dur": 0.5,
       "note": "C4",
       "lyric": "先",
       "vel": 78
     },
     {
-      "beat": 45.0,
-      "dur": 0.75,
+      "beat": 44.5,
+      "dur": 0.5,
       "note": "D4",
-      "lyric": "跟",
+      "lyric": "与",
       "vel": 82
     },
     {
-      "beat": 45.75,
-      "dur": 0.25,
+      "beat": 45.0,
+      "dur": 0.5,
       "note": "C4",
       "lyric": "自",
-      "vel": 78
+      "vel": 80
     },
     {
-      "beat": 46.0,
-      "dur": 0.75,
+      "beat": 45.5,
+      "dur": 0.5,
       "note": "B3",
       "lyric": "己",
       "vel": 82
     },
     {
-      "beat": 46.75,
-      "dur": 0.25,
+      "beat": 46.0,
+      "dur": 0.5,
       "note": "Ab3",
       "lyric": "和",
-      "vel": 78
+      "vel": 80
     },
     {
-      "beat": 47.0,
-      "dur": 1.25,
+      "beat": 46.5,
+      "dur": 1.0,
       "note": "G3",
       "lyric": "解",
-      "vel": 80
+      "vel": 82
     },
     {
       "beat": 48.0,
@@ -1662,140 +1662,133 @@
     },
     {
       "beat": 49.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "G4",
-      "lyric": "遇",
-      "vel": 88
+      "lyric": "走",
+      "vel": 86
     },
     {
-      "beat": 49.75,
-      "dur": 0.25,
+      "beat": 49.5,
+      "dur": 0.5,
       "note": "F4",
-      "lyric": "到",
+      "lyric": "近",
       "vel": 84
     },
     {
       "beat": 50.0,
       "dur": 0.5,
       "note": "D4",
-      "lyric": "了",
+      "lyric": "这",
       "vel": 84
     },
     {
       "beat": 50.5,
       "dur": 0.5,
       "note": "B3",
-      "lyric": "对",
+      "lyric": "归",
       "vel": 82
     },
     {
       "beat": 51.0,
-      "dur": 0.25,
-      "note": "C4",
-      "lyric": "的",
-      "vel": 80
-    },
-    {
-      "beat": 51.25,
-      "dur": 0.75,
+      "dur": 0.6,
       "note": "D4",
-      "lyric": "人",
+      "lyric": "宿",
       "vel": 86
     },
     {
       "beat": 52.0,
       "dur": 0.5,
       "note": "D4",
-      "lyric": "却",
+      "lyric": "才",
       "vel": 82
     },
     {
       "beat": 52.5,
       "dur": 0.5,
       "note": "Eb4",
-      "lyric": "是",
+      "lyric": "看",
       "vel": 84
     },
     {
       "beat": 53.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "G4",
-      "lyric": "编",
+      "lyric": "清",
       "vel": 88
     },
     {
-      "beat": 53.75,
-      "dur": 0.25,
+      "beat": 53.5,
+      "dur": 0.5,
       "note": "F4",
-      "lyric": "织",
+      "lyric": "满",
       "vel": 86
     },
     {
       "beat": 54.0,
       "dur": 0.5,
       "note": "F4",
-      "lyric": "好",
+      "lyric": "眼",
       "vel": 88
     },
     {
       "beat": 54.5,
       "dur": 0.5,
       "note": "D4",
-      "lyric": "的",
+      "lyric": "迷",
       "vel": 84
     },
     {
       "beat": 55.0,
-      "dur": 0.25,
-      "note": "C4",
-      "lyric": "陷",
-      "vel": 82
-    },
-    {
-      "beat": 55.25,
-      "dur": 0.75,
+      "dur": 0.6,
       "note": "D4",
-      "lyric": "阱",
+      "lyric": "雾",
       "vel": 86
     },
     {
       "beat": 56.0,
       "dur": 0.5,
       "note": "G4",
-      "lyric": "等",
-      "vel": 88
+      "lyric": "思",
+      "vel": 86
     },
     {
       "beat": 56.5,
       "dur": 0.5,
       "note": "F4",
-      "lyric": "思",
+      "lyric": "绪",
       "vel": 86
     },
     {
       "beat": 57.0,
       "dur": 0.5,
       "note": "Eb4",
-      "lyric": "绪",
+      "lyric": "慢",
       "vel": 84
     },
     {
       "beat": 57.5,
       "dur": 0.5,
       "note": "C4",
-      "lyric": "都",
+      "lyric": "慢",
       "vel": 82
     },
     {
       "beat": 58.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "D4",
-      "lyric": "理",
+      "lyric": "全",
       "vel": 86
     },
     {
-      "beat": 58.75,
-      "dur": 1.1,
+      "beat": 58.5,
+      "dur": 0.5,
+      "note": "F4",
+      "lyric": "理",
+      "vel": 88
+    },
+    {
+      "beat": 59.0,
+      "dur": 0.6,
       "note": "G4",
       "lyric": "清",
       "vel": 90
@@ -1818,28 +1811,35 @@
       "beat": 61.0,
       "dur": 0.5,
       "note": "B3",
-      "lyric": "及",
+      "lyric": "趁",
       "vel": 86
     },
     {
       "beat": 61.5,
       "dur": 0.5,
       "note": "Eb4",
-      "lyric": "时",
+      "lyric": "早",
       "vel": 88
     },
     {
       "beat": 62.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "Eb4",
-      "lyric": "止",
+      "lyric": "停",
       "vel": 90
     },
     {
-      "beat": 62.75,
-      "dur": 1.1,
+      "beat": 62.5,
+      "dur": 0.5,
       "note": "D4",
-      "lyric": "损",
+      "lyric": "脚",
+      "vel": 90
+    },
+    {
+      "beat": 63.0,
+      "dur": 0.55,
+      "note": "D4",
+      "lyric": "步",
       "vel": 92
     },
     {
@@ -1858,87 +1858,94 @@
     },
     {
       "beat": 65.0,
-      "dur": 1.0,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "想",
       "vel": 94
     },
     {
-      "beat": 66.0,
+      "beat": 65.5,
       "dur": 0.5,
       "note": "F4",
       "lyric": "再",
       "vel": 90
     },
     {
+      "beat": 66.0,
+      "dur": 0.5,
+      "note": "F4",
+      "lyric": "喜",
+      "vel": 90
+    },
+    {
       "beat": 66.5,
       "dur": 0.5,
       "note": "Eb4",
-      "lyric": "喜",
-      "vel": 88
-    },
-    {
-      "beat": 67.0,
-      "dur": 0.5,
-      "note": "D4",
       "lyric": "欢",
       "vel": 88
     },
     {
-      "beat": 67.5,
-      "dur": 0.5,
-      "note": "C4",
+      "beat": 67.0,
+      "dur": 0.35,
+      "note": "D4",
       "lyric": "你",
       "vel": 86
     },
     {
-      "beat": 68.0,
-      "dur": 1.0,
-      "note": "D4",
+      "beat": 67.35,
+      "dur": 0.35,
+      "note": "C4",
       "lyric": "了",
-      "vel": 88
+      "vel": 82
     },
     {
-      "beat": 69.25,
-      "dur": 0.25,
+      "beat": 68.0,
+      "dur": 0.5,
       "note": "Bb3",
-      "lyric": "跟",
-      "vel": 82
+      "lyric": "轻",
+      "vel": 84
+    },
+    {
+      "beat": 68.5,
+      "dur": 0.5,
+      "note": "C4",
+      "lyric": "放",
+      "vel": 86
+    },
+    {
+      "beat": 69.0,
+      "dur": 0.5,
+      "note": "D4",
+      "lyric": "开",
+      "vel": 88
     },
     {
       "beat": 69.5,
       "dur": 0.5,
-      "note": "C4",
-      "lyric": "心",
-      "vel": 86
+      "note": "F4",
+      "lyric": "温",
+      "vel": 90
     },
     {
       "beat": 70.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "G4",
-      "lyric": "动",
+      "lyric": "热",
       "vel": 92
     },
     {
-      "beat": 70.75,
-      "dur": 0.25,
-      "note": "F4",
+      "beat": 70.5,
+      "dur": 0.5,
+      "note": "Eb4",
       "lyric": "的",
       "vel": 86
     },
     {
       "beat": 71.0,
-      "dur": 0.5,
-      "note": "Eb4",
-      "lyric": "自",
-      "vel": 86
-    },
-    {
-      "beat": 71.5,
-      "dur": 0.5,
+      "dur": 0.6,
       "note": "D4",
-      "lyric": "己",
-      "vel": 84
+      "lyric": "手",
+      "vel": 86
     },
     {
       "beat": 72.0,
@@ -1949,44 +1956,44 @@
     },
     {
       "beat": 72.5,
-      "dur": 1.0,
+      "dur": 0.5,
       "note": "Eb4",
       "lyric": "别",
       "vel": 90
     },
     {
-      "beat": 73.5,
+      "beat": 73.0,
       "dur": 0.5,
       "note": "G4",
       "lyric": "这",
       "vel": 88
     },
     {
-      "beat": 74.0,
+      "beat": 73.5,
       "dur": 0.5,
       "note": "F4",
       "lyric": "跌",
       "vel": 88
     },
     {
-      "beat": 74.5,
+      "beat": 74.0,
       "dur": 0.5,
       "note": "D4",
       "lyric": "宕",
       "vel": 86
     },
     {
-      "beat": 75.0,
+      "beat": 74.5,
       "dur": 0.5,
       "note": "C4",
       "lyric": "心",
       "vel": 84
     },
     {
-      "beat": 75.5,
-      "dur": 0.5,
+      "beat": 75.0,
+      "dur": 0.6,
       "note": "D4",
-      "lyric": "情",
+      "lyric": "事",
       "vel": 86
     },
     {
@@ -2005,84 +2012,84 @@
     },
     {
       "beat": 77.0,
-      "dur": 1.0,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "没",
       "vel": 90
     },
     {
-      "beat": 78.0,
+      "beat": 77.5,
       "dur": 0.5,
       "note": "F4",
       "lyric": "留",
       "vel": 88
     },
     {
-      "beat": 78.5,
+      "beat": 78.0,
       "dur": 0.5,
       "note": "D4",
-      "lyric": "任",
+      "lyric": "下",
       "vel": 86
     },
     {
-      "beat": 79.0,
+      "beat": 78.5,
       "dur": 0.5,
       "note": "B3",
-      "lyric": "何",
+      "lyric": "遗",
       "vel": 84
     },
     {
-      "beat": 79.5,
-      "dur": 0.5,
+      "beat": 79.0,
+      "dur": 0.6,
       "note": "D4",
-      "lyric": "遗",
+      "lyric": "憾",
       "vel": 86
     },
     {
       "beat": 80.0,
       "dur": 0.5,
       "note": "C4",
-      "lyric": "憾",
-      "vel": 86
+      "lyric": "抱",
+      "vel": 88
     },
     {
       "beat": 80.5,
       "dur": 0.5,
       "note": "Eb4",
       "lyric": "抱",
-      "vel": 88
+      "vel": 90
     },
     {
       "beat": 81.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "G4",
-      "lyric": "抱",
+      "lyric": "辛",
       "vel": 92
     },
     {
-      "beat": 81.75,
-      "dur": 0.25,
+      "beat": 81.5,
+      "dur": 0.5,
       "note": "F4",
-      "lyric": "辛",
-      "vel": 88
+      "lyric": "苦",
+      "vel": 90
     },
     {
       "beat": 82.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "Eb4",
-      "lyric": "苦",
-      "vel": 92
+      "lyric": "的",
+      "vel": 88
     },
     {
-      "beat": 82.75,
-      "dur": 0.25,
+      "beat": 82.5,
+      "dur": 0.5,
       "note": "B3",
-      "lyric": "的",
-      "vel": 86
+      "lyric": "自",
+      "vel": 88
     },
     {
       "beat": 83.0,
-      "dur": 1.0,
+      "dur": 0.6,
       "note": "Eb4",
       "lyric": "己",
       "vel": 88
@@ -2103,14 +2110,14 @@
     },
     {
       "beat": 85.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "的",
       "vel": 92
     },
     {
-      "beat": 85.75,
-      "dur": 0.25,
+      "beat": 85.5,
+      "dur": 0.5,
       "note": "F4",
       "lyric": "已",
       "vel": 88
@@ -2131,7 +2138,7 @@
     },
     {
       "beat": 87.0,
-      "dur": 1.0,
+      "dur": 0.6,
       "note": "C4",
       "lyric": "棒",
       "vel": 88
@@ -2194,126 +2201,154 @@
     },
     {
       "beat": 92.0,
-      "dur": 2.8,
+      "dur": 2.6,
       "note": "C4",
       "lyric": "好",
       "vel": 84
     },
     {
-      "beat": 96.5,
+      "beat": 96.0,
       "dur": 0.5,
       "note": "Eb4",
-      "lyric": "你",
+      "lyric": "别",
       "vel": 84
     },
     {
-      "beat": 97.0,
-      "dur": 0.75,
+      "beat": 96.5,
+      "dur": 0.5,
       "note": "G4",
-      "lyric": "可",
+      "lyric": "小",
       "vel": 88
     },
     {
-      "beat": 97.75,
-      "dur": 0.25,
+      "beat": 97.0,
+      "dur": 0.5,
       "note": "F4",
-      "lyric": "别",
+      "lyric": "瞧",
+      "vel": 86
+    },
+    {
+      "beat": 97.5,
+      "dur": 0.5,
+      "note": "Eb4",
+      "lyric": "安",
       "vel": 86
     },
     {
       "beat": 98.0,
       "dur": 0.5,
-      "note": "Eb4",
-      "lyric": "小",
-      "vel": 86
+      "note": "C4",
+      "lyric": "静",
+      "vel": 84
     },
     {
       "beat": 98.5,
       "dur": 0.5,
-      "note": "C4",
-      "lyric": "瞧",
-      "vel": 84
+      "note": "Eb4",
+      "lyric": "的",
+      "vel": 86
     },
     {
       "beat": 99.0,
-      "dur": 0.75,
+      "dur": 0.6,
       "note": "G4",
       "lyric": "我",
       "vel": 90
     },
     {
-      "beat": 100.5,
+      "beat": 100.0,
       "dur": 0.5,
       "note": "F4",
       "lyric": "反",
       "vel": 86
     },
     {
-      "beat": 101.0,
-      "dur": 0.75,
+      "beat": 100.5,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "正",
       "vel": 90
     },
     {
-      "beat": 101.75,
-      "dur": 0.75,
+      "beat": 101.0,
+      "dur": 0.5,
       "note": "Bb4",
       "lyric": "还",
       "vel": 96
     },
     {
-      "beat": 102.5,
+      "beat": 101.5,
       "dur": 0.5,
       "note": "G4",
+      "lyric": "留",
+      "vel": 92
+    },
+    {
+      "beat": 102.0,
+      "dur": 0.5,
+      "note": "F4",
       "lyric": "有",
       "vel": 90
     },
     {
-      "beat": 103.0,
-      "dur": 1.0,
-      "note": "F4",
+      "beat": 102.5,
+      "dur": 0.5,
+      "note": "Eb4",
       "lyric": "时",
       "vel": 88
     },
     {
-      "beat": 104.5,
+      "beat": 103.0,
+      "dur": 0.6,
+      "note": "F4",
+      "lyric": "间",
+      "vel": 90
+    },
+    {
+      "beat": 104.0,
       "dur": 0.5,
       "note": "Ab4",
-      "lyric": "间",
+      "lyric": "若",
       "vel": 92
     },
     {
-      "beat": 105.0,
+      "beat": 104.5,
       "dur": 0.5,
       "note": "G4",
       "lyric": "敢",
       "vel": 90
     },
     {
-      "beat": 105.5,
+      "beat": 105.0,
       "dur": 0.5,
       "note": "F4",
+      "lyric": "再",
+      "vel": 88
+    },
+    {
+      "beat": 105.5,
+      "dur": 0.5,
+      "note": "Eb4",
       "lyric": "试",
       "vel": 88
     },
     {
       "beat": 106.0,
       "dur": 0.5,
-      "note": "Eb4",
+      "note": "C4",
       "lyric": "探",
-      "vel": 88
+      "vel": 86
     },
     {
       "beat": 106.5,
       "dur": 0.5,
-      "note": "C4",
+      "note": "Eb4",
       "lyric": "底",
-      "vel": 86
+      "vel": 88
     },
     {
       "beat": 107.0,
-      "dur": 0.9,
+      "dur": 0.6,
       "note": "G4",
       "lyric": "线",
       "vel": 92
@@ -2327,28 +2362,42 @@
     },
     {
       "beat": 108.5,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "Ab4",
       "lyric": "承",
       "vel": 94
     },
     {
-      "beat": 109.25,
-      "dur": 0.75,
+      "beat": 109.0,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "担",
       "vel": 92
     },
     {
+      "beat": 109.5,
+      "dur": 0.5,
+      "note": "F4",
+      "lyric": "这",
+      "vel": 90
+    },
+    {
       "beat": 110.0,
+      "dur": 0.5,
+      "note": "Eb4",
+      "lyric": "份",
+      "vel": 90
+    },
+    {
+      "beat": 110.5,
       "dur": 0.5,
       "note": "F4",
       "lyric": "后",
       "vel": 92
     },
     {
-      "beat": 110.5,
-      "dur": 1.5,
+      "beat": 111.0,
+      "dur": 0.6,
       "note": "G4",
       "lyric": "果",
       "vel": 94
@@ -2369,38 +2418,45 @@
     },
     {
       "beat": 113.0,
-      "dur": 1.0,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "想",
       "vel": 92
     },
     {
-      "beat": 114.0,
-      "dur": 0.75,
-      "note": "Eb4",
+      "beat": 113.5,
+      "dur": 0.5,
+      "note": "F4",
       "lyric": "再",
       "vel": 90
     },
     {
-      "beat": 114.75,
-      "dur": 0.25,
-      "note": "B3",
+      "beat": 114.0,
+      "dur": 0.5,
+      "note": "Eb4",
       "lyric": "喜",
+      "vel": 88
+    },
+    {
+      "beat": 114.5,
+      "dur": 0.5,
+      "note": "B3",
+      "lyric": "欢",
       "vel": 86
     },
     {
       "beat": 115.0,
-      "dur": 0.5,
+      "dur": 0.35,
       "note": "Eb4",
-      "lyric": "欢",
-      "vel": 88
-    },
-    {
-      "beat": 115.5,
-      "dur": 0.5,
-      "note": "D4",
       "lyric": "你",
       "vel": 86
+    },
+    {
+      "beat": 115.35,
+      "dur": 0.35,
+      "note": "D4",
+      "lyric": "了",
+      "vel": 82
     },
     {
       "beat": 116.0,
@@ -2418,14 +2474,14 @@
     },
     {
       "beat": 117.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "G4",
       "lyric": "辛",
       "vel": 90
     },
     {
-      "beat": 117.75,
-      "dur": 0.25,
+      "beat": 117.5,
+      "dur": 0.5,
       "note": "F4",
       "lyric": "苦",
       "vel": 88
@@ -2446,7 +2502,7 @@
     },
     {
       "beat": 119.0,
-      "dur": 1.0,
+      "dur": 0.6,
       "note": "C4",
       "lyric": "己",
       "vel": 86
@@ -2467,14 +2523,14 @@
     },
     {
       "beat": 121.0,
-      "dur": 0.75,
+      "dur": 0.5,
       "note": "Eb4",
       "lyric": "的",
       "vel": 86
     },
     {
-      "beat": 121.75,
-      "dur": 0.25,
+      "beat": 121.5,
+      "dur": 0.5,
       "note": "C4",
       "lyric": "已",
       "vel": 84
@@ -2495,7 +2551,7 @@
     },
     {
       "beat": 123.0,
-      "dur": 1.0,
+      "dur": 0.6,
       "note": "B3",
       "lyric": "棒",
       "vel": 84

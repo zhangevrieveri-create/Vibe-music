@@ -1,8 +1,8 @@
-name: 不再喜欢你_V3暗夜大提琴版_OpenUTAU
-comment: C小调 64 BPM · 流程3人声精修工程
+name: 不再喜欢你_流程3_原装伴奏对齐精修工程
+comment: C小调 64 BPM · 100%锁定原装纯伴奏 + 逐小节呼吸对齐易唱歌词（静音第2轨伴奏后导出第1轨清唱干声，即可一键过李健/林俊杰/周杰伦SOTA48k）
 output_dir: Vocal
 cache_dir: UCache
-ustx_version: '0.6'
+ustx_version: '0.10'
 resolution: 480
 bpm: 64.0
 beat_per_bar: 4
@@ -26,29 +26,50 @@ expressions:
     default_value: 0
     is_flag: false
     flag: ''
-  vel:
-    name: velocity
-    abbr: vel
-    type: Numerical
+  clr:
+    name: voice color
+    abbr: clr
+    type: Options
     min: 0
-    max: 200
+    max: 1
+    default_value: 0
+    is_flag: false
+    options:
+    - 1-Amber
+    - 2-Airy
+  brec:
+    name: breathiness (curve)
+    abbr: brec
+    type: Curve
+    min: -1000
+    max: 1000
+    default_value: 0
+    is_flag: false
+    flag: ''
+  voic:
+    name: voicing (curve)
+    abbr: voic
+    type: Curve
+    min: 0
+    max: 100
     default_value: 100
     is_flag: false
     flag: ''
-  vol:
-    name: volume
-    abbr: vol
-    type: Numerical
-    min: 0
-    max: 200
-    default_value: 100
+  tenc:
+    name: tension (curve)
+    abbr: tenc
+    type: Curve
+    min: -1000
+    max: 1000
+    default_value: 0
     is_flag: false
     flag: ''
 exp_selectors:
 - dyn
 - pitd
-- vel
-- vol
+- clr
+- brec
+- voic
 exp_primary: 0
 exp_secondary: 1
 key: 0
@@ -64,22 +85,23 @@ tracks:
   phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
   renderer_settings:
     renderer: DIFFSINGER
-  track_name: 01_中文男声主唱_Alemon
+  track_name: 01_中文男声主唱_Alemon(导出干声直转RVC)
   track_color: Blue
   mute: false
   solo: false
-  volume: 1.0
+  volume: 0.0
   pan: 0.0
   voice_color_names:
-  - ''
+  - 1-Amber
+  - 2-Airy
 - singer: ''
   phonemizer: OpenUtau.Core.DefaultPhonemizer
   renderer_settings: {}
-  track_name: 02_V3暗夜大提琴纯伴奏母带
+  track_name: 02_你的100%原装纯伴奏(导出干声前点M静音)
   track_color: Gold
   mute: false
   solo: false
-  volume: -1.5
+  volume: -3.5
   pan: 0.0
   voice_color_names:
   - ''
@@ -87,7 +109,7 @@ tracks:
   phonemizer: OpenUtau.Core.DiffSinger.DiffSingerChinesePhonemizer
   renderer_settings:
     renderer: DIFFSINGER
-  track_name: 03_中文女声参考_绮萱Qixuan
+  track_name: 03_中文女声参考_绮萱Qixuan(默认静音)
   track_color: Pink
   mute: true
   solo: false
@@ -96,16 +118,16 @@ tracks:
   voice_color_names:
   - ''
 voice_parts:
-- name: 不再喜欢你_男声主唱
+- name: 不再喜欢你_伴奏对齐男声主唱
   comment: ''
   track_no: 0
   position: 0
   duration: 67200
   notes:
-  - position: 7920
+  - position: 7680
     duration: 240
     tone: 55
-    lyric: 不
+    lyric: 窗
     pitch:
       data:
       - x: -40
@@ -124,32 +146,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 7920
+    duration: 240
+    tone: 60
+    lyric: 外
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 8160
-    duration: 360
+    duration: 240
     tone: 62
-    lyric: 是
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 8520
-    duration: 120
-    tone: 63
-    lyric: 直
+    lyric: 雨
     pitch:
       data:
       - x: -40
@@ -168,10 +194,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 8400
+    duration: 240
+    tone: 63
+    lyric: 声
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 8640
     duration: 240
     tone: 62
-    lyric: 接
+    lyric: 还
     pitch:
       data:
       - x: -40
@@ -190,10 +242,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 8880
     duration: 240
     tone: 60
-    lyric: 划
+    lyric: 没
     pitch:
       data:
       - x: -40
@@ -212,10 +266,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 9120
-    duration: 120
-    tone: 58
-    lyric: 句
+    duration: 312
+    tone: 55
+    lyric: 停
     pitch:
       data:
       - x: -40
@@ -234,30 +290,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 9240
-    duration: 528
-    tone: 55
-    lyric: 号
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 9960
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 9600
+    duration: 240
     tone: 53
     lyric: 总
     pitch:
@@ -278,8 +314,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10080
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 9840
+    duration: 240
     tone: 55
     lyric: 要
     pitch:
@@ -292,18 +330,20 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10440
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10080
+    duration: 240
     tone: 58
-    lyric: 对
+    lyric: 问
     pitch:
       data:
       - x: -40
@@ -322,10 +362,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10560
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10320
     duration: 240
     tone: 62
-    lyric: 自
+    lyric: 清
     pitch:
       data:
       - x: -40
@@ -344,10 +386,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10800
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10560
     duration: 240
     tone: 60
-    lyric: 己
+    lyric: 才
     pitch:
       data:
       - x: -40
@@ -366,10 +410,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 11040
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10800
     duration: 240
     tone: 58
-    lyric: 负
+    lyric: 安
     pitch:
       data:
       - x: -40
@@ -388,10 +434,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 11280
-    duration: 432
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 11040
+    duration: 312
     tone: 55
-    lyric: 责
+    lyric: 心
     pitch:
       data:
       - x: -40
@@ -402,15 +450,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 11760
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 11520
     duration: 240
     tone: 55
     lyric: 最
@@ -432,8 +482,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12000
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 11760
+    duration: 240
     tone: 60
     lyric: 坏
     pitch:
@@ -446,16 +498,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12360
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12000
+    duration: 240
     tone: 63
     lyric: 结
     pitch:
@@ -476,32 +530,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12480
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12240
+    duration: 240
     tone: 62
-    lyric: 果
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 12840
-    duration: 120
-    tone: 60
-    lyric: 都
+    lyric: 局
     pitch:
       data:
       - x: -40
@@ -520,7 +554,33 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12960
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12480
+    duration: 240
+    tone: 60
+    lyric: 早
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12720
     duration: 240
     tone: 55
     lyric: 想
@@ -542,8 +602,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 13200
-    duration: 480
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12960
+    duration: 312
     tone: 58
     lyric: 过
     pitch:
@@ -556,17 +618,67 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 13680
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 13440
     duration: 240
     tone: 58
+    lyric: 唯
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 13680
+    duration: 240
+    tone: 63
+    lyric: 有
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 13920
+    duration: 240
+    tone: 65
     lyric: 坦
     pitch:
       data:
@@ -586,9 +698,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 13920
-    duration: 360
-    tone: 65
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 14160
+    duration: 240
+    tone: 63
     lyric: 诚
     pitch:
       data:
@@ -600,17 +714,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 14280
-    duration: 120
-    tone: 63
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 14400
+    duration: 240
+    tone: 62
     lyric: 才
     pitch:
       data:
@@ -630,28 +746,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 14400
-    duration: 240
-    tone: 62
-    lyric: 无
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 14640
     duration: 240
     tone: 58
@@ -674,10 +770,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 14880
-    duration: 120
+    duration: 312
     tone: 55
-    lyric: 不
+    lyric: 定
     pitch:
       data:
       - x: -40
@@ -696,53 +794,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 15000
-    duration: 600
-    tone: 58
-    lyric: 摧
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 15600
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 15360
     duration: 240
     tone: 55
-    lyric: 我
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 15840
-    duration: 240
-    tone: 60
     lyric: 把
     pitch:
       data:
@@ -762,9 +818,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16080
-    duration: 360
-    tone: 67
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 15600
+    duration: 240
+    tone: 60
     lyric: 真
     pitch:
       data:
@@ -776,17 +834,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16440
-    duration: 120
-    tone: 65
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 15840
+    duration: 240
+    tone: 63
     lyric: 心
     pitch:
       data:
@@ -806,9 +866,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16560
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16080
     duration: 240
-    tone: 63
+    tone: 65
     lyric: 捧
     pitch:
       data:
@@ -828,9 +890,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16800
-    duration: 120
-    tone: 62
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16320
+    duration: 240
+    tone: 63
     lyric: 给
     pitch:
       data:
@@ -850,9 +914,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16920
-    duration: 552
-    tone: 60
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16560
+    duration: 240
+    tone: 62
     lyric: 你
     pitch:
       data:
@@ -864,17 +930,91 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 17520
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16800
+    duration: 312
+    tone: 60
+    lyric: 看
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 17280
     duration: 240
     tone: 58
+    lyric: 却
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 17520
+    duration: 240
+    tone: 63
+    lyric: 只
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 17760
+    duration: 240
+    tone: 62
     lyric: 换
     pitch:
       data:
@@ -894,9 +1034,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 17760
-    duration: 360
-    tone: 63
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 18000
+    duration: 240
+    tone: 60
     lyric: 来
     pitch:
       data:
@@ -908,28 +1050,6 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 18120
-    duration: 120
-    tone: 62
-    lyric: 廉
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
       length: 0
       period: 185
       depth: 0
@@ -938,32 +1058,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 18240
     duration: 240
-    tone: 60
-    lyric: 价
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 18480
-    duration: 240
     tone: 58
-    lyric: 的
+    lyric: 轻
     pitch:
       data:
       - x: -40
@@ -982,7 +1082,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 18720
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 18480
     duration: 240
     tone: 55
     lyric: 试
@@ -1004,8 +1106,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 18960
-    duration: 480
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 18720
+    duration: 312
     tone: 60
     lyric: 探
     pitch:
@@ -1018,15 +1122,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 19440
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19200
     duration: 240
     tone: 56
     lyric: 我
@@ -1048,7 +1154,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 19680
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19440
     duration: 240
     tone: 60
     lyric: 的
@@ -1070,8 +1178,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 19920
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19680
+    duration: 240
     tone: 65
     lyric: 底
     pitch:
@@ -1084,16 +1194,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20280
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19920
+    duration: 240
     tone: 63
     lyric: 线
     pitch:
@@ -1114,7 +1226,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20400
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 20160
     duration: 240
     tone: 62
     lyric: 在
@@ -1136,10 +1250,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20640
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 20400
+    duration: 240
     tone: 60
-    lyric: 那
+    lyric: 这
     pitch:
       data:
       - x: -40
@@ -1158,8 +1274,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20760
-    duration: 528
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 20640
+    duration: 312
     tone: 56
     lyric: 里
     pitch:
@@ -1172,15 +1290,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 21360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21120
     duration: 240
     tone: 60
     lyric: 先
@@ -1202,10 +1322,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 21600
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21360
+    duration: 240
     tone: 62
-    lyric: 跟
+    lyric: 与
     pitch:
       data:
       - x: -40
@@ -1216,16 +1338,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 21960
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21600
+    duration: 240
     tone: 60
     lyric: 自
     pitch:
@@ -1246,8 +1370,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 22080
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21840
+    duration: 240
     tone: 59
     lyric: 己
     pitch:
@@ -1260,16 +1386,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 22440
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 22080
+    duration: 240
     tone: 56
     lyric: 和
     pitch:
@@ -1290,8 +1418,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 22560
-    duration: 600
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 22320
+    duration: 480
     tone: 55
     lyric: 解
     pitch:
@@ -1312,6 +1442,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 23040
     duration: 240
     tone: 60
@@ -1334,6 +1466,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 23280
     duration: 240
     tone: 63
@@ -1356,32 +1490,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 23520
-    duration: 360
+    duration: 240
     tone: 67
-    lyric: 遇
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 23880
-    duration: 120
-    tone: 65
-    lyric: 到
+    lyric: 走
     pitch:
       data:
       - x: -40
@@ -1400,10 +1514,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 23760
+    duration: 240
+    tone: 65
+    lyric: 近
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24000
     duration: 240
     tone: 62
-    lyric: 了
+    lyric: 这
     pitch:
       data:
       - x: -40
@@ -1422,10 +1562,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24240
     duration: 240
     tone: 59
-    lyric: 对
+    lyric: 归
     pitch:
       data:
       - x: -40
@@ -1444,10 +1586,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24480
-    duration: 120
-    tone: 60
-    lyric: 的
+    duration: 288
+    tone: 62
+    lyric: 宿
     pitch:
       data:
       - x: -40
@@ -1466,32 +1610,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 24600
-    duration: 360
-    tone: 62
-    lyric: 人
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24960
     duration: 240
     tone: 62
-    lyric: 却
+    lyric: 才
     pitch:
       data:
       - x: -40
@@ -1510,10 +1634,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 25200
     duration: 240
     tone: 63
-    lyric: 是
+    lyric: 看
     pitch:
       data:
       - x: -40
@@ -1532,32 +1658,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 25440
-    duration: 360
+    duration: 240
     tone: 67
-    lyric: 编
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 25800
-    duration: 120
-    tone: 65
-    lyric: 织
+    lyric: 清
     pitch:
       data:
       - x: -40
@@ -1576,10 +1682,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 25680
+    duration: 240
+    tone: 65
+    lyric: 满
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 25920
     duration: 240
     tone: 65
-    lyric: 好
+    lyric: 眼
     pitch:
       data:
       - x: -40
@@ -1598,10 +1730,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 26160
     duration: 240
     tone: 62
-    lyric: 的
+    lyric: 迷
     pitch:
       data:
       - x: -40
@@ -1620,10 +1754,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 26400
-    duration: 120
-    tone: 60
-    lyric: 陷
+    duration: 288
+    tone: 62
+    lyric: 雾
     pitch:
       data:
       - x: -40
@@ -1642,53 +1778,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 26520
-    duration: 360
-    tone: 62
-    lyric: 阱
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 26880
     duration: 240
     tone: 67
-    lyric: 等
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 27120
-    duration: 240
-    tone: 65
     lyric: 思
     pitch:
       data:
@@ -1708,9 +1802,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 27360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 27120
     duration: 240
-    tone: 63
+    tone: 65
     lyric: 绪
     pitch:
       data:
@@ -1730,10 +1826,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 27600
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 27360
     duration: 240
-    tone: 60
-    lyric: 都
+    tone: 63
+    lyric: 慢
     pitch:
       data:
       - x: -40
@@ -1752,9 +1850,59 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 27600
+    duration: 240
+    tone: 60
+    lyric: 慢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 27840
-    duration: 360
+    duration: 240
     tone: 62
+    lyric: 全
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 28080
+    duration: 240
+    tone: 65
     lyric: 理
     pitch:
       data:
@@ -1766,16 +1914,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 28200
-    duration: 528
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 28320
+    duration: 288
     tone: 67
     lyric: 清
     pitch:
@@ -1788,14 +1938,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 28800
     duration: 240
     tone: 65
@@ -1818,6 +1970,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29040
     duration: 240
     tone: 63
@@ -1840,10 +1994,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29280
     duration: 240
     tone: 59
-    lyric: 及
+    lyric: 趁
     pitch:
       data:
       - x: -40
@@ -1862,10 +2018,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29520
     duration: 240
     tone: 63
-    lyric: 时
+    lyric: 早
     pitch:
       data:
       - x: -40
@@ -1884,10 +2042,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29760
-    duration: 360
+    duration: 240
     tone: 63
-    lyric: 止
+    lyric: 停
     pitch:
       data:
       - x: -40
@@ -1898,18 +2058,20 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 30120
-    duration: 528
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 30000
+    duration: 240
     tone: 62
-    lyric: 损
+    lyric: 脚
     pitch:
       data:
       - x: -40
@@ -1920,14 +2082,40 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 30240
+    duration: 264
+    tone: 62
+    lyric: 步
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 30720
     duration: 240
     tone: 60
@@ -1950,6 +2138,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 30960
     duration: 240
     tone: 63
@@ -1972,8 +2162,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 31200
-    duration: 480
+    duration: 240
     tone: 67
     lyric: 想
     pitch:
@@ -1986,15 +2178,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 31680
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 31440
     duration: 240
     tone: 65
     lyric: 再
@@ -2016,9 +2210,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 31920
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 31680
     duration: 240
-    tone: 63
+    tone: 65
     lyric: 喜
     pitch:
       data:
@@ -2038,9 +2234,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 32160
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 31920
     duration: 240
-    tone: 62
+    tone: 63
     lyric: 欢
     pitch:
       data:
@@ -2060,9 +2258,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 32400
-    duration: 240
-    tone: 60
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32160
+    duration: 168
+    tone: 62
     lyric: 你
     pitch:
       data:
@@ -2082,9 +2282,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 32640
-    duration: 480
-    tone: 62
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32328
+    duration: 168
+    tone: 60
     lyric: 了
     pitch:
       data:
@@ -2096,18 +2298,20 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33240
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32640
+    duration: 240
     tone: 58
-    lyric: 跟
+    lyric: 轻
     pitch:
       data:
       - x: -40
@@ -2126,10 +2330,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32880
     duration: 240
     tone: 60
-    lyric: 心
+    lyric: 放
     pitch:
       data:
       - x: -40
@@ -2148,10 +2354,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33600
-    duration: 360
-    tone: 67
-    lyric: 动
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33120
+    duration: 240
+    tone: 62
+    lyric: 开
     pitch:
       data:
       - x: -40
@@ -2162,17 +2370,67 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33960
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33360
+    duration: 240
     tone: 65
+    lyric: 温
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33600
+    duration: 240
+    tone: 67
+    lyric: 热
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33840
+    duration: 240
+    tone: 63
     lyric: 的
     pitch:
       data:
@@ -2192,32 +2450,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 34080
-    duration: 240
-    tone: 63
-    lyric: 自
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 34320
-    duration: 240
+    duration: 288
     tone: 62
-    lyric: 己
+    lyric: 手
     pitch:
       data:
       - x: -40
@@ -2236,6 +2474,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 34560
     duration: 240
     tone: 60
@@ -2258,8 +2498,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 34800
-    duration: 480
+    duration: 240
     tone: 63
     lyric: 别
     pitch:
@@ -2272,15 +2514,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 35280
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35040
     duration: 240
     tone: 67
     lyric: 这
@@ -2302,7 +2546,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 35520
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35280
     duration: 240
     tone: 65
     lyric: 跌
@@ -2324,7 +2570,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 35760
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35520
     duration: 240
     tone: 62
     lyric: 宕
@@ -2346,7 +2594,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 36000
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35760
     duration: 240
     tone: 60
     lyric: 心
@@ -2368,10 +2618,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 36240
-    duration: 240
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 36000
+    duration: 288
     tone: 62
-    lyric: 情
+    lyric: 事
     pitch:
       data:
       - x: -40
@@ -2390,6 +2642,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 36480
     duration: 240
     tone: 63
@@ -2412,6 +2666,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 36720
     duration: 240
     tone: 65
@@ -2434,8 +2690,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 36960
-    duration: 480
+    duration: 240
     tone: 67
     lyric: 没
     pitch:
@@ -2448,15 +2706,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 37440
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 37200
     duration: 240
     tone: 65
     lyric: 留
@@ -2478,53 +2738,35 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 37440
+    duration: 240
+    tone: 62
+    lyric: 下
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 37680
     duration: 240
-    tone: 62
-    lyric: 任
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 37920
-    duration: 240
     tone: 59
-    lyric: 何
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 38160
-    duration: 240
-    tone: 62
     lyric: 遗
     pitch:
       data:
@@ -2544,9 +2786,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 38400
-    duration: 240
-    tone: 60
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 37920
+    duration: 288
+    tone: 62
     lyric: 憾
     pitch:
       data:
@@ -2566,6 +2810,32 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 38400
+    duration: 240
+    tone: 60
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 38640
     duration: 240
     tone: 63
@@ -2588,31 +2858,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 38880
-    duration: 360
+    duration: 240
     tone: 67
-    lyric: 抱
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 39240
-    duration: 120
-    tone: 65
     lyric: 辛
     pitch:
       data:
@@ -2632,9 +2882,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 39360
-    duration: 360
-    tone: 63
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 39120
+    duration: 240
+    tone: 65
     lyric: 苦
     pitch:
       data:
@@ -2646,17 +2898,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 39720
-    duration: 120
-    tone: 59
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 39360
+    duration: 240
+    tone: 63
     lyric: 的
     pitch:
       data:
@@ -2676,8 +2930,34 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 39600
+    duration: 240
+    tone: 59
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 39840
-    duration: 480
+    duration: 288
     tone: 63
     lyric: 己
     pitch:
@@ -2690,14 +2970,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 40320
     duration: 240
     tone: 62
@@ -2720,6 +3002,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 40560
     duration: 240
     tone: 65
@@ -2742,8 +3026,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 40800
-    duration: 360
+    duration: 240
     tone: 67
     lyric: 的
     pitch:
@@ -2756,16 +3042,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 41160
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 41040
+    duration: 240
     tone: 65
     lyric: 已
     pitch:
@@ -2786,6 +3074,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 41280
     duration: 240
     tone: 64
@@ -2808,6 +3098,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 41520
     duration: 240
     tone: 61
@@ -2830,8 +3122,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 41760
-    duration: 480
+    duration: 288
     tone: 60
     lyric: 棒
     pitch:
@@ -2844,14 +3138,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42240
     duration: 240
     tone: 67
@@ -2874,6 +3170,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42480
     duration: 240
     tone: 65
@@ -2896,6 +3194,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42720
     duration: 240
     tone: 63
@@ -2918,6 +3218,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42960
     duration: 240
     tone: 60
@@ -2940,6 +3242,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43200
     duration: 240
     tone: 63
@@ -2962,6 +3266,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43440
     duration: 240
     tone: 62
@@ -2984,6 +3290,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43680
     duration: 240
     tone: 59
@@ -3006,6 +3314,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43920
     duration: 240
     tone: 62
@@ -3028,8 +3338,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 44160
-    duration: 1344
+    duration: 1248
     tone: 60
     lyric: 好
     pitch:
@@ -3050,53 +3362,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 46320
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46080
     duration: 240
     tone: 63
-    lyric: 你
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 46560
-    duration: 360
-    tone: 67
-    lyric: 可
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 46920
-    duration: 120
-    tone: 65
     lyric: 别
     pitch:
       data:
@@ -3116,9 +3386,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 47040
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46320
     duration: 240
-    tone: 63
+    tone: 67
     lyric: 小
     pitch:
       data:
@@ -3138,9 +3410,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 47280
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46560
     duration: 240
-    tone: 60
+    tone: 65
     lyric: 瞧
     pitch:
       data:
@@ -3160,8 +3434,82 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46800
+    duration: 240
+    tone: 63
+    lyric: 安
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 47040
+    duration: 240
+    tone: 60
+    lyric: 静
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 47280
+    duration: 240
+    tone: 63
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 47520
-    duration: 360
+    duration: 288
     tone: 67
     lyric: 我
     pitch:
@@ -3174,15 +3522,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 48240
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48000
     duration: 240
     tone: 65
     lyric: 反
@@ -3204,8 +3554,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 48480
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48240
+    duration: 240
     tone: 67
     lyric: 正
     pitch:
@@ -3218,16 +3570,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 48840
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48480
+    duration: 240
     tone: 70
     lyric: 还
     pitch:
@@ -3240,17 +3594,43 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 49200
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48720
     duration: 240
     tone: 67
+    lyric: 留
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48960
+    duration: 240
+    tone: 65
     lyric: 有
     pitch:
       data:
@@ -3270,9 +3650,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 49440
-    duration: 480
-    tone: 65
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 49200
+    duration: 240
+    tone: 63
     lyric: 时
     pitch:
       data:
@@ -3284,17 +3666,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 50160
-    duration: 240
-    tone: 68
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 49440
+    duration: 288
+    tone: 65
     lyric: 间
     pitch:
       data:
@@ -3314,7 +3698,33 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 50400
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 49920
+    duration: 240
+    tone: 68
+    lyric: 若
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 50160
     duration: 240
     tone: 67
     lyric: 敢
@@ -3336,9 +3746,35 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 50640
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 50400
     duration: 240
     tone: 65
+    lyric: 再
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 50640
+    duration: 240
+    tone: 63
     lyric: 试
     pitch:
       data:
@@ -3358,9 +3794,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 50880
     duration: 240
-    tone: 63
+    tone: 60
     lyric: 探
     pitch:
       data:
@@ -3380,9 +3818,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 51120
     duration: 240
-    tone: 60
+    tone: 63
     lyric: 底
     pitch:
       data:
@@ -3402,8 +3842,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 51360
-    duration: 432
+    duration: 288
     tone: 67
     lyric: 线
     pitch:
@@ -3416,14 +3858,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 51840
     duration: 240
     tone: 65
@@ -3446,8 +3890,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 52080
-    duration: 360
+    duration: 240
     tone: 68
     lyric: 承
     pitch:
@@ -3460,16 +3906,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 52440
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 52320
+    duration: 240
     tone: 67
     lyric: 担
     pitch:
@@ -3482,15 +3930,65 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 52560
+    duration: 240
+    tone: 65
+    lyric: 这
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 52800
+    duration: 240
+    tone: 63
+    lyric: 份
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 53040
     duration: 240
     tone: 65
     lyric: 后
@@ -3512,8 +4010,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 53040
-    duration: 720
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 53280
+    duration: 288
     tone: 67
     lyric: 果
     pitch:
@@ -3526,14 +4026,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 53760
     duration: 240
     tone: 60
@@ -3556,6 +4058,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 54000
     duration: 240
     tone: 63
@@ -3578,8 +4082,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 54240
-    duration: 480
+    duration: 240
     tone: 67
     lyric: 想
     pitch:
@@ -3592,17 +4098,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 54720
-    duration: 360
-    tone: 63
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 54480
+    duration: 240
+    tone: 65
     lyric: 再
     pitch:
       data:
@@ -3614,17 +4122,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 55080
-    duration: 120
-    tone: 59
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 54720
+    duration: 240
+    tone: 63
     lyric: 喜
     pitch:
       data:
@@ -3644,9 +4154,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 55200
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 54960
     duration: 240
-    tone: 63
+    tone: 59
     lyric: 欢
     pitch:
       data:
@@ -3666,9 +4178,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 55440
-    duration: 240
-    tone: 62
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 55200
+    duration: 168
+    tone: 63
     lyric: 你
     pitch:
       data:
@@ -3688,6 +4202,32 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 55368
+    duration: 168
+    tone: 62
+    lyric: 了
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 55680
     duration: 240
     tone: 62
@@ -3710,6 +4250,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 55920
     duration: 240
     tone: 65
@@ -3732,8 +4274,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 56160
-    duration: 360
+    duration: 240
     tone: 67
     lyric: 辛
     pitch:
@@ -3746,16 +4290,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 56520
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 56400
+    duration: 240
     tone: 65
     lyric: 苦
     pitch:
@@ -3776,6 +4322,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 56640
     duration: 240
     tone: 64
@@ -3798,6 +4346,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 56880
     duration: 240
     tone: 61
@@ -3820,8 +4370,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 57120
-    duration: 480
+    duration: 288
     tone: 60
     lyric: 己
     pitch:
@@ -3834,14 +4386,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 57600
     duration: 240
     tone: 67
@@ -3864,6 +4418,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 57840
     duration: 240
     tone: 65
@@ -3886,8 +4442,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 58080
-    duration: 360
+    duration: 240
     tone: 63
     lyric: 的
     pitch:
@@ -3900,16 +4458,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 58440
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 58320
+    duration: 240
     tone: 60
     lyric: 已
     pitch:
@@ -3930,6 +4490,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 58560
     duration: 240
     tone: 63
@@ -3952,6 +4514,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 58800
     duration: 240
     tone: 62
@@ -3974,8 +4538,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 59040
-    duration: 480
+    duration: 288
     tone: 59
     lyric: 棒
     pitch:
@@ -3988,14 +4554,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 59520
     duration: 240
     tone: 67
@@ -4018,6 +4586,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 59760
     duration: 240
     tone: 65
@@ -4040,6 +4610,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60000
     duration: 240
     tone: 63
@@ -4062,6 +4634,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60240
     duration: 240
     tone: 60
@@ -4084,6 +4658,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60480
     duration: 240
     tone: 63
@@ -4106,6 +4682,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60720
     duration: 240
     tone: 62
@@ -4128,6 +4706,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60960
     duration: 240
     tone: 60
@@ -4150,6 +4730,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 61200
     duration: 240
     tone: 62
@@ -4172,6 +4754,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 61440
     duration: 1440
     tone: 60
@@ -4194,17 +4778,19 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   curves: []
-- name: 不再喜欢你_女声参考
+- name: 不再喜欢你_伴奏对齐女声参考
   comment: ''
   track_no: 2
   position: 0
   duration: 67200
   notes:
-  - position: 7920
+  - position: 7680
     duration: 240
     tone: 67
-    lyric: 不
+    lyric: 窗
     pitch:
       data:
       - x: -40
@@ -4223,32 +4809,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 7920
+    duration: 240
+    tone: 72
+    lyric: 外
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 8160
-    duration: 360
+    duration: 240
     tone: 74
-    lyric: 是
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 8520
-    duration: 120
-    tone: 75
-    lyric: 直
+    lyric: 雨
     pitch:
       data:
       - x: -40
@@ -4267,10 +4857,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 8400
+    duration: 240
+    tone: 75
+    lyric: 声
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 8640
     duration: 240
     tone: 74
-    lyric: 接
+    lyric: 还
     pitch:
       data:
       - x: -40
@@ -4289,10 +4905,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 8880
     duration: 240
     tone: 72
-    lyric: 划
+    lyric: 没
     pitch:
       data:
       - x: -40
@@ -4311,10 +4929,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 9120
-    duration: 120
-    tone: 70
-    lyric: 句
+    duration: 312
+    tone: 67
+    lyric: 停
     pitch:
       data:
       - x: -40
@@ -4333,30 +4953,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 9240
-    duration: 528
-    tone: 67
-    lyric: 号
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 9960
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 9600
+    duration: 240
     tone: 65
     lyric: 总
     pitch:
@@ -4377,8 +4977,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10080
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 9840
+    duration: 240
     tone: 67
     lyric: 要
     pitch:
@@ -4391,18 +4993,20 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10440
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10080
+    duration: 240
     tone: 70
-    lyric: 对
+    lyric: 问
     pitch:
       data:
       - x: -40
@@ -4421,10 +5025,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10560
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10320
     duration: 240
     tone: 74
-    lyric: 自
+    lyric: 清
     pitch:
       data:
       - x: -40
@@ -4443,10 +5049,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 10800
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10560
     duration: 240
     tone: 72
-    lyric: 己
+    lyric: 才
     pitch:
       data:
       - x: -40
@@ -4465,10 +5073,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 11040
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 10800
     duration: 240
     tone: 70
-    lyric: 负
+    lyric: 安
     pitch:
       data:
       - x: -40
@@ -4487,10 +5097,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 11280
-    duration: 432
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 11040
+    duration: 312
     tone: 67
-    lyric: 责
+    lyric: 心
     pitch:
       data:
       - x: -40
@@ -4501,15 +5113,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 11760
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 11520
     duration: 240
     tone: 67
     lyric: 最
@@ -4531,8 +5145,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12000
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 11760
+    duration: 240
     tone: 72
     lyric: 坏
     pitch:
@@ -4545,16 +5161,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12360
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12000
+    duration: 240
     tone: 75
     lyric: 结
     pitch:
@@ -4575,32 +5193,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12480
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12240
+    duration: 240
     tone: 74
-    lyric: 果
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 12840
-    duration: 120
-    tone: 72
-    lyric: 都
+    lyric: 局
     pitch:
       data:
       - x: -40
@@ -4619,7 +5217,33 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 12960
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12480
+    duration: 240
+    tone: 72
+    lyric: 早
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12720
     duration: 240
     tone: 67
     lyric: 想
@@ -4641,8 +5265,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 13200
-    duration: 480
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 12960
+    duration: 312
     tone: 70
     lyric: 过
     pitch:
@@ -4655,17 +5281,67 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 13680
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 13440
     duration: 240
     tone: 70
+    lyric: 唯
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 13680
+    duration: 240
+    tone: 75
+    lyric: 有
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 13920
+    duration: 240
+    tone: 77
     lyric: 坦
     pitch:
       data:
@@ -4685,9 +5361,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 13920
-    duration: 360
-    tone: 77
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 14160
+    duration: 240
+    tone: 75
     lyric: 诚
     pitch:
       data:
@@ -4699,17 +5377,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 14280
-    duration: 120
-    tone: 75
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 14400
+    duration: 240
+    tone: 74
     lyric: 才
     pitch:
       data:
@@ -4729,28 +5409,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 14400
-    duration: 240
-    tone: 74
-    lyric: 无
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 14640
     duration: 240
     tone: 70
@@ -4773,10 +5433,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 14880
-    duration: 120
+    duration: 312
     tone: 67
-    lyric: 不
+    lyric: 定
     pitch:
       data:
       - x: -40
@@ -4795,53 +5457,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 15000
-    duration: 600
-    tone: 70
-    lyric: 摧
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 15600
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 15360
     duration: 240
     tone: 67
-    lyric: 我
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 15840
-    duration: 240
-    tone: 72
     lyric: 把
     pitch:
       data:
@@ -4861,9 +5481,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16080
-    duration: 360
-    tone: 79
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 15600
+    duration: 240
+    tone: 72
     lyric: 真
     pitch:
       data:
@@ -4875,17 +5497,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16440
-    duration: 120
-    tone: 77
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 15840
+    duration: 240
+    tone: 75
     lyric: 心
     pitch:
       data:
@@ -4905,9 +5529,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16560
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16080
     duration: 240
-    tone: 75
+    tone: 77
     lyric: 捧
     pitch:
       data:
@@ -4927,9 +5553,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16800
-    duration: 120
-    tone: 74
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16320
+    duration: 240
+    tone: 75
     lyric: 给
     pitch:
       data:
@@ -4949,9 +5577,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 16920
-    duration: 552
-    tone: 72
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16560
+    duration: 240
+    tone: 74
     lyric: 你
     pitch:
       data:
@@ -4963,17 +5593,91 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 17520
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 16800
+    duration: 312
+    tone: 72
+    lyric: 看
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 17280
     duration: 240
     tone: 70
+    lyric: 却
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 17520
+    duration: 240
+    tone: 75
+    lyric: 只
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 17760
+    duration: 240
+    tone: 74
     lyric: 换
     pitch:
       data:
@@ -4993,9 +5697,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 17760
-    duration: 360
-    tone: 75
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 18000
+    duration: 240
+    tone: 72
     lyric: 来
     pitch:
       data:
@@ -5007,28 +5713,6 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 18120
-    duration: 120
-    tone: 74
-    lyric: 廉
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
       length: 0
       period: 185
       depth: 0
@@ -5037,32 +5721,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 18240
     duration: 240
-    tone: 72
-    lyric: 价
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 18480
-    duration: 240
     tone: 70
-    lyric: 的
+    lyric: 轻
     pitch:
       data:
       - x: -40
@@ -5081,7 +5745,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 18720
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 18480
     duration: 240
     tone: 67
     lyric: 试
@@ -5103,8 +5769,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 18960
-    duration: 480
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 18720
+    duration: 312
     tone: 72
     lyric: 探
     pitch:
@@ -5117,15 +5785,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 19440
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19200
     duration: 240
     tone: 68
     lyric: 我
@@ -5147,7 +5817,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 19680
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19440
     duration: 240
     tone: 72
     lyric: 的
@@ -5169,8 +5841,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 19920
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19680
+    duration: 240
     tone: 77
     lyric: 底
     pitch:
@@ -5183,16 +5857,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20280
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 19920
+    duration: 240
     tone: 75
     lyric: 线
     pitch:
@@ -5213,7 +5889,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20400
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 20160
     duration: 240
     tone: 74
     lyric: 在
@@ -5235,10 +5913,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20640
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 20400
+    duration: 240
     tone: 72
-    lyric: 那
+    lyric: 这
     pitch:
       data:
       - x: -40
@@ -5257,8 +5937,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 20760
-    duration: 528
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 20640
+    duration: 312
     tone: 68
     lyric: 里
     pitch:
@@ -5271,15 +5953,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 21360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21120
     duration: 240
     tone: 72
     lyric: 先
@@ -5301,10 +5985,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 21600
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21360
+    duration: 240
     tone: 74
-    lyric: 跟
+    lyric: 与
     pitch:
       data:
       - x: -40
@@ -5315,16 +6001,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 21960
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21600
+    duration: 240
     tone: 72
     lyric: 自
     pitch:
@@ -5345,8 +6033,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 22080
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 21840
+    duration: 240
     tone: 71
     lyric: 己
     pitch:
@@ -5359,16 +6049,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 22440
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 22080
+    duration: 240
     tone: 68
     lyric: 和
     pitch:
@@ -5389,8 +6081,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 22560
-    duration: 600
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 22320
+    duration: 480
     tone: 67
     lyric: 解
     pitch:
@@ -5411,6 +6105,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 23040
     duration: 240
     tone: 72
@@ -5433,6 +6129,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 23280
     duration: 240
     tone: 75
@@ -5455,32 +6153,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 23520
-    duration: 360
+    duration: 240
     tone: 79
-    lyric: 遇
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 23880
-    duration: 120
-    tone: 77
-    lyric: 到
+    lyric: 走
     pitch:
       data:
       - x: -40
@@ -5499,10 +6177,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 23760
+    duration: 240
+    tone: 77
+    lyric: 近
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24000
     duration: 240
     tone: 74
-    lyric: 了
+    lyric: 这
     pitch:
       data:
       - x: -40
@@ -5521,10 +6225,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24240
     duration: 240
     tone: 71
-    lyric: 对
+    lyric: 归
     pitch:
       data:
       - x: -40
@@ -5543,10 +6249,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24480
-    duration: 120
-    tone: 72
-    lyric: 的
+    duration: 288
+    tone: 74
+    lyric: 宿
     pitch:
       data:
       - x: -40
@@ -5565,32 +6273,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 24600
-    duration: 360
-    tone: 74
-    lyric: 人
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 24960
     duration: 240
     tone: 74
-    lyric: 却
+    lyric: 才
     pitch:
       data:
       - x: -40
@@ -5609,10 +6297,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 25200
     duration: 240
     tone: 75
-    lyric: 是
+    lyric: 看
     pitch:
       data:
       - x: -40
@@ -5631,32 +6321,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 25440
-    duration: 360
+    duration: 240
     tone: 79
-    lyric: 编
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 25800
-    duration: 120
-    tone: 77
-    lyric: 织
+    lyric: 清
     pitch:
       data:
       - x: -40
@@ -5675,10 +6345,36 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 25680
+    duration: 240
+    tone: 77
+    lyric: 满
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 25920
     duration: 240
     tone: 77
-    lyric: 好
+    lyric: 眼
     pitch:
       data:
       - x: -40
@@ -5697,10 +6393,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 26160
     duration: 240
     tone: 74
-    lyric: 的
+    lyric: 迷
     pitch:
       data:
       - x: -40
@@ -5719,10 +6417,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 26400
-    duration: 120
-    tone: 72
-    lyric: 陷
+    duration: 288
+    tone: 74
+    lyric: 雾
     pitch:
       data:
       - x: -40
@@ -5741,53 +6441,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 26520
-    duration: 360
-    tone: 74
-    lyric: 阱
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 26880
     duration: 240
     tone: 79
-    lyric: 等
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 27120
-    duration: 240
-    tone: 77
     lyric: 思
     pitch:
       data:
@@ -5807,9 +6465,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 27360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 27120
     duration: 240
-    tone: 75
+    tone: 77
     lyric: 绪
     pitch:
       data:
@@ -5829,10 +6489,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 27600
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 27360
     duration: 240
-    tone: 72
-    lyric: 都
+    tone: 75
+    lyric: 慢
     pitch:
       data:
       - x: -40
@@ -5851,9 +6513,59 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 27600
+    duration: 240
+    tone: 72
+    lyric: 慢
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 27840
-    duration: 360
+    duration: 240
     tone: 74
+    lyric: 全
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 28080
+    duration: 240
+    tone: 77
     lyric: 理
     pitch:
       data:
@@ -5865,16 +6577,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 28200
-    duration: 528
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 28320
+    duration: 288
     tone: 79
     lyric: 清
     pitch:
@@ -5887,14 +6601,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 28800
     duration: 240
     tone: 77
@@ -5917,6 +6633,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29040
     duration: 240
     tone: 75
@@ -5939,10 +6657,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29280
     duration: 240
     tone: 71
-    lyric: 及
+    lyric: 趁
     pitch:
       data:
       - x: -40
@@ -5961,10 +6681,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29520
     duration: 240
     tone: 75
-    lyric: 时
+    lyric: 早
     pitch:
       data:
       - x: -40
@@ -5983,10 +6705,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 29760
-    duration: 360
+    duration: 240
     tone: 75
-    lyric: 止
+    lyric: 停
     pitch:
       data:
       - x: -40
@@ -5997,18 +6721,20 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 30120
-    duration: 528
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 30000
+    duration: 240
     tone: 74
-    lyric: 损
+    lyric: 脚
     pitch:
       data:
       - x: -40
@@ -6019,14 +6745,40 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 30240
+    duration: 264
+    tone: 74
+    lyric: 步
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 30720
     duration: 240
     tone: 72
@@ -6049,6 +6801,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 30960
     duration: 240
     tone: 75
@@ -6071,8 +6825,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 31200
-    duration: 480
+    duration: 240
     tone: 79
     lyric: 想
     pitch:
@@ -6085,15 +6841,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 31680
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 31440
     duration: 240
     tone: 77
     lyric: 再
@@ -6115,9 +6873,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 31920
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 31680
     duration: 240
-    tone: 75
+    tone: 77
     lyric: 喜
     pitch:
       data:
@@ -6137,9 +6897,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 32160
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 31920
     duration: 240
-    tone: 74
+    tone: 75
     lyric: 欢
     pitch:
       data:
@@ -6159,9 +6921,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 32400
-    duration: 240
-    tone: 72
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32160
+    duration: 168
+    tone: 74
     lyric: 你
     pitch:
       data:
@@ -6181,9 +6945,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 32640
-    duration: 480
-    tone: 74
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32328
+    duration: 168
+    tone: 72
     lyric: 了
     pitch:
       data:
@@ -6195,18 +6961,20 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33240
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32640
+    duration: 240
     tone: 70
-    lyric: 跟
+    lyric: 轻
     pitch:
       data:
       - x: -40
@@ -6225,10 +6993,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 32880
     duration: 240
     tone: 72
-    lyric: 心
+    lyric: 放
     pitch:
       data:
       - x: -40
@@ -6247,10 +7017,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33600
-    duration: 360
-    tone: 79
-    lyric: 动
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33120
+    duration: 240
+    tone: 74
+    lyric: 开
     pitch:
       data:
       - x: -40
@@ -6261,17 +7033,67 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 33960
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33360
+    duration: 240
     tone: 77
+    lyric: 温
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33600
+    duration: 240
+    tone: 79
+    lyric: 热
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 33840
+    duration: 240
+    tone: 75
     lyric: 的
     pitch:
       data:
@@ -6291,32 +7113,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 34080
-    duration: 240
-    tone: 75
-    lyric: 自
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 34320
-    duration: 240
+    duration: 288
     tone: 74
-    lyric: 己
+    lyric: 手
     pitch:
       data:
       - x: -40
@@ -6335,6 +7137,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 34560
     duration: 240
     tone: 72
@@ -6357,8 +7161,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 34800
-    duration: 480
+    duration: 240
     tone: 75
     lyric: 别
     pitch:
@@ -6371,15 +7177,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 35280
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35040
     duration: 240
     tone: 79
     lyric: 这
@@ -6401,7 +7209,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 35520
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35280
     duration: 240
     tone: 77
     lyric: 跌
@@ -6423,7 +7233,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 35760
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35520
     duration: 240
     tone: 74
     lyric: 宕
@@ -6445,7 +7257,9 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 36000
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 35760
     duration: 240
     tone: 72
     lyric: 心
@@ -6467,10 +7281,12 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 36240
-    duration: 240
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 36000
+    duration: 288
     tone: 74
-    lyric: 情
+    lyric: 事
     pitch:
       data:
       - x: -40
@@ -6489,6 +7305,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 36480
     duration: 240
     tone: 75
@@ -6511,6 +7329,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 36720
     duration: 240
     tone: 77
@@ -6533,8 +7353,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 36960
-    duration: 480
+    duration: 240
     tone: 79
     lyric: 没
     pitch:
@@ -6547,15 +7369,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 37440
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 37200
     duration: 240
     tone: 77
     lyric: 留
@@ -6577,53 +7401,35 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 37440
+    duration: 240
+    tone: 74
+    lyric: 下
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 37680
     duration: 240
-    tone: 74
-    lyric: 任
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 37920
-    duration: 240
     tone: 71
-    lyric: 何
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 38160
-    duration: 240
-    tone: 74
     lyric: 遗
     pitch:
       data:
@@ -6643,9 +7449,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 38400
-    duration: 240
-    tone: 72
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 37920
+    duration: 288
+    tone: 74
     lyric: 憾
     pitch:
       data:
@@ -6665,6 +7473,32 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 38400
+    duration: 240
+    tone: 72
+    lyric: 抱
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 38640
     duration: 240
     tone: 75
@@ -6687,31 +7521,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 38880
-    duration: 360
+    duration: 240
     tone: 79
-    lyric: 抱
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 39240
-    duration: 120
-    tone: 77
     lyric: 辛
     pitch:
       data:
@@ -6731,9 +7545,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 39360
-    duration: 360
-    tone: 75
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 39120
+    duration: 240
+    tone: 77
     lyric: 苦
     pitch:
       data:
@@ -6745,17 +7561,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 39720
-    duration: 120
-    tone: 71
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 39360
+    duration: 240
+    tone: 75
     lyric: 的
     pitch:
       data:
@@ -6775,8 +7593,34 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 39600
+    duration: 240
+    tone: 71
+    lyric: 自
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 39840
-    duration: 480
+    duration: 288
     tone: 75
     lyric: 己
     pitch:
@@ -6789,14 +7633,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 40320
     duration: 240
     tone: 74
@@ -6819,6 +7665,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 40560
     duration: 240
     tone: 77
@@ -6841,8 +7689,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 40800
-    duration: 360
+    duration: 240
     tone: 79
     lyric: 的
     pitch:
@@ -6855,16 +7705,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 41160
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 41040
+    duration: 240
     tone: 77
     lyric: 已
     pitch:
@@ -6885,6 +7737,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 41280
     duration: 240
     tone: 76
@@ -6907,6 +7761,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 41520
     duration: 240
     tone: 73
@@ -6929,8 +7785,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 41760
-    duration: 480
+    duration: 288
     tone: 72
     lyric: 棒
     pitch:
@@ -6943,14 +7801,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42240
     duration: 240
     tone: 79
@@ -6973,6 +7833,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42480
     duration: 240
     tone: 77
@@ -6995,6 +7857,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42720
     duration: 240
     tone: 75
@@ -7017,6 +7881,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 42960
     duration: 240
     tone: 72
@@ -7039,6 +7905,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43200
     duration: 240
     tone: 75
@@ -7061,6 +7929,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43440
     duration: 240
     tone: 74
@@ -7083,6 +7953,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43680
     duration: 240
     tone: 71
@@ -7105,6 +7977,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 43920
     duration: 240
     tone: 74
@@ -7127,8 +8001,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 44160
-    duration: 1344
+    duration: 1248
     tone: 72
     lyric: 好
     pitch:
@@ -7149,53 +8025,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 46320
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46080
     duration: 240
     tone: 75
-    lyric: 你
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 0
-      period: 185
-      depth: 0
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 46560
-    duration: 360
-    tone: 79
-    lyric: 可
-    pitch:
-      data:
-      - x: -40
-        y: 0
-        shape: io
-      - x: 40
-        y: 0
-        shape: io
-      snap_first: true
-    vibrato:
-      length: 35
-      period: 185
-      depth: 18
-      in: 20
-      out: 20
-      shift: 0
-      drift: 0
-      vol_link: 0
-  - position: 46920
-    duration: 120
-    tone: 77
     lyric: 别
     pitch:
       data:
@@ -7215,9 +8049,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 47040
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46320
     duration: 240
-    tone: 75
+    tone: 79
     lyric: 小
     pitch:
       data:
@@ -7237,9 +8073,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 47280
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46560
     duration: 240
-    tone: 72
+    tone: 77
     lyric: 瞧
     pitch:
       data:
@@ -7259,8 +8097,82 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 46800
+    duration: 240
+    tone: 75
+    lyric: 安
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 47040
+    duration: 240
+    tone: 72
+    lyric: 静
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 47280
+    duration: 240
+    tone: 75
+    lyric: 的
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 47520
-    duration: 360
+    duration: 288
     tone: 79
     lyric: 我
     pitch:
@@ -7273,15 +8185,17 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 48240
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48000
     duration: 240
     tone: 77
     lyric: 反
@@ -7303,8 +8217,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 48480
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48240
+    duration: 240
     tone: 79
     lyric: 正
     pitch:
@@ -7317,16 +8233,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 48840
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48480
+    duration: 240
     tone: 82
     lyric: 还
     pitch:
@@ -7339,17 +8257,43 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 49200
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48720
     duration: 240
     tone: 79
+    lyric: 留
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 48960
+    duration: 240
+    tone: 77
     lyric: 有
     pitch:
       data:
@@ -7369,9 +8313,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 49440
-    duration: 480
-    tone: 77
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 49200
+    duration: 240
+    tone: 75
     lyric: 时
     pitch:
       data:
@@ -7383,17 +8329,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 50160
-    duration: 240
-    tone: 80
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 49440
+    duration: 288
+    tone: 77
     lyric: 间
     pitch:
       data:
@@ -7413,7 +8361,33 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 50400
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 49920
+    duration: 240
+    tone: 80
+    lyric: 若
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 50160
     duration: 240
     tone: 79
     lyric: 敢
@@ -7435,9 +8409,35 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 50640
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 50400
     duration: 240
     tone: 77
+    lyric: 再
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 50640
+    duration: 240
+    tone: 75
     lyric: 试
     pitch:
       data:
@@ -7457,9 +8457,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 50880
     duration: 240
-    tone: 75
+    tone: 72
     lyric: 探
     pitch:
       data:
@@ -7479,9 +8481,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 51120
     duration: 240
-    tone: 72
+    tone: 75
     lyric: 底
     pitch:
       data:
@@ -7501,8 +8505,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 51360
-    duration: 432
+    duration: 288
     tone: 79
     lyric: 线
     pitch:
@@ -7515,14 +8521,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 51840
     duration: 240
     tone: 77
@@ -7545,8 +8553,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 52080
-    duration: 360
+    duration: 240
     tone: 80
     lyric: 承
     pitch:
@@ -7559,16 +8569,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 52440
-    duration: 360
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 52320
+    duration: 240
     tone: 79
     lyric: 担
     pitch:
@@ -7581,15 +8593,65 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 52560
+    duration: 240
+    tone: 77
+    lyric: 这
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 52800
+    duration: 240
+    tone: 75
+    lyric: 份
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 53040
     duration: 240
     tone: 77
     lyric: 后
@@ -7611,8 +8673,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 53040
-    duration: 720
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 53280
+    duration: 288
     tone: 79
     lyric: 果
     pitch:
@@ -7625,14 +8689,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 53760
     duration: 240
     tone: 72
@@ -7655,6 +8721,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 54000
     duration: 240
     tone: 75
@@ -7677,8 +8745,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 54240
-    duration: 480
+    duration: 240
     tone: 79
     lyric: 想
     pitch:
@@ -7691,17 +8761,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 54720
-    duration: 360
-    tone: 75
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 54480
+    duration: 240
+    tone: 77
     lyric: 再
     pitch:
       data:
@@ -7713,17 +8785,19 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 55080
-    duration: 120
-    tone: 71
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 54720
+    duration: 240
+    tone: 75
     lyric: 喜
     pitch:
       data:
@@ -7743,9 +8817,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 55200
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 54960
     duration: 240
-    tone: 75
+    tone: 71
     lyric: 欢
     pitch:
       data:
@@ -7765,9 +8841,11 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 55440
-    duration: 240
-    tone: 74
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 55200
+    duration: 168
+    tone: 75
     lyric: 你
     pitch:
       data:
@@ -7787,6 +8865,32 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 55368
+    duration: 168
+    tone: 74
+    lyric: 了
+    pitch:
+      data:
+      - x: -40
+        y: 0
+        shape: io
+      - x: 40
+        y: 0
+        shape: io
+      snap_first: true
+    vibrato:
+      length: 0
+      period: 185
+      depth: 0
+      in: 20
+      out: 20
+      shift: 0
+      drift: 0
+      vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 55680
     duration: 240
     tone: 74
@@ -7809,6 +8913,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 55920
     duration: 240
     tone: 77
@@ -7831,8 +8937,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 56160
-    duration: 360
+    duration: 240
     tone: 79
     lyric: 辛
     pitch:
@@ -7845,16 +8953,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 56520
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 56400
+    duration: 240
     tone: 77
     lyric: 苦
     pitch:
@@ -7875,6 +8985,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 56640
     duration: 240
     tone: 76
@@ -7897,6 +9009,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 56880
     duration: 240
     tone: 73
@@ -7919,8 +9033,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 57120
-    duration: 480
+    duration: 288
     tone: 72
     lyric: 己
     pitch:
@@ -7933,14 +9049,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 57600
     duration: 240
     tone: 79
@@ -7963,6 +9081,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 57840
     duration: 240
     tone: 77
@@ -7985,8 +9105,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 58080
-    duration: 360
+    duration: 240
     tone: 75
     lyric: 的
     pitch:
@@ -7999,16 +9121,18 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
-  - position: 58440
-    duration: 120
+    phoneme_expressions: []
+    phoneme_overrides: []
+  - position: 58320
+    duration: 240
     tone: 72
     lyric: 已
     pitch:
@@ -8029,6 +9153,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 58560
     duration: 240
     tone: 75
@@ -8051,6 +9177,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 58800
     duration: 240
     tone: 74
@@ -8073,8 +9201,10 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 59040
-    duration: 480
+    duration: 288
     tone: 71
     lyric: 棒
     pitch:
@@ -8087,14 +9217,16 @@ voice_parts:
         shape: io
       snap_first: true
     vibrato:
-      length: 35
+      length: 0
       period: 185
-      depth: 18
+      depth: 0
       in: 20
       out: 20
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 59520
     duration: 240
     tone: 79
@@ -8117,6 +9249,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 59760
     duration: 240
     tone: 77
@@ -8139,6 +9273,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60000
     duration: 240
     tone: 75
@@ -8161,6 +9297,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60240
     duration: 240
     tone: 72
@@ -8183,6 +9321,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60480
     duration: 240
     tone: 75
@@ -8205,6 +9345,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60720
     duration: 240
     tone: 74
@@ -8227,6 +9369,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 60960
     duration: 240
     tone: 72
@@ -8249,6 +9393,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 61200
     duration: 240
     tone: 74
@@ -8271,6 +9417,8 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   - position: 61440
     duration: 1440
     tone: 72
@@ -8293,13 +9441,15 @@ voice_parts:
       shift: 0
       drift: 0
       vol_link: 0
+    phoneme_expressions: []
+    phoneme_overrides: []
   curves: []
 wave_parts:
 - name: 不再喜欢你_C小调_64BPM_纯伴奏母带.wav
   comment: ''
   track_no: 1
   position: 0
-  relative_path: ..\04_母带成品音频_Master\不再喜欢你_C小调_64BPM_纯伴奏母带.wav
+  relative_path: ../04_母带成品音频_Master/不再喜欢你_C小调_64BPM_纯伴奏母带.wav
   file_duration_ms: 130700.0
   skip_ms: 0
   trim_ms: 0
