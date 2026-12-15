@@ -140,10 +140,16 @@ class StudioHandler(BaseHTTPRequestHandler):
 
 
 def main():
+    import threading
+    import webbrowser
+
     info = audio_player.get_engine_info()
     print(f"[ChordStudio] Audio Engine: {info['engine']} (ready={info['ready']})", flush=True)
     server = ThreadingHTTPServer((HOST, PORT), StudioHandler)
-    print(f"Maple Chord Studio running at http://{HOST}:{PORT}", flush=True)
+    url = f"http://{HOST}:{PORT}"
+    print(f"Maple Chord Studio running at {url}", flush=True)
+    if "--open" in sys.argv:
+        threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     server.serve_forever()
 
 

@@ -469,8 +469,14 @@ class _FluidEngine:
     def _init(self):
         dll_path = FLUID_BIN_DIR / "libfluidsynth-3.dll"
         if not dll_path.exists():
+            fluid_root = SOUNDFONT_DIR / "fluidsynth"
+            if fluid_root.exists():
+                found = next(fluid_root.rglob("libfluidsynth-3.dll"), None)
+                if found is not None:
+                    dll_path = found
+        if not dll_path.exists():
             return
-        os.add_dll_directory(str(FLUID_BIN_DIR))
+        os.add_dll_directory(str(dll_path.parent))
         dll = ctypes.CDLL(str(dll_path))
 
         dll.new_fluid_settings.restype = ctypes.c_void_p
@@ -521,7 +527,10 @@ class _FluidEngine:
         self.id_piano = id_piano if id_piano >= 0 else id_gm
         self.orch_sf2_name = orch_sf2.name if orch_sf2.exists() else ""
         self.ready = True
-        self.engine_name = f"FluidSynth 2.6.4 + 雅马哈C5三角钢琴(1.2GB) + {self.orch_sf2_name}"
+        if id_piano >= 0:
+            self.engine_name = f"FluidSynth 2.6.4 + 雅马哈C5三角钢琴(1.2GB) + {self.orch_sf2_name}"
+        else:
+            self.engine_name = f"FluidSynth 2.6.4 + {self.orch_sf2_name} (极速体验版)"
 
     def _select_channel(self, ch: int, sf_key: str, bank: int, prog: int, pan: int = 64, vol: int = 100, rev_send: int = 42):
         sf_id = self.id_piano if sf_key == "piano" else (self.id_gm if self.id_gm >= 0 else self.id_piano)
