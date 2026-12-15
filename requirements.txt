@@ -1,5 +1,8 @@
+# Core studio dependencies (lightweight, installs in ~5 seconds, NO GPU required!)
 numpy>=1.26.0
 scipy>=1.11.0
 PyYAML>=6.0
-soundfile>=0.12.1
-torchaudio>=2.1.0
+
+# Optional: only needed if you want to upload .mp3/.flac custom audio tracks (.wav works out-of-the-box)
+# soundfile>=0.12.1
+# torchaudio>=2.1.0

@@ -12,14 +12,17 @@ import sys
 from pathlib import Path
 import yaml
 
-STUDIO_ROOT = Path(r"D:\ComfyUI\output\music_studio")
-if str(STUDIO_ROOT) not in sys.path:
-    sys.path.insert(0, str(STUDIO_ROOT))
+HERE = Path(__file__).resolve().parent
+STUDIO_ROOT = HERE.parent
+SCRIPTS_DIR = STUDIO_ROOT / "scripts"
+for _p in (str(STUDIO_ROOT), str(SCRIPTS_DIR)):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
 
 import midi_skeleton  # noqa: E402
 import audio_player  # noqa: E402
 
-PROJ_DIR = STUDIO_ROOT / "projects" / "不再喜欢你_和弦原创" / "V3_暗夜大提琴版_原创工程"
+PROJ_DIR = STUDIO_ROOT / "exports" / "不再喜欢你_暗夜大提琴版_原创工程"
 NOTE_SHARP = ["C", "C#", "D", "Eb", "E", "F", "F#", "G", "Ab", "A", "Bb", "B"]
 KEY_NAMES = ["C小调", "C#小调", "D小调", "Eb小调", "E小调", "F小调", "F#小调", "G小调", "Ab小调", "A小调", "Bb小调", "B小调"]
 PPQ = 480
