@@ -221,9 +221,13 @@ SECTION_RANGES = [
     ("verse",  16.0,  48.0),
     ("pre",    48.0,  64.0),
     ("chorus", 64.0,  96.0),
-    ("bridge", 96.0,  112.0),
-    ("chorus", 112.0, 128.0),
-    ("outro",  128.0, 999.0),
+    ("intro",  96.0,  112.0),   # 15s Solo Cello & Piano Interlude
+    ("verse",  112.0, 128.0),   # Verse 2
+    ("pre",    128.0, 144.0),   # Pre-Chorus 2
+    ("chorus", 144.0, 176.0),   # Chorus 2
+    ("bridge", 176.0, 192.0),   # Bridge
+    ("chorus", 192.0, 208.0),   # Final Chorus
+    ("outro",  208.0, 999.0),   # Outro (3:22 total!)
 ]
 
 
@@ -272,15 +276,19 @@ def _build_section_envelope(
         mask = (t_beats >= b0) & (t_beats < b1)
         env[mask] = sec_val(sk)
 
-    # Apply smooth cosine crossfade across every section boundary (16, 48, 64, 96, 112, 128)
+    # Apply smooth cosine crossfade across every section boundary (216-beat 3:22 full single!)
     half_fade = max(16, int(round(fade_s * 0.5 * SR)))
     boundaries = [
         (16.0,  "intro",  "verse"),
         (48.0,  "verse",  "pre"),
         (64.0,  "pre",    "chorus"),
-        (96.0,  "chorus", "bridge"),
-        (112.0, "bridge", "chorus"),
-        (128.0, "chorus", "outro"),
+        (96.0,  "chorus", "intro"),
+        (112.0, "intro",  "verse"),
+        (128.0, "verse",  "pre"),
+        (144.0, "pre",    "chorus"),
+        (176.0, "chorus", "bridge"),
+        (192.0, "bridge", "chorus"),
+        (208.0, "chorus", "outro"),
     ]
     for b_cut, s_left, s_right in boundaries:
         v_left, v_right = sec_val(s_left), sec_val(s_right)
@@ -710,9 +718,17 @@ def _section_for_beat(abs_beat: float) -> str:
     if abs_beat < 96.0:
         return "chorus"
     if abs_beat < 112.0:
-        return "bridge"
+        return "intro"       # 15s Solo Cello & Piano Interlude!
     if abs_beat < 128.0:
-        return "chorus"
+        return "verse_b"     # Verse 2
+    if abs_beat < 144.0:
+        return "pre_chorus"  # Pre-Chorus 2
+    if abs_beat < 176.0:
+        return "chorus"      # Chorus 2
+    if abs_beat < 192.0:
+        return "bridge"      # Bridge
+    if abs_beat < 208.0:
+        return "chorus"      # Final Chorus
     return "outro"
 
 
@@ -876,20 +892,20 @@ def _schedule_ballad_drums(events: list, start_beat: float, end_beat: float, bpm
                 hit(SNARE,   b0 + 3.5, 62, 795)
                 hit(TOM_MID, b0 + 3.75, 70, 798)
         elif sec == "bridge":
-            # Dramatic Bridge drums: quiet cinematic drop on bars 24-25, then building toms into Final Chorus!
-            if bar >= 26:
+            # Dramatic Bridge drums: quiet cinematic drop on bars 44-45, then building toms into Final Chorus!
+            if bar >= 46:
                 for sub in range(8):
                     hit(CHH, b0 + sub * 0.5, 36 if sub % 2 == 0 else 22, bar * 100 + sub)
                 hit(KICK,  b0 + 0.0, 74, bar * 100 + 50)
                 hit(SNARE, b0 + 2.0, 62, bar * 100 + 51)
-            if bar == 27:
-                hit(SNARE,   110.0, 66, 1100)
-                hit(SNARE,   110.5, 72, 1105)
-                hit(TOM_MID, 111.0, 78, 1110)
-                hit(TOM_LOW, 111.5, 84, 1115)
-        elif sec == "outro" and bar == 32:
-            hit(CRASH, 128.0, 38, 12800)
-            hit(KICK,  128.0, 60, 12801)
+            if bar == 47:
+                hit(SNARE,   190.0, 66, 1900)
+                hit(SNARE,   190.5, 72, 1905)
+                hit(TOM_MID, 191.0, 78, 1910)
+                hit(TOM_LOW, 191.5, 84, 1915)
+        elif sec == "outro" and bar == 52:
+            hit(CRASH, 208.0, 38, 20800)
+            hit(KICK,  208.0, 60, 20801)
 
 
 def _schedule_smooth_cello_note(
